@@ -1,6 +1,6 @@
 # beMarketing Search Authority Accelerator
 
-Sessions 1 to 3, Dec 7, 2026. Nothing in this folder has been published to bemarketing.com.
+Sessions 1 to 4, Dec 7, 2026. Nothing in this folder has been published to bemarketing.com.
 
 | File | What it is | Status |
 |---|---|---|
@@ -14,6 +14,8 @@ Sessions 1 to 3, Dec 7, 2026. Nothing in this folder has been published to bemar
 | 09-roofing-cluster.md | Roofing pillar refresh plus SEO, Google Ads and Website Design spokes | Drafted |
 | 10-electrical-cluster.md | Electrical pillar refresh plus Google Ads spoke | Drafted |
 | 06-access-and-implementation.md | Site stack, access needed, quick fixes, sprint status, decisions | Drafted |
+| sop/ | Hub-and-spoke SOP, content brief template, publication QA checklist, AI content playbook, client architecture templates, ClickUp templates and import CSV, team training guide, weekly report template | Drafted |
+| blog/ | Twelve commercial-intent blog drafts. 03, 05, 07, 08, 11 ready for edit. 09 and 10 need input. 01, 02, 04, 06 are list frames needing competitor research. 12 is a shell that needs a client data pull | Drafted, see each file's status line |
 | beMarketing-SEO-Workbook.xlsx | Tracker, tech backlog, metadata, link matrix, 1,203-URL inventory, redirecting links, confirm list, change log | Built from crawl |
 
 Status words used throughout: Drafted (written, not checked by the team), Verified (checked against a live source), Implemented (in WordPress as a draft), Published (live).
