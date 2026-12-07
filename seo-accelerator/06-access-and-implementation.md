@@ -73,3 +73,29 @@ The team's load in this plan is implementation and fact checking only. No one is
 4. Which HVAC websites can be shown on the web design page.
 5. Whether `/lp/home-services/` can be set to noindex.
 6. Who grants WordPress, Search Console and GBP access, and by when.
+
+
+## WordPress access: verified Dec 7, 2026
+
+Login `claude-seo` works over the REST API. Role: Editor. Checked with read-only calls first.
+
+| Finding | What it means |
+|---|---|
+| Editor can create, edit and publish pages and posts. Cannot change plugins, settings, menus or the theme | Enough for page copy and metadata. Menu fixes, the footer phone link, redirects and site-wide schema still need an admin |
+| Yoast title, description, focus keyword, noindex and nofollow fields are readable and writable over the API. Tested on a draft | Metadata for all 37 pages in the workbook can be loaded without anyone opening Yoast. The hub nofollow fix can be made the same way. This corrects the earlier note that Yoast fields are read-only |
+| The live HVAC page is not built in Elementor. It is one hand-coded HTML block with inline styles, on the Elementor header and footer template | Its copy can be replaced directly. The new spokes can reuse the same block pattern, so the Elementor layout concern mostly goes away for this cluster |
+| That block uses Inter and orange #F5A623, not brand fonts or the brand yellow #febf3b | Fix when the page is rebuilt |
+| Its hero shows "200+ Home Service Clients" and "4.8 star Avg Client Rating" | Two more unsourced claims to add to the confirm list. The Google rating found was 4.6 |
+| The future URL /who-we-help/home-services/markets/hvac/seo/ currently redirects to /how-we-help/get-more-leads/seo/ | That is WordPress guessing. It stops when the real page is published |
+
+### What has been written to WordPress
+
+| Date | Item | State |
+|---|---|---|
+| Dec 7 | Page 11158, HVAC SEO spoke, child of the HVAC page | Draft. Copy, Yoast title, description and focus keyword. No layout. Returns 404 logged out and is not in the sitemap |
+
+No live page has been changed.
+
+### Credential handling
+
+The application password was sent in chat. It is stored only in the session scratch folder, which is wiped when the session ends, and is not in this repository. Because it has been in a chat transcript, revoke it and issue a new one through the secure form when convenient: Users, claude-seo, Application Passwords, Revoke.
