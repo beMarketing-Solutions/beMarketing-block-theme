@@ -1,6 +1,6 @@
 # beMarketing Search Authority Accelerator
 
-Sessions 1 to 5, Dec 7, 2026. Nothing in this folder has been published to bemarketing.com. One unpublished draft exists in WordPress (page 11158).
+Sessions 1 to 5, Dec 7, 2026. First live changes were made Dec 7: see the Change Log tab in the workbook. One unpublished draft exists in WordPress (page 11158).
 
 | File | What it is | Status |
 |---|---|---|

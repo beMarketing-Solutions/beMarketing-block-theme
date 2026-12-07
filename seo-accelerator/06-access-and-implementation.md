@@ -94,7 +94,20 @@ Login `claude-seo` works over the REST API. Role: Editor. Checked with read-only
 |---|---|---|
 | Dec 7 | Page 11158, HVAC SEO spoke, child of the HVAC page | Draft. Copy, Yoast title, description and focus keyword. No layout. Returns 404 logged out and is not in the sitemap |
 
-No live page has been changed.
+### Live changes, Dec 7 (approved by Brandon in session)
+
+| Change | Pages | Verified | Rollback |
+|---|---|---|---|
+| Removed nofollow | The 10 industry hubs under /who-we-help/ that had it | Yes | Set the Yoast nofollow field back to 1 |
+| New title and description | Homepage, Home Services hub, HVAC page | Yes | Old values are in the workbook Change Log |
+| Two dead links repointed | HVAC page: /our-work/case-studies/ to /case-studies/, /contact-us/ to /free-consultation/ | Yes | WordPress revision on the page |
+| Placeholder text | Clays Climate Control case study | Not fixed. The visible body is Elementor data the API does not expose for case studies. Needs a one-minute edit in the Elementor editor | n/a |
+
+The HVAC description was published without "Nexstar Strategic Partner" because that wording is still on the confirm list.
+
+The page cache (NitroPack) keeps old copies for about 10 minutes after a change.
+
+Full before-and-after values are in the workbook Change Log tab.
 
 ### Credential handling
 
