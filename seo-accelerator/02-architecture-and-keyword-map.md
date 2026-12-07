@@ -23,7 +23,7 @@ beMarketing homepage
 |   |   +-- HVAC AI Search             .../markets/hvac/ai-search/                      (NEW)
 |   |
 |   +-- Plumbing Marketing             .../markets/plumbers/                            (REFRESH, sprint day 6)
-|   |   +-- SEO, Google Ads, LSA       (NEW, proof: Connor Plumbing)
+|   |   +-- Google Ads, LSA            (NEW, proof: Connor Plumbing. SEO spoke held: no plumbing SEO result with lead numbers yet)
 |   +-- Roofing Marketing              .../markets/roofers/                             (REFRESH, sprint day 7)
 |   |   +-- SEO, Google Ads, Website Design   (NEW, proof: Porter, Glick's, Bachman's)
 |   +-- Electrical Marketing           .../markets/electricians/                        (REFRESH, sprint day 8)
@@ -52,13 +52,13 @@ beMarketing homepage
 | Trade | SEO | Google Ads | LSA | Web Design | AI Search | Paid Social | Organic Social |
 |---|---|---|---|---|---|---|---|
 | HVAC | Build | Build | Build | Build | Build | Later | Later |
-| Plumbing | Build | Build | Build | Hold | Hold | Hold | Hold |
+| Plumbing | Hold | Build | Build | Hold | Hold | Hold | Hold |
 | Roofing | Build | Build | Hold | Build | Hold | Hold | Hold |
 | Electrical | Hold | Build | Hold | Hold | Hold | Hold | Hold |
 
-Rule: a spoke gets built only when there is a named, published case study to put on it. "Hold" means no published proof for that trade and service yet. That is 5 + 3 + 3 + 1 = 12 new trade spokes plus 2 cross-trade pages, not 32. Hook has 110, most of them thin. Twelve pages with real numbers on each beat that.
+Rule: a spoke gets built only when there is a named, published case study to put on it. "Hold" means no published proof for that trade and service yet. That is 5 + 2 + 3 + 1 = 11 new trade spokes plus 2 cross-trade pages, not 32. Hook has 110, most of them thin. Eleven pages with real numbers on each beat that.
 
-Organic social for plumbing and HVAC is the one place beMarketing already got an AI mention (Perplexity) and already ranks (position 17 to 48 for "social media marketing for plumbers"). It is the next spoke after the first twelve, once there is a contractor social case study with numbers. Carolina Custom Air is the candidate.
+Organic social for plumbing and HVAC is the one place beMarketing already got an AI mention (Perplexity) and already ranks (position 17 to 48 for "social media marketing for plumbers"). It is the next spoke after the first eleven, once there is a contractor social case study with numbers. Carolina Custom Air is the candidate.
 
 ## Keyword-to-page map
 

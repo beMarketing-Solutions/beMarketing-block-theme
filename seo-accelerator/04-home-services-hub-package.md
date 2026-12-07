@@ -104,7 +104,7 @@ Six case study cards, each with the headline number and a link:
 | Client | Headline | Link |
 |---|---|---|
 | Frank's AC | $56,292 revenue from $1,787 in Local Services Ads spend | /case-studies/franks-ac-case-study/ |
-| Connor Plumbing | 280 leads in a quarter, 21.71% search conversion rate | /case-studies/connor-plumbing-case-study/ |
+| Connor Plumbing | 280 leads in a quarter, 21.71% search conversion rate | /case-studies/connor-plumbing/ |
 | Porter Family Exteriors | Cost per conversion down 40% | /case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/ |
 | Advanced Comfort Specialists | 512 leads from paid search and Local Services Ads | /case-studies/advancedcomfortspecialists/ |
 | Bachman's Roofing | 69,000+ tracked conversions over ten years | /case-studies/bachmans-roofing-digital-growth/ |

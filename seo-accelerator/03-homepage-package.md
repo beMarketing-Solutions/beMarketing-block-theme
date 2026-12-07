@@ -56,7 +56,7 @@ This replaces the ten-industry grid. The other eight industries stay in the menu
 Four cards. Every number below is taken from a case study already published on the site.
 
 - **$56,292 in attributed revenue from $1,787 in ad spend.** Frank's AC, Google Local Services Ads, April to June 2026. [Read the case study](/case-studies/franks-ac-case-study/)
-- **280 qualified leads in one quarter, with Local Services leads at $37 each.** Connor Plumbing. [Read the case study](/case-studies/connor-plumbing-case-study/)
+- **280 qualified leads in one quarter, with Local Services leads at $37 each.** Connor Plumbing. [Read the case study](/case-studies/connor-plumbing/)
 - **Cost per conversion cut 40%, from $429 to $259.** Porter Family Exteriors, Google Ads. [Read the case study](/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/)
 - **[Healthcare result]** Z Urology or the orthodontic case study. [confirm: pick the headline number from the published page]
 

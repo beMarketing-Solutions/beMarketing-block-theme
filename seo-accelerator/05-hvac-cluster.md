@@ -420,7 +420,7 @@ More reviews and a higher rating help you show more often. We set up a process t
 Yes, though it works best alongside search ads and SEO.
 
 **Does this work for plumbing too?**
-Yes. Connor Plumbing received 176 Local Services leads at $37 each in one quarter. [Read the case study](/case-studies/connor-plumbing-case-study/)
+Yes. Connor Plumbing received 176 Local Services leads at $37 each in one quarter. [Read the case study](/case-studies/connor-plumbing/)
 
 **H2:** Find out what your LSA profile is leaving on the table
 

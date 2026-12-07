@@ -55,9 +55,9 @@ Elementor caveat: Elementor stores layouts in its own data field, not in normal 
 | 1 | Crawl, inventory, competitor analysis, baseline | Claude | Done |
 | 2 | Architecture, keyword map, technical backlog | Claude | Done (volume and difficulty pending a tool export) |
 | 3 | Quick fixes listed above. Homepage and hub copy into Elementor | Cecile | Ready to start |
-| 4 | Rewrite the five cross-trade home services service pages. Two new: LSA, AI search | Claude drafts | Next |
+| 4 | Cross-trade home services service pages, plus two new: LSA, AI search | Claude | Copy drafted |
 | 5 | HVAC pillar and five spokes into Elementor | Cecile, copy is ready | Copy drafted |
-| 6 | Plumbing pillar and three spokes | Claude drafts | Not started |
+| 6 | Plumbing pillar and two spokes (SEO spoke held for lack of proof) | Claude | Copy drafted |
 | 7 | Roofing pillar and three spokes | Claude drafts | Not started |
 | 8 | Electrical pillar and Google Ads spoke. Decide on the regional page | Claude drafts | Not started |
 | 9 | Internal links from 30 existing posts, metadata for case studies, schema, QA | Claude drafts, Cecile applies | Matrix ready |

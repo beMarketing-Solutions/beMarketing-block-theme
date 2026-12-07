@@ -1,0 +1,357 @@
+# Plumbing Authority Cluster: Implementation Package
+
+Status: DRAFTED. Not implemented. Three pages: pillar refresh, Google Ads spoke, Local Services Ads spoke.
+
+## Change from the architecture plan: no plumbing SEO spoke yet
+
+The plan listed three plumbing spokes: SEO, Google Ads, LSA. I am holding the SEO spoke. The rule was one named, published result per spoke, and the only plumbing SEO proof is TLC Drain ("500+ new users a month, a 430% increase"), which has no reporting period and no lead numbers. Connor Plumbing is strong but it is paid search, LSA and paid social. SEO is covered as a section of the pillar and links to the cross-trade SEO page. Build the spoke when there is a plumbing SEO case study with calls or leads in it.
+
+## Proof available (all published on bemarketing.com)
+
+| Client | Result | Period | Link |
+|---|---|---|---|
+| Connor Plumbing | 280 search leads from a $21,936 all-in investment | Q1 2026 | /case-studies/connor-plumbing/ |
+| Connor Plumbing | Google Ads: 104 qualified leads, $89.04 per lead, 21.71% conversion rate | Q1 2026 | same |
+| Connor Plumbing | Local Services Ads: 176 leads at $37 each | Q1 2026 | same |
+| Connor Plumbing | Meta: 8,615 residents reached, 6.13% CTR, $0.45 CPC | Q1 2026 | same |
+| Connor Plumbing | 2026 US Search Award, Best Integrated Campaign | 2026 | same |
+| TLC Drain, Sewer, Water Cleanup | 500+ new users a month, 430% increase | [confirm] | /case-studies/tlc-drain-sewer/ |
+| Pullman Plumbing | 24-second video testimonial from Diane | on /lp/nexstar/ | YouTube |
+
+Fix first:
+- **Two Connor Plumbing case studies are live** (`/case-studies/connor-plumbing/` and `/case-studies/connor-plumbing-case-study/`) with the same title and the same numbers. Keep `/connor-plumbing/` because it carries the award and the total investment. Redirect the other to it after checking which has links and traffic.
+- **The two pages disagree on one benchmark.** One says traditional search cost per lead in plumbing "can easily exceed $100 to $150". The other says $100 to $150 is the typical cost for LSA. Neither cites a source. Remove the benchmark or source it. I have not used it in the copy below.
+- Same for "the industry average conversion rate for home services typically hovers around 3 to 5%". No source. Not used below.
+
+---
+
+# Page 1. Plumbing Marketing pillar (refresh)
+
+| Field | Value |
+|---|---|
+| URL | /who-we-help/home-services/markets/plumbers/ (no change) |
+| Primary keyword | plumbing marketing agency |
+| Secondary | plumber marketing, plumbing marketing company, marketing for plumbers, plumbing lead generation |
+| Intent | Commercial |
+| Parent | Home Services hub |
+| Search Console | 5,377 impressions, 2 clicks in 16 months, avg position 39.7 |
+| Current title | Marketing Systems & Solutions Designed for Plumbers \| beMarketing |
+| New title | Plumbing Marketing Agency for Contractors \| beMarketing |
+| New description | Plumbing marketing built on tracked calls. See how one plumbing company generated 280 leads in a quarter in a campaign that won a 2026 US Search Award. |
+| Current H1 | Marketing Systems Designed for Plumbers |
+| New H1 | Plumbing Marketing That Keeps the Phones Ringing and the Trucks Out |
+
+What is wrong with the current page: it is built on puns ("Flush Your Marketing Woes Away", "Leak-Proof Website Design"), the only statistic is a generic one about national search volume with no source, it names no client and shows no result, and it promises "the top three listings".
+
+## Copy
+
+**H1:** Plumbing Marketing That Keeps the Phones Ringing and the Trucks Out
+
+We help plumbing companies win the emergency call and the high-ticket install, and we track every lead back to the campaign that produced it.
+
+Button: Get a Free Plumbing Marketing Audit · Secondary: See the Connor Plumbing Results
+
+Cluster nav: Plumbing Marketing · Google Ads · Local Services Ads
+
+Proof strip: 2026 US Search Award, Best Integrated Campaign (Connor Plumbing). Nexstar Network Strategic Partner. ServiceTitan Marketing Partner [confirm wording].
+
+**H2:** Plumbing marketing has two jobs
+
+**The emergency.** A pipe bursts and the homeowner calls whoever is at the top of Google with good reviews and a phone number they can tap. You win that with Local Services Ads, search ads, the map and speed.
+
+**The planned job.** Water heaters, repipes, sewer lines, bathroom rough-ins. The homeowner compares two or three companies over a few days. You win that with a website that answers their questions, reviews that mention the job, and a name they already recognize.
+
+Most plumbing marketing treats these as the same thing. They need different campaigns, different pages and different budgets.
+
+**H2:** How a 100-year-old plumber held off the national franchises
+
+Connor Plumbing has served Beaumont, Texas since 1908. When heavily funded franchises moved into the market, word of mouth was no longer enough, and the company had no way to tell which marketing was producing jobs.
+
+We started with tracking. CallRail went on every channel before we scaled a dollar. Then we rebuilt search campaigns around emergency and installation searches, launched Local Services Ads alongside them, and ran Meta campaigns built on the company's century in the community.
+
+In the first quarter of 2026:
+
+- **280 search leads** from a total investment of $21,936
+- **104 qualified Google Ads leads** at $89.04 each, with a 21.71% conversion rate
+- **176 Local Services leads** at $37 each
+- **8,615 local residents reached** on Meta at a 6.13% click-through rate
+
+The work won the 2026 US Search Award for Best Integrated Campaign.
+
+[Read the Connor Plumbing case study](/case-studies/connor-plumbing/)
+
+**H2:** What we manage for plumbing companies
+
+**H3:** [Plumbing Google Ads](/who-we-help/home-services/markets/plumbers/google-ads/)
+Campaigns split by emergency service and by install type, so a clogged drain and a tankless water heater are bid, written and tracked separately.
+
+**H3:** [Plumbing Local Services Ads](/who-we-help/home-services/markets/plumbers/local-services-ads/)
+The Google Guaranteed spot at the top of the page, managed weekly: job types, service area, budget, reviews and lead disputes.
+
+**H3:** Plumbing SEO and Google Maps
+A page for every service and every town you want, and a Google Business Profile that is worked every week. For TLC Drain, Sewer, Water Cleanup, ongoing SEO and location pages took the site to 500+ new users a month. [confirm period] See [home services SEO](/who-we-help/home-services/services/search-engine-optimization/).
+
+**H3:** Plumbing websites
+Fast on a phone, tap-to-call always visible, online booking, and a page per service. See [contractor website design](/who-we-help/home-services/services/website-design-development/).
+
+**H3:** Reviews and reputation
+Review count and rating drive Local Services Ads and the map. We set up a request process after every job. See [reputation management for plumbers](/reputation-management-for-plumbers/).
+
+**H3:** Social, direct mail and media
+[Paid social](/who-we-help/home-services/services/social-advertising/) and [organic social](/who-we-help/home-services/services/organic-social-media/) to stay known before the emergency. [Direct mail](/who-we-help/home-services/services/direct-mail/) for water heater age-outs and membership offers.
+
+**H3:** AI search
+Homeowners are asking assistants who to call. See [AI search optimization for home services](/who-we-help/home-services/services/ai-search/).
+
+**H2:** Tracking comes first
+
+You cannot fix what you cannot measure. Before we change a campaign, every phone number is tracked to its source. Where your field service software allows, we follow the lead to a booked job and an invoice. Then the budget moves toward what books.
+
+Related: [connecting field service software to your campaigns](/maximize-plumbing-and-hvac-revenue-by-connecting-your-field-service-software-to-your-marketing-campaigns/) and [automating follow-ups so you stop losing leads](/stop-losing-plumbing-and-electrical-leads-by-automating-your-follow-ups/).
+
+**H2:** What plumbing clients say
+
+[Embed the Pullman Plumbing video testimonial from Diane, 24 seconds, already on /lp/nexstar/.]
+
+[confirm: one more named plumbing quote]
+
+**H2:** Why plumbers choose beMarketing
+
+- **Award-winning plumbing work.** 2026 US Search Award for the Connor Plumbing campaign.
+- **Nexstar Network Strategic Partner.** [Nexstar members start here](/lp/nexstar/).
+- **One team.** Search, ads, web, creative and media in one place.
+- **A named account manager.**
+- **Reporting on booked jobs,** not impressions.
+
+**H2:** Plumbing marketing FAQs
+
+**How much should a plumbing company spend on marketing?**
+We work back from the number of booked jobs you want, your average ticket and your close rate. Connor Plumbing's first quarter was a $21,936 total investment. Yours will depend on your market and goals. See [pricing estimates](/how-we-help/pricing-estimates/).
+
+**What works fastest for plumbers?**
+Local Services Ads and Google Ads. Both can produce calls within weeks.
+
+**Can you help us get more water heater and repipe jobs, not just drain calls?**
+Yes. That is what separating campaigns by job type is for.
+
+**We are a small independent. Can we compete with franchises?**
+Yes. You will not outspend them. You can out-target them and out-local them. That is the Connor Plumbing story.
+
+**Do you work with plumbers outside Pennsylvania?**
+Yes. Connor Plumbing is in Texas.
+
+**Do you also handle HVAC if we do both?**
+Yes. See [HVAC marketing](/who-we-help/home-services/markets/hvac/).
+
+**H2:** Find out where your plumbing leads are leaking
+
+Button: Get a Free Plumbing Marketing Audit
+
+Schema: Service + FAQPage. VideoObject for the Pullman testimonial.
+
+## Links out
+Hub, both spokes, 5 cross-trade service pages, Connor and TLC case studies, HVAC pillar, /lp/nexstar/, pricing, 3 blog posts.
+
+---
+
+# Page 2. Plumbing Google Ads (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/plumbers/google-ads/ |
+| Primary keyword | plumbing google ads |
+| Secondary | plumbing ppc, plumber ppc agency, google ads for plumbers, plumbing ppc management |
+| Intent | Commercial |
+| Parent | Plumbing pillar. Cross-trade parent: /services/pay-per-click/ |
+| Title | Plumbing Google Ads & PPC Management \| beMarketing |
+| Description | Google Ads management for plumbing companies. One client generated 104 qualified search leads at $89.04 each with a 21.71% conversion rate in a quarter. |
+| H1 | Google Ads for Plumbers, Built Around the Jobs You Want |
+
+## Copy
+
+**H1:** Google Ads for Plumbers, Built Around the Jobs You Want
+
+When a pipe bursts, nobody scrolls. They search and they call. Google Ads puts you at the top of that search. Whether it makes you money depends on how the account is built.
+
+Button: Get a Free Google Ads Account Review
+
+[Cluster nav]
+
+**H2:** Where plumbing ad budgets leak
+
+- One campaign for everything, so a $150 drain call and a $9,000 repipe get the same bid.
+- No negative keywords. Budget goes to "plumber salary", "plumbing supply near me" and DIY searches.
+- Ads showing in towns you do not serve.
+- "Conversions" that count every call, including wrong numbers and vendors.
+- No call tracking, so nobody knows which keyword made the phone ring.
+
+**H2:** How we build plumbing accounts
+
+**H3:** Tracking before spend
+Call tracking on every campaign first. On Connor Plumbing there was no historical cost per lead to benchmark against. We built the tracking layer before anything else so every later decision was made on real data.
+
+**H3:** Campaigns by job type
+Emergency service, drains, water heaters, sewer and repipe, each with its own keywords, ads, budget and landing page.
+
+**H3:** Offers in the ad
+Connor's ads led with a waived diagnostic fee and same-day service. Strong, specific offers are why the search conversion rate reached 21.71%.
+
+**H3:** Service-area targeting
+Zip codes and radius that match your dispatch map.
+
+**H3:** Ad scheduling
+Heavier when your phones are staffed. After-hours emergency campaigns only if you actually answer.
+
+**H3:** Run with Local Services Ads
+Search ads and [Local Services Ads](/who-we-help/home-services/markets/plumbers/local-services-ads/) share the top of the page. We manage them as one budget.
+
+**H2:** Results
+
+**Connor Plumbing, Q1 2026.** 104 qualified leads from Google Search at $89.04 per lead and a 21.71% conversion rate. Combined with Local Services Ads, 280 leads in the quarter. 2026 US Search Award for Best Integrated Campaign. [Read the case study](/case-studies/connor-plumbing/)
+
+**Same method, electrical.** Raynor Services needed electrical leads in a market that had turned competitive. A new campaign produced 318 conversions at $51.14 each over four months. [Read the case study](/case-studies/raynor-services/)
+
+**H2:** Plumbing Google Ads FAQs
+
+**How much should a plumber spend on Google Ads?**
+It depends on market size and how many jobs you want from paid search. We size it from your booked-job target and show the math first.
+
+**Can you target only water heaters or sewer work?**
+Yes. Campaigns are built by job type so you can push the work with the best margin.
+
+**What about after-hours emergencies?**
+We run them if you answer the phone. Paying for a 2 a.m. click that goes to voicemail is waste.
+
+**Who owns the account?**
+[confirm policy]
+
+**Can you take over our existing account?**
+Yes. We audit it and keep what works.
+
+**H2:** Get a second opinion on your Google Ads account
+
+Button: Get a Free Google Ads Account Review
+
+## Links out
+Plumbing pillar, home services Google Ads page, Plumbing LSA spoke, Connor and Raynor case studies, /how-to-get-more-plumbing-leads-a-blueprint-for-consistent-growth/.
+
+---
+
+# Page 3. Plumbing Local Services Ads (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/plumbers/local-services-ads/ |
+| Primary keyword | plumbing local services ads |
+| Secondary | lsa management for plumbers, google local services ads for plumbers, google guaranteed plumber |
+| Intent | Commercial. Matches the tracked AI prompt "Who should manage Local Services Ads for a plumbing company?" |
+| Parent | Plumbing pillar. Cross-trade parent: /services/local-services-ads/ |
+| Title | Local Services Ads for Plumbers \| beMarketing |
+| Description | Local Services Ads management for plumbing companies. One client received 176 leads at $37 each in a single quarter. Profile, reviews and disputes handled. |
+| H1 | Local Services Ads Management for Plumbing Companies |
+
+## Copy
+
+**H1:** Local Services Ads Management for Plumbing Companies
+
+For an emergency plumbing search, Local Services Ads are the first thing a homeowner sees: three companies, a Google Guaranteed badge, star ratings and a call button. You pay only when someone contacts you. If you are a plumber and you are not managing this placement closely, you are giving away your cheapest leads.
+
+Button: Get a Free LSA Review
+
+[Cluster nav]
+
+**H2:** 176 leads at $37 each
+
+In the first quarter of 2026, Connor Plumbing in Beaumont, Texas received 176 Local Services leads at $37 per lead. Those ran alongside Google Search campaigns that added another 104 leads. The combined campaign won the 2026 US Search Award for Best Integrated Campaign.
+
+[Read the Connor Plumbing case study](/case-studies/connor-plumbing/)
+
+**H2:** Who should manage your Local Services Ads
+
+Someone who does five things every week:
+
+1. **Checks the leads.** Listens to calls, marks which ones booked, and disputes the ones that do not qualify.
+2. **Watches the budget against your board.** More when you are light, less when you are slammed.
+3. **Keeps job types and service area tight.** So you get water heater calls in your towns, not handyman requests two counties away.
+4. **Keeps reviews coming.** Review count and rating are the biggest thing you control in how often Google shows you.
+5. **Keeps the paperwork current.** An expired license or insurance document switches the ads off without warning.
+
+That can be a person on your team if they have the time. Usually they do not. It is what we do.
+
+**H2:** What we manage
+
+**H3:** Profile, verification and documents
+**H3:** Job types and service area
+**H3:** Weekly budget
+**H3:** Review requests after every job, honest and unfiltered
+**H3:** Lead review and disputes
+**H3:** Tracking leads to booked jobs and revenue
+
+**H2:** LSA plus search ads plus the map
+
+On one emergency search, a homeowner can see you in Local Services Ads, in a search ad and on the map. Showing up three times is how you become the obvious call. We manage LSA with [plumbing Google Ads](/who-we-help/home-services/markets/plumbers/google-ads/) and [SEO](/who-we-help/home-services/services/search-engine-optimization/) as one plan.
+
+**H2:** Keeping up with Google
+
+- [How Local Services Ads help plumbers and electricians win more leads](/stop-losing-jobs-how-google-local-services-ads-help-plumbers-and-electricians-win-more-leads/)
+- [Google's new LSA policies and your home service business](/google-new-lsa-policies-impact-your-home-service-business-and-how-to-stay-competitive/)
+
+**H2:** Plumbing LSA FAQs
+
+**What does a plumbing Local Services lead cost?**
+It varies by market and job type. Connor Plumbing's leads were $37 each in Q1 2026. We report your actual number every month.
+
+**Can I choose which jobs I get leads for?**
+Yes. Job types can be switched on and off.
+
+**What if a lead is junk?**
+We dispute it within Google's rules so you get the credit.
+
+**How many reviews do I need?**
+There is no magic number. More recent reviews and a higher rating mean you show more often.
+
+**Does this work for HVAC too?**
+Yes. See [HVAC Local Services Ads](/who-we-help/home-services/markets/hvac/local-services-ads/). Frank's AC recorded $56,292 in attributed revenue from $1,787 in spend in one quarter.
+
+**H2:** Find out what your LSA profile is leaving on the table
+
+Button: Get a Free LSA Review
+
+## Links out
+Plumbing pillar, home services LSA page, Plumbing Google Ads spoke, HVAC LSA spoke, Connor and Frank's AC case studies, two LSA blog posts.
+
+---
+
+# Internal linking for the cluster
+
+| From | To | Anchor |
+|---|---|---|
+| Home Services hub | Plumbing pillar | Plumbing marketing |
+| Plumbing pillar | both spokes | H3 headings |
+| Each spoke | Plumbing pillar | Plumbing marketing (cluster nav and one body link) |
+| Each spoke | cross-trade parent | as written |
+| Spokes | each other | as written |
+| HVAC LSA spoke | Plumbing LSA spoke | already in the HVAC copy FAQ: point "Does this work for plumbing too?" here |
+| /case-studies/connor-plumbing/ | Plumbing pillar, Plumbing Google Ads, Plumbing LSA | plumbing marketing, Google Ads for plumbers, Local Services Ads for plumbers |
+| /case-studies/tlc-drain-sewer/ | Plumbing pillar | plumbing marketing |
+| /how-to-get-more-plumbing-leads-a-blueprint-for-consistent-growth/ | Plumbing pillar | plumbing marketing |
+| /5-marketing-strategies-for-plumbers-to-grow-revenue/ | Plumbing pillar | plumbing marketing agency |
+| /stop-losing-jobs-how-google-local-services-ads-help-plumbers-and-electricians-win-more-leads/ | Plumbing LSA | Local Services Ads management for plumbers |
+| /reputation-management-for-plumbers/ | Plumbing LSA, Plumbing pillar | contextual |
+| /social-media-marketing-strategies-for-plumbing-businesses/ | organic social page, Plumbing pillar | contextual |
+| /stop-losing-plumbing-and-electrical-leads-by-automating-your-follow-ups/ | Plumbing pillar | contextual |
+| /using-ai-to-write-plumbing-service-pages-that-actually-rank-in-2026/ | home services SEO page | contextual |
+| /lp/nexstar/ | Plumbing pillar | plumbing marketing |
+
+# Supporting articles to write next
+
+1. How to Choose a Plumbing Marketing Agency (already on the 12-week calendar). Links to the pillar. Uses Connor as the worked example of what to ask for: tracking first, results by channel, total investment disclosed.
+2. Local Services Ads vs Google Ads for Plumbers. Links to both spokes. Uses the $37 and $89.04 numbers side by side.
+3. How an Independent Plumber Competes With National Franchises. Links to the pillar. The Connor story told for owners, not for award judges.
+
+# Publication QA
+
+Same checklist as the HVAC cluster (05-hvac-cluster.md), plus:
+- [ ] Only one Connor Plumbing case study URL is live and every link points to it
+- [ ] No unsourced industry benchmark appears on any plumbing page
+- [ ] Pullman Plumbing video permission confirmed for use outside the Nexstar page
