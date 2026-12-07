@@ -1,6 +1,6 @@
 # beMarketing Search Authority Accelerator
 
-Sessions 1 to 5, Dec 7, 2026. 17 pages were published Dec 7 (four trade pillars rebuilt, 13 new pages). See 06-access-and-implementation.md and the Change Log tab in the workbook.
+Sessions 1 to 5, Dec 7, 2026. 17 pages were published Dec 7, 30 blog posts now link into them, and 10 case studies have new descriptions (four trade pillars rebuilt, 13 new pages). See 06-access-and-implementation.md and the Change Log tab in the workbook.
 
 | File | What it is | Status |
 |---|---|---|
@@ -16,6 +16,7 @@ Sessions 1 to 5, Dec 7, 2026. 17 pages were published Dec 7 (four trade pillars 
 | 11-gbp-improvement-plan.md | Google Business Profile plan: facts, reviews process, settings, posts, measures | Drafted, profile not yet read |
 | 12-third-party-authority-matrix.md | 30 off-site targets in four tiers with state, action, owner and hours | Drafted, 9 rows not checked |
 | 13-held-back-at-publish.txt | The 45 unconfirmed items left out of the live pages | Needs answers from the confirm list |
+| 14-needs-admin-access.md | One handoff list of everything blocked for the Editor login | Ready for whoever has admin |
 | tools/ | build_pages.py turns the cluster copy into styled, publish-ready page blocks | Working |
 | 06-access-and-implementation.md | Site stack, access needed, quick fixes, sprint status, decisions | Drafted |
 | sop/ | Hub-and-spoke SOP, content brief template, publication QA checklist, AI content playbook, client architecture templates, ClickUp templates and import CSV, team training guide, weekly report template | Drafted |

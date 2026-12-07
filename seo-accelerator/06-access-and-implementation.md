@@ -150,3 +150,12 @@ Checked on every page: returns 200, index and follow, in the page sitemap, one v
 **Not done:** homepage and Home Services hub body copy (Elementor layouts, many open confirm items), three cross-trade service page rewrites and two light refreshes (existing Elementor pages), the twelve blog posts, links from 30 existing blog posts, case study metadata, footer phone link, menu links, the Clays placeholder.
 
 **Rollback:** new pages, set status to draft. Rebuilt pages, see the workbook Change Log.
+
+
+## Blog links and case study metadata, Dec 7
+
+- **30 blog posts** now carry one link to their mapped pillar or spoke. 17 use a phrase already in the post. 13 got one added sentence. All 30 show at the normal URL.
+- **5 dead /contact-us/ links** in blog posts now point to /contact/. Two of them had been wrapped in a Google search URL.
+- **10 case studies** have result-led meta descriptions, set through the excerpt field.
+- **Not possible with this login:** case study SEO titles (Yoast fields closed to Editors) and links inside case study bodies (Elementor documents). Both are in `14-needs-admin-access.md` ready to paste.
+- `/digital-marketing-trends-for-roofing-in-2026/` already linked to the roofing pillar and was left alone. `/hvac-marketing-strategies-for-2022-success/` was left alone pending the update-or-redirect decision.
