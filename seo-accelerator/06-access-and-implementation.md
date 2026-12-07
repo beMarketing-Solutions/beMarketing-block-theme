@@ -106,10 +106,22 @@ Login `claude-seo` works over the REST API. Role: Editor. Checked with read-only
 
 The HVAC description was published without "Nexstar Strategic Partner" because that wording is still on the confirm list.
 
-The page cache (NitroPack) keeps old copies for about 10 minutes after a change.
+**Cache, checked 40 minutes after the changes:** NitroPack is still serving old copies of the homepage, the HVAC page, nine of the ten hubs and the Home Services hub title. Every change is correct when the cache is bypassed. Re-saving the pages did not clear it and the Editor login cannot purge it. Someone with admin access needs to purge the NitroPack cache once. Until then visitors and Google see the old versions.
 
 Full before-and-after values are in the workbook Change Log tab.
 
 ### Credential handling
 
 The application password was sent in chat. It is stored only in the session scratch folder, which is wiped when the session ends, and is not in this repository. Because it has been in a chat transcript, revoke it and issue a new one through the secure form when convenient: Users, claude-seo, Application Passwords, Revoke.
+
+
+### HVAC spoke layout, Dec 7
+
+The five HVAC spoke drafts (11158, 11172 to 11175) now carry a styled layout: hero with breadcrumb, cluster nav, card grids, results cards, FAQ rows, closing call to action, plus Service and FAQPage schema. Built by `tools/build_spokes.py` from the copy in `05-hvac-cluster.md`, so a copy change is a rebuild, not a redesign.
+
+- Brand colors #00497C, #007cc4 and #febf3b. Font follows the site (Montserrat). The site does not load Work Sans or Casper anywhere, so using them on five pages would make those pages look unlike the rest of the site.
+- Checked by rendering WordPress's own output inside the live header and footer at 1440 and 390 px wide. One H1 per page, no sideways scroll.
+- Every `[confirm]` shows on the draft as a red dashed flag so it cannot be published by accident. Open flags: SEO 1, Google Ads 2, Website Design 5, Local Services Ads 0, AI Search 0.
+- Calls to action are buttons to /free-consultation/. No form is embedded.
+
+**Found while building:** the two "forms" on the live HVAC page are not forms. They are input boxes and a button with no form tag, no script and no Gravity Forms behind them. Nothing a visitor types there is sent anywhere. This is the page with 18,233 impressions.
