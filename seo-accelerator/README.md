@@ -1,6 +1,6 @@
 # beMarketing Search Authority Accelerator
 
-Sessions 1 and 2, Dec 7, 2026. Nothing in this folder has been published to bemarketing.com.
+Sessions 1 to 3, Dec 7, 2026. Nothing in this folder has been published to bemarketing.com.
 
 | File | What it is | Status |
 |---|---|---|
@@ -11,6 +11,8 @@ Sessions 1 and 2, Dec 7, 2026. Nothing in this folder has been published to bema
 | 05-hvac-cluster.md | HVAC pillar refresh plus five new spoke pages, full copy | Drafted |
 | 07-home-services-service-pages.md | Seven cross-trade service pages: 3 rewrites, 2 light refreshes, 2 new (LSA, AI search) | Drafted |
 | 08-plumbing-cluster.md | Plumbing pillar refresh plus Google Ads and Local Services Ads spokes | Drafted |
+| 09-roofing-cluster.md | Roofing pillar refresh plus SEO, Google Ads and Website Design spokes | Drafted |
+| 10-electrical-cluster.md | Electrical pillar refresh plus Google Ads spoke | Drafted |
 | 06-access-and-implementation.md | Site stack, access needed, quick fixes, sprint status, decisions | Drafted |
 | beMarketing-SEO-Workbook.xlsx | Tracker, tech backlog, metadata, link matrix, 1,203-URL inventory, redirecting links, confirm list, change log | Built from crawl |
 

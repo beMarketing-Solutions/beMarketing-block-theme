@@ -22,11 +22,11 @@ beMarketing homepage
 |   |   +-- HVAC Website Design        .../markets/hvac/website-design/                 (NEW)
 |   |   +-- HVAC AI Search             .../markets/hvac/ai-search/                      (NEW)
 |   |
-|   +-- Plumbing Marketing             .../markets/plumbers/                            (REFRESH, sprint day 6)
+|   +-- Plumbing Marketing             .../markets/plumbers/                            (REFRESH, drafted)
 |   |   +-- Google Ads, LSA            (NEW, proof: Connor Plumbing. SEO spoke held: no plumbing SEO result with lead numbers yet)
-|   +-- Roofing Marketing              .../markets/roofers/                             (REFRESH, sprint day 7)
+|   +-- Roofing Marketing              .../markets/roofers/                             (REFRESH, drafted)
 |   |   +-- SEO, Google Ads, Website Design   (NEW, proof: Porter, Glick's, Bachman's)
-|   +-- Electrical Marketing           .../markets/electricians/                        (REFRESH, sprint day 8)
+|   +-- Electrical Marketing           .../markets/electricians/                        (REFRESH, drafted)
 |   |   +-- Google Ads only to start   (proof: Raynor Services)
 |   +-- Landscapers, Painters, Pest Control, Restoration, Movers   (KEEP as is, no spokes yet)
 |   |
