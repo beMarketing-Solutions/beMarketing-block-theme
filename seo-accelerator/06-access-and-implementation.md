@@ -125,3 +125,28 @@ The five HVAC spoke drafts (11158, 11172 to 11175) now carry a styled layout: he
 - Calls to action are buttons to /free-consultation/. No form is embedded.
 
 **Found while building:** the two "forms" on the live HVAC page are not forms. They are input boxes and a button with no form tag, no script and no Gravity Forms behind them. Nothing a visitor types there is sent anywhere. This is the page with 18,233 impressions.
+
+
+## Published Dec 7, 2026 (approved by Brandon in session)
+
+17 pages went live through `tools/build_pages.py` in publish mode.
+
+| Cluster | Live pages |
+|---|---|
+| HVAC | Pillar (rebuilt) plus SEO, Google Ads, Local Services Ads, Website Design, AI Search |
+| Plumbing | Pillar (rebuilt) plus Google Ads, Local Services Ads |
+| Roofing | Pillar (rebuilt) plus SEO, Google Ads, Website Design |
+| Electrical | Pillar (rebuilt) plus Google Ads |
+| Cross-trade | Local Services Ads, AI Search under /who-we-help/home-services/services/ |
+
+Checked on every page: returns 200, index and follow, in the page sitemap, one visible H1, title and description as planned, WordPress output identical to what was sent, and all 55 distinct internal links return 200.
+
+**Rule applied at publish:** anything still carrying a `[confirm]` flag was left out, not published. 45 items were held back and are listed in `13-held-back-at-publish.txt`. The three flags that were only about a missing reporting period were removed and the published case study numbers kept. Answering the confirm list and re-running the builder puts the held items back.
+
+**Cache:** the 13 new pages are served to everyone. The four rebuilt trade pages are correct at the source but NitroPack still serves the old versions at the normal URL, along with the homepage title and nine hub nofollow fixes from earlier. One NitroPack purge by an admin clears all of it.
+
+**The HVAC rebuild removed** the two non-working forms and the unsourced "200+ clients" and "4.8 star" stats. Calls to action are now buttons to /free-consultation/.
+
+**Not done:** homepage and Home Services hub body copy (Elementor layouts, many open confirm items), three cross-trade service page rewrites and two light refreshes (existing Elementor pages), the twelve blog posts, links from 30 existing blog posts, case study metadata, footer phone link, menu links, the Clays placeholder.
+
+**Rollback:** new pages, set status to draft. Rebuilt pages, see the workbook Change Log.
