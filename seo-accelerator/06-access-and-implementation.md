@@ -93,6 +93,7 @@ Login `claude-seo` works over the REST API. Role: Editor. Checked with read-only
 | Date | Item | State |
 |---|---|---|
 | Dec 7 | Page 11158, HVAC SEO spoke, child of the HVAC page | Draft. Copy, Yoast title, description and focus keyword. No layout. Returns 404 logged out and is not in the sitemap |
+| Dec 7 | Pages 11172 (Google Ads), 11173 (Local Services Ads), 11174 (Website Design), 11175 (AI Search), children of the HVAC page | Drafts. Same as above |
 
 ### Live changes, Dec 7 (approved by Brandon in session)
 
