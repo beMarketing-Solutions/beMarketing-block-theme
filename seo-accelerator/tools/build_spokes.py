@@ -20,11 +20,11 @@ CSS = """
 #bem-spoke *{box-sizing:border-box}
 #bem-spoke .bs-wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 #bem-spoke .bs-narrow{max-width:820px}
-#bem-spoke a{color:#007cc4;text-decoration:underline;text-underline-offset:3px}
-#bem-spoke a:hover{color:#00497C}
-#bem-spoke h1,#bem-spoke h2,#bem-spoke h3{font-family:inherit;color:#00497C;line-height:1.2;margin:0}
+#bem-spoke a{color:#161616;text-decoration:underline;text-decoration-color:#febf3b;text-decoration-thickness:2px;text-underline-offset:3px}
+#bem-spoke a:hover{color:#8a6100}#bem-spoke .bs-hero a:not(.bs-btn),#bem-spoke .bs-cta a:not(.bs-btn){color:#febf3b}
+#bem-spoke h1,#bem-spoke h2,#bem-spoke h3{font-family:inherit;color:#161616;line-height:1.2;margin:0}
 #bem-spoke p{margin:0 0 16px}
-#bem-spoke .bs-hero{background:linear-gradient(135deg,#00497C 0%,#007cc4 100%);color:#fff;padding:150px 0 64px}
+#bem-spoke .bs-hero{background:linear-gradient(135deg,#161616 0%,#2b2b2b 100%);color:#fff;padding:150px 0 64px}
 #bem-spoke .bs-crumb{font-size:14px;margin-bottom:18px;color:rgba(255,255,255,.85)}
 #bem-spoke .bs-crumb a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
 #bem-spoke .bs-eyebrow{display:inline-block;background:rgba(254,191,59,.18);border:1px solid rgba(254,191,59,.55);color:#febf3b;padding:5px 14px;border-radius:50px;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:18px}
@@ -34,23 +34,23 @@ CSS = """
 #bem-spoke .bs-btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
 #bem-spoke .bs-nav{background:#fff;border-bottom:1px solid #e5e7eb}
 #bem-spoke .bs-nav .bs-wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
-#bem-spoke .bs-nav a,#bem-spoke .bs-nav span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:50px;text-decoration:none;border:1px solid #d1d5db;color:#00497C;background:#fff}
-#bem-spoke .bs-nav a:hover{border-color:#007cc4;color:#007cc4}
-#bem-spoke .bs-nav span{background:#00497C;border-color:#00497C;color:#fff}
+#bem-spoke .bs-nav a,#bem-spoke .bs-nav span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:50px;text-decoration:none;border:1px solid #d1d5db;color:#161616;background:#fff}
+#bem-spoke .bs-nav a:hover{border-color:#febf3b;color:#161616;background:#fff8e6}
+#bem-spoke .bs-nav span{background:#161616;border-color:#161616;color:#fff}
 #bem-spoke .bs-sec{padding:64px 0}
 #bem-spoke .bs-alt{background:#f5f7fa}
 #bem-spoke .bs-sec h2{font-size:32px;font-weight:800;margin-bottom:18px}
 #bem-spoke .bs-sec h2:after{content:"";display:block;width:56px;height:4px;background:#febf3b;border-radius:2px;margin-top:12px}
 #bem-spoke .bs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:28px}
-#bem-spoke .bs-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #007cc4;border-radius:10px;padding:24px}
+#bem-spoke .bs-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #febf3b;border-radius:10px;padding:24px}
 #bem-spoke .bs-card h3{font-size:19px;font-weight:700;margin-bottom:10px}
 #bem-spoke .bs-card p{font-size:16px;margin-bottom:10px}
 #bem-spoke .bs-card p:last-child{margin-bottom:0}
 #bem-spoke ul.bs-list{list-style:none;margin:8px 0 20px;padding:0}
 #bem-spoke ul.bs-list li{position:relative;padding:0 0 0 30px;margin:0 0 12px}
-#bem-spoke ul.bs-list li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:3px solid #007cc4;border-bottom:3px solid #007cc4;transform:rotate(-45deg)}
+#bem-spoke ul.bs-list li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:3px solid #febf3b;border-bottom:3px solid #febf3b;transform:rotate(-45deg)}
 #bem-spoke .bs-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:28px}
-#bem-spoke .bs-result{background:#00497C;color:#fff;border-radius:10px;padding:24px;display:flex;flex-direction:column}
+#bem-spoke .bs-result{background:#161616;color:#fff;border-radius:10px;padding:24px;display:flex;flex-direction:column}
 #bem-spoke .bs-result .bs-client{color:#febf3b;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
 #bem-spoke .bs-result p{font-size:17px;font-weight:600;line-height:1.45;flex:1}
 #bem-spoke .bs-result a{color:#fff;font-size:15px;font-weight:600}
@@ -60,7 +60,7 @@ CSS = """
 #bem-spoke .bs-q{border-bottom:1px solid #e5e7eb;padding:22px 0}
 #bem-spoke .bs-q h3{font-size:19px;font-weight:700;margin-bottom:8px}
 #bem-spoke .bs-q p{margin:0}
-#bem-spoke .bs-cta{background:linear-gradient(135deg,#00497C 0%,#007cc4 100%);text-align:center;padding:72px 0}
+#bem-spoke .bs-cta{background:linear-gradient(135deg,#161616 0%,#2b2b2b 100%);text-align:center;padding:72px 0}
 #bem-spoke .bs-cta h2{color:#fff;font-size:34px;font-weight:800;margin-bottom:10px}
 #bem-spoke .bs-cta h2:after{display:none}
 #bem-spoke .bs-cta p{color:rgba(255,255,255,.9);max-width:640px;margin:0 auto 10px}
