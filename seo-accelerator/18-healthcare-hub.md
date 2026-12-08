@@ -1,4 +1,6 @@
-# 18. Healthcare hub (draft, Dec 8, 2026)
+# 18. Healthcare hub (LIVE since Dec 8, 2026)
+
+Published on page 3434 on Brandon's "Launch". The two [confirm] lines below were left out of the live page. Rollback: clear the page content and set the template back to Default. Review page 11411 is now a draft.
 
 The homepage H1 now says "Home Services & Healthcare Marketing Agency" and the live healthcare hub (/who-we-help/healthcare/, page 3434) has no H1, a generic title ("Cutting Edge Marketing Tactics to Improve Your Business") and slogan tiles. This is the replacement hub. Every number comes from a case study already published on bemarketing.com. [confirm] marks what needs a yes before publishing.
 
