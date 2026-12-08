@@ -20,7 +20,7 @@ FORMCSS='<style>'+''.join([
  P+'.gform_confirmation_message{font-size:15px;color:var(--b15-ink)}',P+'.validation_message,'+P+'.gform_validation_errors{color:#b42318;font-size:12px}',
  '@media(max-width:600px){'+P+'.gfield--type-phone,'+P+'.gfield--type-email{grid-column:span 2}}'])+'</style>'
 def top_con(name,children,tag='div'): return con(children,'bem15 bem15-'+name,tag,'v15 '+name)
-data=[top_con('header',[htmlw(HEADER,'header')],'header'),
+data=[top_con('header',[htmlw(top if os.environ.get('B15_FILE') else HEADER,'header')],'header'),
  top_con('audit-request',[con([con([htmlw(intro,'Intro'),
      con([htmlw(FORMCSS+'<span class="eyebrow">Start here</span><h2>Request your<br/>free marketing audit.</h2>','Form heading'),
           w('shortcode',{'shortcode':'[gravityform id="44" title="false" description="false" ajax="true" field_values="svc=Free Marketing Audit"]'},'Gravity Form 44')],'b15c audit-form-panel','div','Form panel','id|bs-form')
@@ -28,4 +28,4 @@ data=[top_con('header',[htmlw(HEADER,'header')],'header'),
  top_con('audit-scope',[htmlw(scope_sec,'What the review answers')]),
  top_con('footer',[htmlw(FOOTER,'footer')],'footer'),
  top_con('dialogs-schema-js',[htmlw(DIALOGS+JS,'dialogs + script')])]
-print(push(data))
+print(push(data,open('css_audit_pruned.css').read() if os.environ.get('B15_FILE') else None))

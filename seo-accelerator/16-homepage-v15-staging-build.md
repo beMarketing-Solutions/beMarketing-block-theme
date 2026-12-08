@@ -16,7 +16,7 @@ The password is in the session chat, not in this repo. Neither page is linked fr
 - 164 containers named after the approved design's own class names (hero, case showcase, audience four and so on).
 - Native widgets: 98 Heading, 71 Text Editor, 23 Button, 26 Image. Text, links and images are edited in the normal Elementor panel.
 - 18 HTML widgets remain for things Elementor has no widget for: the header and mega menu, the footer, the two moving logo rows, the partner ribbon, the hero video and its pause button, one SVG line, the "More Hot Honey episodes" toggle, and the block that holds the page CSS, schema and script.
-- Styling is the approved CSS, not Elementor style controls. It lives in the first HTML widget ("Header + page CSS"), scoped to `body.page-id-11360`. Widget wrappers carry `m-` classes so the approved CSS reaches the widget inside. Changing a colour or size in Elementor's Style tab will often be overridden by that CSS; change the CSS instead.
+- Styling is the approved CSS, not Elementor style controls. It lives in the page's Custom CSS (Page Settings > Advanced > Custom CSS), scoped to `body.page-id-11360`. Widget wrappers carry `m-` classes so the approved CSS reaches the widget inside. Changing a colour or size in Elementor's Style tab will often be overridden by that CSS; change the CSS instead.
 - Images are media library attachments (prefix `bem-v15-`) with alt text set on the attachment.
 
 ## Free Marketing Audit page
@@ -45,7 +45,7 @@ The password is in the session chat, not in this repo. Neither page is linked fr
 | Opening the page in the Elementor editor | Not verified. This login has no browser session, only the API. The front end renders from the saved data, so the structure is valid, but Cecile should open it once and confirm the Navigator looks right before editing. |
 | Text Editor widgets on small tags | 18 widgets hold a `small` or `strong` tag. If one is edited in the visual tab Elementor may wrap it in a paragraph. Edit those in the Text tab. |
 | Header and footer as Theme Builder templates | Not done. They sit on each page as HTML widgets. |
-| Page CSS weight | About 335KB inline including two embedded fonts. Fine for staging. Move it to a stylesheet file and prune unused rules before launch. |
+| Page CSS weight | Done Dec 8. Unused rules removed and the CSS moved from an inline block into each page's Elementor Custom CSS (Page Settings > Advanced), so it is served as a cached stylesheet. Homepage: 335KB inline down to a 67KB compressed file. Renders checked identical before and after, including mega menu and mobile menu. |
 | Team, testimonials, awards, resource guides | Team goes to /meet-our-team/. Testimonials and awards go to /about/, guides to /blog/, until those pages exist. |
 | Scroll reveal animations | Left out. |
 | Phone number | Done Dec 8. Both pages use (484) 261-1149, the number on the live site. The approved file had (484) 246-8504. |
@@ -58,7 +58,7 @@ From a folder holding `auth.cfg`, the v15 SEO build (`tools/build_v15_seo.py` ou
 
 1. `python3 tools/v15_dump_home.py` writes the scoped source page.
 2. `node tools/v15_convert.js` maps it to Elementor elements (needs `media_ids.json` from `wp/v2/media?search=bem-v15`).
-3. `python3 tools/build_v15_native.py` adds the widget-aware CSS and saves to page 11360.
+3. `python3 tools/build_v15_native.py` adds the widget-aware CSS and saves to page 11360. Run once without `B15_FILE`, then `tools/v15_prunelib.py` against the live page, then again with `B15_FILE=1` to move the pruned CSS into the page stylesheet.
 4. `python3 tools/build_v15_audit.py` saves the audit page to 11362.
 
 ## Release steps when approved

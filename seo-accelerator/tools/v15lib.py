@@ -172,13 +172,15 @@ def w(kind,settings,title=''):
     return {'id':rid(),'elType':'widget','widgetType':kind,'isInner':False,'settings':settings,'elements':[]}
 def htmlw(h,title=''): return w('html',{'html':h},title)
 def fix(data): return json.loads(json.dumps(data).replace('var(--line)','var(--b15-line)'))
-def push(data):
+def push(data,page_css=None):
     data=fix(data)
     def mark(e,top=True):
         e['isInner']=not top
         for c in e.get('elements',[]): mark(c,False)
     for e in data: mark(e)
-    body=json.dumps({"meta":{"_elementor_edit_mode":"builder","_elementor_template_type":"wp-page","_elementor_data":json.dumps(data)}})
+    meta={"_elementor_edit_mode":"builder","_elementor_template_type":"wp-page","_elementor_data":json.dumps(data)}
+    if page_css is not None: meta["_elementor_page_settings"]={"custom_css":page_css}
+    body=json.dumps({"meta":meta})
     open('put_%s.json'%PID,'w').write(body)
     r=subprocess.run(['curl','-s','-K',AUTH,'-X','POST','-H','Content-Type: application/json','--data-binary','@put_%s.json'%PID,API+'pages/'+PID,'-o','/dev/null','-w','%{http_code}'],capture_output=True,text=True)
     subprocess.run(['curl','-s','-K',AUTH,'-X','DELETE',B+'/wp-json/elementor/v1/cache','-o','/dev/null'])
