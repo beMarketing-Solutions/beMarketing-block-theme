@@ -10,8 +10,8 @@
 - Header tiles for Franchises and Legal now point to their own pages.
 - /lp/home-services/ set to noindex, follow.
 - Connor Plumbing duplicate redirected to /case-studies/connor-plumbing/.
-- Short lead form (Gravity Forms 44, four fields) added to all 17 pillar and spoke pages.
-- Agency and company wording added to titles, H1s and body copy.
+- Short lead form (Gravity Forms 44) added to all 17 pillar and spoke pages, feeding email and the Project Request Zaps. Tested end to end.
+- Agency and company wording added to titles, H1s, a unique About paragraph and one FAQ per page.
 - Three site examples added to the HVAC website design page.
 
 ## 1. Case study links to the new pages (20 minutes, Elementor editor)
@@ -37,9 +37,9 @@ Case study bodies are Elementor documents. The API can change the stored text bu
 
 Also in the Elementor editor: delete "(insert stat about attention spans)" from the Clays Climate Control case study.
 
-## 2. Send one test entry through the new form (2 minutes)
+## 2. Check what the Zaps did with the test lead (5 minutes)
 
-Form 44 renders and validates on every page. No test entry was submitted, so the notification email to info@, Brandon, nweikel@ and hcamacho@ has not been seen arriving. Fill it in once from any spoke page and confirm the email lands. If leads should also go to a CRM or Zapier, add that feed to form 44.
+Form 44 now sends to the four inboxes and to the same two Zaps as the Project Request form. One test entry went through on Dec 8 from the HVAC SEO page, named "TEST Form Check", company "TEST ENTRY, please ignore". The email and both Zapier sends reported success. Whoever owns the Zaps should confirm the record landed where it should, check the service field mapped ("HVAC: SEO"), then delete the test record.
 
 ## 3. Duplicate case studies, one decision per pair
 

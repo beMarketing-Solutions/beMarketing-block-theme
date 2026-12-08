@@ -21,7 +21,7 @@ from build_spokes import CSS as BASE_CSS  # noqa: E402
 
 BASE = "https://bemarketing.com"
 CTA_URL = "#bs-form"
-FORM = '[gravityform id="44" title="false" description="false" ajax="true"]'
+FORM = '[gravityform id="44" title="false" description="false" ajax="true" field_values="svc=%s"]'
 HS = "/who-we-help/home-services/"
 
 CSS = BASE_CSS + """
@@ -48,6 +48,10 @@ CSS = BASE_CSS + """
 #bem-spoke .bs-form .gform_confirmation_message{color:#1a1818;font-size:17px}
 #bem-spoke .bs-form .validation_message,#bem-spoke .bs-form .gform_validation_errors{color:#b42318;font-size:13px}
 #bem-spoke .bs-form p{color:#1a1818}
+#bem-spoke .bs-form .ginput_complex{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#bem-spoke .bs-form .ginput_complex span{display:block;padding:0;margin:0;width:auto}
+#bem-spoke .bs-form .ginput_complex label,#bem-spoke .bs-form legend.gfield_label{font-size:14px;font-weight:700;color:#1a1818}
+#bem-spoke .bs-form fieldset{border:0;padding:0;margin:0}
 #bem-spoke .bs-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:18px 0 26px}
 #bem-spoke .bs-shot{background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
 #bem-spoke .bs-shotimg{aspect-ratio:4/3;overflow:hidden;background:#eef1f4}
@@ -96,25 +100,60 @@ CLUSTERS = {
     },
 }
 
-# Search wording per page: (eyebrow, title override or None, H1 override or None, phrase used in the About block)
+# Search wording per page: eyebrow, title override, H1 override, form service tag, About paragraph, agency FAQ (question, answer).
+# Title and H1 overrides replace the rows in the cluster files. About and FAQ copy is unique per page.
 KW = {
-    "hvac-pillar": ("HVAC Marketing Agency", None, "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "an HVAC marketing agency"),
-    "hvac-seo": ("HVAC SEO Agency", "HVAC SEO Agency | SEO for HVAC Contractors | beMarketing", None, "an HVAC SEO agency"),
-    "hvac-google-ads": ("HVAC Google Ads Agency", "HVAC Google Ads Agency | PPC Management | beMarketing", None, "an HVAC Google Ads agency"),
-    "hvac-local-services-ads": ("HVAC Local Services Ads Agency", "HVAC Local Services Ads Agency | beMarketing", None, "an agency to manage HVAC Local Services Ads"),
-    "hvac-website-design": ("HVAC Website Design Company", "HVAC Website Design Company | beMarketing", None, "an HVAC website design company"),
-    "hvac-ai-search": ("HVAC AI Search Agency", None, None, "an agency for HVAC AI search optimization"),
-    "plumbing-pillar": ("Plumbing Marketing Agency", None, "The Plumbing Marketing Agency That Keeps the Phones Ringing and the Trucks Out", "a plumbing marketing agency"),
-    "plumbing-google-ads": ("Plumbing Google Ads Agency", "Plumbing Google Ads Agency | PPC Management | beMarketing", None, "a plumbing Google Ads agency"),
-    "plumbing-local-services-ads": ("Plumbing Local Services Ads Agency", "Local Services Ads Agency for Plumbers | beMarketing", None, "an agency to manage plumbing Local Services Ads"),
-    "roofing-pillar": ("Roofing Marketing Agency", None, "The Roofing Marketing Agency That Books Qualified Estimates", "a roofing marketing agency"),
-    "roofing-seo": ("Roofing SEO Agency", "Roofing SEO Agency for Roofing Contractors | beMarketing", None, "a roofing SEO agency"),
-    "roofing-google-ads": ("Roofing Google Ads Agency", "Roofing Google Ads Agency | PPC Management | beMarketing", None, "a roofing Google Ads agency"),
-    "roofing-website-design": ("Roofing Website Design Company", "Roofing Website Design Company | beMarketing", None, "a roofing website design company"),
-    "electrical-pillar": ("Electrician Marketing Agency", None, "The Electrician Marketing Agency That Brings In the Jobs You Want", "an electrician marketing agency"),
-    "electrical-google-ads": ("Google Ads Agency for Electricians", "Google Ads Agency for Electricians | beMarketing", None, "a Google Ads agency for electricians"),
-    "services-local-services-ads": ("Local Services Ads Agency", "Local Services Ads Agency for Contractors | beMarketing", None, "a Local Services Ads agency"),
-    "services-ai-search": ("AI Search Optimization Agency", None, None, "an AI search optimization agency"),
+    "hvac-pillar": {"eyebrow": "HVAC Marketing Agency", "title": None, "h1": "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "svc": "HVAC: Full marketing review",
+        "about": 'beMarketing is an HVAC marketing agency inside a full-service home services marketing company. Since 2010 one team has handled strategy, SEO, paid search, Local Services Ads, websites and creative for contractors, so the plan for your shoulder months and your peak-season capacity sits in one place.',
+        "faq": ('How do I choose an HVAC marketing agency?', 'Ask three things. Do they report on booked jobs and revenue, or only clicks and impressions? Can they show named HVAC clients with numbers? Do they adjust spend to your schedule and the season? Any HVAC marketing company worth hiring can answer all three with examples. Ours are on this page.')},
+    "hvac-seo": {"eyebrow": "HVAC SEO Agency", "title": "HVAC SEO Agency | SEO for HVAC Contractors | beMarketing", "h1": None, "svc": "HVAC: SEO",
+        "about": 'beMarketing works as the HVAC SEO agency for contractors who want calls from Google Search and Maps without managing a separate vendor for each piece. SEO sits with the same team that runs your ads and website, so the service pages, city pages and Google Business Profile all push the same jobs.',
+        "faq": ('What should an HVAC SEO agency report on?', 'Calls, form leads and booked jobs from organic search and Maps, split by service and by town. Rankings and traffic are supporting numbers. If an HVAC SEO company only sends a ranking report, you cannot tell whether the work is producing jobs.')},
+    "hvac-google-ads": {"eyebrow": "HVAC Google Ads Agency", "title": "HVAC Google Ads Agency | PPC Management | beMarketing", "h1": None, "svc": "HVAC: Google Ads",
+        "about": 'As an HVAC Google Ads agency, beMarketing builds accounts around what you want to sell this month: repair calls when the board is empty, replacement leads when there is install capacity. The same team runs Local Services Ads and SEO, so the channels are planned together.',
+        "faq": ('Should I hire an HVAC PPC agency or run Google Ads in house?', 'In house works if someone checks search terms, budgets and call quality every week. Most HVAC companies do not have that person. A PPC agency that knows the trade earns its fee by cutting wasted spend, such as clicks from job seekers, DIY searches and towns you do not serve.')},
+    "hvac-local-services-ads": {"eyebrow": "HVAC Local Services Ads Agency", "title": "HVAC Local Services Ads Agency | beMarketing", "h1": None, "svc": "HVAC: Local Services Ads",
+        "about": 'beMarketing manages HVAC Local Services Ads as part of a full-service home services marketing agency. That matters because LSA results depend on reviews, response time and budget pacing, which touch your Google Business Profile and your office as much as the ad account.',
+        "faq": ('Do I need an agency to manage Local Services Ads?', "You can run LSA yourself. An agency helps when leads need disputing, when the budget needs to shift by job type and season, and when someone has to watch ranking factors like reviews and response time every week. The Frank's AC numbers on this page came from managed LSA.")},
+    "hvac-website-design": {"eyebrow": "HVAC Website Design Company", "title": "HVAC Website Design Company | beMarketing", "h1": None, "svc": "HVAC: Website Design",
+        "about": 'beMarketing is an HVAC website design company with SEO, ads and creative under the same roof. The people who build the site are the same marketing agency that has to make it produce calls afterward, so it is built for service pages, city pages and tracking from day one.',
+        "faq": ('What should I ask an HVAC web design company before hiring?', 'Ask to see HVAC sites they built, how the site handles service and city pages, how calls and forms are tracked, and who updates it after launch. A design company that cannot show trade examples will be learning on your budget.')},
+    "hvac-ai-search": {"eyebrow": "HVAC AI Search Agency", "title": None, "h1": None, "svc": "HVAC: AI Search",
+        "about": 'beMarketing treats AI search as part of the job of an HVAC marketing agency, not a separate product. What gets a company recommended by an AI assistant is largely reviews, consistent listings, clear service pages and third-party mentions, and those are already part of our SEO work.',
+        "faq": ('Do I need a separate agency for AI search optimization?', 'Usually not. AI search draws on many of the same sources as local SEO, so your SEO agency should be covering it. Ask them which assistants they test, how often, and what they changed based on the results.')},
+    "plumbing-pillar": {"eyebrow": "Plumbing Marketing Agency", "title": None, "h1": "The Plumbing Marketing Agency That Keeps the Phones Ringing and the Trucks Out", "svc": "Plumbing: Full marketing review",
+        "about": 'beMarketing is a plumbing marketing agency within a full-service home services marketing company founded in 2010. Emergency calls and planned work like water heaters and repipes need different campaigns, and one team runs both alongside your website, SEO and Local Services Ads.',
+        "faq": ('What does a plumbing marketing agency do?', 'It runs the channels that bring in plumbing leads, usually SEO, Google Ads, Local Services Ads and the website, and tracks which ones turn into booked jobs. A good plumbing marketing company also tells you which job types are worth advertising and which are not.')},
+    "plumbing-google-ads": {"eyebrow": "Plumbing Google Ads Agency", "title": "Plumbing Google Ads Agency | PPC Management | beMarketing", "h1": None, "svc": "Plumbing: Google Ads",
+        "about": 'As a plumbing Google Ads agency, beMarketing separates emergency searches from planned work so each gets its own budget, ads and landing page. Call tracking is set up first, because a plumbing PPC account cannot be managed on clicks alone.',
+        "faq": ('How do I know if my plumbing PPC agency is doing a good job?', 'You should see cost per lead by service type, the search terms your budget went to, and notes on lead quality from call tracking. If your agency reports clicks and impressions only, ask for those three things.')},
+    "plumbing-local-services-ads": {"eyebrow": "Plumbing Local Services Ads Agency", "title": "Local Services Ads Agency for Plumbers | beMarketing", "h1": None, "svc": "Plumbing: Local Services Ads",
+        "about": 'beMarketing manages Local Services Ads for plumbers as a home services marketing agency that also runs search ads and SEO. Plumbing LSA rewards fast answers and strong reviews, so the work covers both, not only the budget.',
+        "faq": ('Is a Local Services Ads agency worth it for a plumber?', "It is when the account has enough volume to need weekly attention: disputing bad leads, shifting budget between job types and watching reviews and response time. Connor Plumbing's Local Services leads came in at $37 each under management.")},
+    "roofing-pillar": {"eyebrow": "Roofing Marketing Agency", "title": None, "h1": "The Roofing Marketing Agency That Books Qualified Estimates", "svc": "Roofing: Full marketing review",
+        "about": 'beMarketing is a roofing marketing agency inside a full-service home services marketing company. Roofing is a high-ticket sale with a long decision, so one team handles the search ads, SEO, website and lead tracking that carry a homeowner from first search to estimate.',
+        "faq": ('What should a roofing marketing company be able to show me?', 'Named roofing clients, what a qualified estimate costs them, and how they keep spend on replacement and repair work you want. Three roofing case studies are linked on this page.')},
+    "roofing-seo": {"eyebrow": "Roofing SEO Agency", "title": "Roofing SEO Agency for Roofing Contractors | beMarketing", "h1": None, "svc": "Roofing: SEO",
+        "about": 'As a roofing SEO agency, beMarketing builds for the searches homeowners make before they know any roofer by name: replacement cost, materials, and roofers in their town. SEO runs alongside your ads and website with one team, so the estimate form and tracking match across all three.',
+        "faq": ('What does a roofing SEO agency do each month?', "Publish and improve service and city pages, manage the Google Business Profile, work on local links and reviews, fix technical problems, and report leads from organic search. If your roofing SEO company cannot list last month's work, ask why.")},
+    "roofing-google-ads": {"eyebrow": "Roofing Google Ads Agency", "title": "Roofing Google Ads Agency | PPC Management | beMarketing", "h1": None, "svc": "Roofing: Google Ads",
+        "about": 'beMarketing is a roofing Google Ads agency that starts with where the budget is leaking. Roofing clicks are expensive, so the account is built to keep spend on replacement and repair searches in your service area and off everything else.',
+        "faq": ('How do I audit my roofing Google Ads agency?', 'Pull the search terms report and the location report. Look for clicks on job listings, DIY questions, materials suppliers and towns outside your area. Then compare cost per conversion before and after they took over. Porter Family Exteriors cut cost per conversion 40% after a rebuild.')},
+    "roofing-website-design": {"eyebrow": "Roofing Website Design Company", "title": "Roofing Website Design Company | beMarketing", "h1": None, "svc": "Roofing: Website Design",
+        "about": 'beMarketing is a roofing website design company and a full marketing agency, so the site is built by the people who will later run traffic to it. Project photos, reviews and the estimate form are planned around how roofing buyers decide.',
+        "faq": ('What makes a good roofing web design company?', "They show roofing sites they have built, plan for project galleries and city pages, track calls and estimate requests, and stay involved after launch. Our redesign for Bachman's Roofing won Silver at the 2024 MUSE Creative Awards.")},
+    "electrical-pillar": {"eyebrow": "Electrician Marketing Agency", "title": None, "h1": "The Electrician Marketing Agency That Brings In the Jobs You Want", "svc": "Electrical: Full marketing review",
+        "about": 'beMarketing is an electrician marketing agency within a full-service home services marketing company. Electrical work ranges from small service calls to panel upgrades, EV chargers and generators, and the marketing is built around the job types you want more of.',
+        "faq": ('Do electricians need a marketing agency?', 'Not always. If referrals keep you booked with the work you want, you may not. An electrician marketing company earns its place when you want more of a specific job type, are entering a new area, or are a multi-trade company adding electrical.')},
+    "electrical-google-ads": {"eyebrow": "Google Ads Agency for Electricians", "title": "Google Ads Agency for Electricians | beMarketing", "h1": None, "svc": "Electrical: Google Ads",
+        "about": 'As a Google Ads agency for electricians, beMarketing structures campaigns by job type so a panel upgrade search and a flickering light search are not sharing one budget and one ad. Local Services Ads and SEO are run by the same team.',
+        "faq": ('What should a Google Ads agency for electricians track?', 'Calls and form leads by job type, cost per lead for each, and conversion rate. Raynor Services recorded 318 conversions at $51.14 each from February to May 2023.')},
+    "services-local-services-ads": {"eyebrow": "Local Services Ads Agency", "title": "Local Services Ads Agency for Contractors | beMarketing", "h1": None, "svc": "Home Services: Local Services Ads",
+        "about": 'beMarketing is a Local Services Ads agency for HVAC, plumbing, roofing and electrical companies, and a full-service home services marketing company for everything around it. LSA is managed next to Google Ads and SEO so the three are planned as one budget.',
+        "faq": ('What does a Local Services Ads agency do?', 'It sets up and verifies the profile, manages budget and job types, disputes invalid leads, and works on the ranking factors Google uses, including reviews and how quickly calls are answered.')},
+    "services-ai-search": {"eyebrow": "AI Search Optimization Agency", "title": None, "h1": None, "svc": "Home Services: AI Search",
+        "about": 'beMarketing is a home services marketing agency that added AI search optimization to its SEO work once assistants like ChatGPT started answering questions about which contractor to call. We test what the assistants say about contractors and work on the sources they draw from.',
+        "faq": ('What does an AI search optimization agency do?', 'It checks how AI assistants describe and recommend your company, then improves the inputs: reviews, listings, service pages, structured data and mentions on sites the assistants cite. It should show you the test prompts and the before and after answers.')},
 }
 
 # Site examples already published in the beMarketing portfolio: (client, image, portfolio URL, caption)
@@ -270,7 +309,8 @@ def render_items(items, where):
 
 def build(page, cfg):
     f, slug, where = page["fields"], page["slug"], page["key"]
-    eyebrow, _, _, phrase = KW.get(where, (cfg["eyebrow"], None, None, "a home services marketing agency"))
+    kw = KW[where]
+    eyebrow, svc = kw["eyebrow"], kw["svc"]
     intro, sections, strip = parse(page["body"])
     nav = cfg["nav"]
     label = dict(nav).get(slug) or f["h1"]
@@ -287,11 +327,11 @@ def build(page, cfg):
     strip = [s for s in strip if keep(s, where + " proof strip")]
     parts.append(
         '<div class="bs-hero"><div class="bs-wrap"><div class="bs-herotext"><div class="bs-crumb">%s</div><div class="bs-eyebrow">%s</div><h1>%s</h1>%s'
-        '%s</div><div class="bs-form" id="bs-form"><div class="bs-formtitle">%s</div><div class="bs-formsub">Four fields. No obligation.</div>%s</div></div></div>'
+        '%s</div><div class="bs-form" id="bs-form"><div class="bs-formtitle">%s</div><div class="bs-formsub">Takes under a minute. No obligation.</div>%s</div></div></div>'
         % (crumb, eyebrow, inline(f["h1"]),
            "".join("<p>%s</p>" % inline(i[1]) for i in intro if i[0] == "p" and keep(i[1], where)),
            '<div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else "",
-           inline(hero_btn), FORM))
+           inline(hero_btn), FORM % svc))
 
     if nav:
         links = ["<span>%s</span>" % n if s == slug else '<a href="%s">%s</a>' % (cfg["base"] + (s + "/" if s else ""), n) for s, n in nav]
@@ -302,9 +342,8 @@ def build(page, cfg):
         items = sec["items"]
         if idx == len(sections) - 1 and any(i[0] == "btn" for i in items):
             btn = next(i[1] for i in items if i[0] == "btn")
-            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>beMarketing is a full-service marketing agency for home services companies. '
-                         'Since 2010 we have been the marketing company behind HVAC, plumbing, roofing and electrical contractors, with strategy, ads, SEO, websites and creative handled by one team. '
-                         'If you are looking for %s, start with <a href="/case-studies/">our case studies</a>.</p></div></div>' % (" bs-alt" if alt else "", phrase))
+            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="/who-we-help/home-services/">all home services marketing</a>.</p></div></div>'
+                         % (" bs-alt" if alt else "", inline(kw["about"])))
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue
@@ -338,6 +377,9 @@ def build(page, cfg):
             else:
                 DROPPED.append("%s: build note: %s" % (where, n[1][:160]))
         rows = []
+        if qas:
+            rows.append('<div class="bs-q"><h3>%s</h3><p>%s</p></div>' % (inline(kw["faq"][0]), inline(kw["faq"][1])))
+            faqs.append(kw["faq"])
         for q in qas:
             ans = [t for t in (soften(i[1], where) for i in q[2] if i[0] == "p") if keep(t, where + " FAQ '" + q[1] + "'")]
             if not ans:
@@ -398,10 +440,10 @@ def main(src_dir, out_dir):
                  "h1": field(fields, "h1", "new h1"), "keyword": field(fields, "primary keyword")}
             slug = url.rstrip("/").split("/")[-1] if is_new else ""
             key = cfg["key"] + ("-" + slug if slug else "-pillar")
-            if KW.get(key, (0, None))[1]:
-                f["title"] = KW[key][1]
-            if KW.get(key, (0, 0, None))[2]:
-                f["h1"] = KW[key][2]
+            if KW[key]["title"]:
+                f["title"] = KW[key]["title"]
+            if KW[key]["h1"]:
+                f["h1"] = KW[key]["h1"]
             body = re.split(r"\n## ", pg.split("## Copy", 1)[1])[0]
             out = build({"fields": f, "slug": slug, "body": body, "key": key}, cfg)
             open(os.path.join(out_dir, key + ".html"), "w").write(out)

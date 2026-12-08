@@ -177,4 +177,4 @@ Page builder changes (`tools/build_pages.py`):
 - `KW`: eyebrow, title and H1 overrides per page plus the phrase used in the About beMarketing paragraph. These override the title and H1 rows in the cluster files.
 - `SHOTS`: site examples per page, taken from the public portfolio.
 
-Not tested: a real submission through form 44. Validation was checked through the API only, to avoid sending a fake lead to four inboxes.
+Second pass, same day: form 44 was rebuilt with the Project Request form's field names so it could reuse that form's two Zapier feeds (copied as feeds 15 and 16). `KW` in the builder now holds a unique About paragraph, one agency FAQ and a form service tag per page. One labeled test entry (8682) was submitted in a browser: stored as active, email handed to Gravity SMTP, both Zapier sends succeeded. What the Zaps did downstream was not checked.
