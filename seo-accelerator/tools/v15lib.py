@@ -1,10 +1,10 @@
 """Build the v15 homepage as an Elementor staging page (one HTML widget per section).
 usage: build_home.py <v15 index.html> <Assets dir> <auth.cfg> <page id> [--dry]"""
 import re,sys,json,hashlib,base64,os,subprocess,secrets
-SRC,ASSETS,AUTH,PID=sys.argv[1:5]; DRY='--dry' in sys.argv
+SRC,ASSETS,AUTH=sys.argv[1:4]; PID=os.environ['B15_PID']; DRY=False
 B='https://bemarketing.com'
 API=B+'/wp-json/wp/v2/'
-PRE='body.page-id-%s'%PID
+PRE='body.page-id-%s.elementor-page'%PID
 s=open(SRC,encoding='utf-8',errors='replace').read()
 
 # ---------- assets ----------
@@ -31,7 +31,7 @@ s=re.sub(r'data:([a-z]+/[a-z0-9.+-]+);base64,([A-Za-z0-9+/=]{80,})',up,s)
 # ---------- css ----------
 css='\n'.join(re.findall(r'<style[^>]*>(.*?)</style>',s,re.S))
 css=re.sub(r'/\*.*?\*/','',css,flags=re.S)
-css=css.replace('body:has([data-page="home"].current) ','')
+css=css.replace('body:has([data-page="home"].current) ','' if os.environ.get('B15_HOME')=='1' else '.b15-never ')
 ANC=re.compile(r'(?<![\w.#\-\[="\':])a(?![\w\-])')
 BTN=re.compile(r'(?<![\w.#\-\[="\'])button(?![\w\-])')
 def sel(x):
@@ -88,12 +88,12 @@ css+=(':where(%(p)s) a:where(.bx){display:inline-block;padding:1px 6px;color:inh
 b=s[s.index('<body>')+6:s.rindex('</body>')]
 b=re.sub(r'<script.*?</script>','',b,flags=re.S)
 m=b.index('<main'); h0=b.index('<div class="page',m); h1=b.index('<div class="page',h0+10); f=b.index('<section class="cta')
-top=b[:m]; home=b[h0:h1]; tail=b[f:]
+top=b[:m]; home=b[h0:h1]; tail=b[f:]; VIEWS_RAW=b[h1:f]
 home=home[home.index('>')+1:home.rindex('</div>')]
 
 GO={'home':'/','carolina':'/case-studies/franks-ac-case-study/','pediatrics':'/case-studies/hello-pediatrics/','work':'/case-studies/gastec-case-study/',
     'stories':'/case-studies/','ai-search':'/who-we-help/home-services/services/ai-search/','services':'/how-we-help/','resources':'/blog/',
-    'contact':'/contact/','team':'/meet-our-team/','reviews':'/about/','awards':'/about/','podcast':'/beline-podcast/'}
+    'contact':'/free-marketing-audit/','team':'/meet-our-team/','reviews':'/about/','awards':'/about/','podcast':'/beline-podcast/'}
 JUMP={'services-found':'/how-we-help/get-more-leads/','services-connected':'/how-we-help/re-engage-your-customers/','services-attract':'/how-we-help/attract-more-customers/'}
 INT={'b2b':'/who-we-help/business-services/','other-industries':'/who-we-help/','hvac':'/who-we-help/home-services/markets/hvac/','plumbing':'/who-we-help/home-services/markets/plumbers/',
      'roofing':'/who-we-help/home-services/markets/roofers/','dental':'/who-we-help/healthcare/markets/dentists/','cardiology':'/who-we-help/healthcare/markets/cardiologists/',
@@ -101,7 +101,7 @@ INT={'b2b':'/who-we-help/business-services/','other-industries':'/who-we-help/',
      'goal-brand':'/how-we-help/build-your-brand/','goal-retain':'/how-we-help/re-engage-your-customers/','goal-measure':'/how-we-help/track-your-results/',
      'seo':'/how-we-help/get-more-leads/seo/','paid-search':'/how-we-help/get-more-leads/paid-search/','websites':'/how-we-help/build-your-brand/website-design/',
      'branding':'/how-we-help/build-your-brand/','social-email':'/how-we-help/attract-more-customers/social-media/','reporting':'/how-we-help/track-your-results/real-time-reporting/',
-     'audit':'/contact/'}
+     'audit':'/free-marketing-audit/'}
 used=set()
 def btn(mm):
     attrs,inner=mm.group(1),mm.group(2)
@@ -145,36 +145,39 @@ d.querySelectorAll('.motion-marquee').forEach(function(root){var button=root.que
 var pr=d.querySelector('.partner-ribbon');if(pr){var belt=pr.querySelector('.partner-marquee-belt'),group=belt.firstElementChild,pb=pr.querySelector('button'),copy=group.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.inert=true;copy.querySelectorAll('img').forEach(function(e){e.alt=''});belt.append(copy);var ms=function(){var w=group.getBoundingClientRect().width;if(w){belt.style.setProperty('--b15-partner-distance',w+'px');belt.style.setProperty('--b15-partner-duration',w/35+'s')}};new ResizeObserver(ms).observe(group);d.fonts.ready.then(ms);ms();if(pb)pb.addEventListener('click',function(){var p=pr.dataset.paused!=='true';pr.dataset.paused=String(p);pb.setAttribute('aria-pressed',String(p));pb.setAttribute('aria-label',p?'Resume partnership logos':'Pause partnership logos');pb.textContent=p?'▶':'Ⅱ'})}
 })();</script>"""
 
-# ---------- split into sections ----------
-secs=[]
-pos=[mm.start() for mm in re.finditer(r'<section\b',home)]
-depth_ok=[]
-# keep only top-level sections
-d=0;starts=[]
-for mm in re.finditer(r'<(/?)section\b',home):
-    if mm.group(1)=='':
-        if d==0: starts.append(mm.start())
-        d+=1
-    else: d-=1
-assert d==0
-for i,st in enumerate(starts):
-    en=starts[i+1] if i+1<len(starts) else len(home)
-    chunk=home[st:en].strip()
-    name=re.search(r'class="([^"]+)"',chunk).group(1).split()[-1]
-    secs.append((name,chunk))
+
 ld=re.search(r'<script type="application/ld\+json">.*?</script>',s,re.S).group(0)
 ft_i=tail.index('<footer'); dl_i=tail.index('<dialog')
-widgets=[('header','<style>'+css+'</style>'+top)]+secs+[('final-cta',tail[:ft_i]),('footer',tail[ft_i:dl_i]),('dialogs-schema-js',tail[dl_i:]+ld+JS)]
+CTA,FOOTER,DIALOGS=tail[:ft_i],tail[ft_i:dl_i],tail[dl_i:]
+NEUT='html .elementor-page :is(a,h1,h2,h3,h4,h5,h6){font-family:inherit}html .e-con.b15c{display:block;padding:0;gap:normal;width:auto;max-width:none;min-height:0;height:auto;margin:0;position:static;overflow:visible;text-align:inherit;align-self:auto;z-index:auto;border-radius:0;transition:none;flex-direction:row;flex-wrap:nowrap;justify-content:normal;align-items:normal;align-content:normal;flex:0 1 auto}html .elementor-widget.b15w,html .b15w>.elementor-widget-container,html .b15w .elementor-button-wrapper,html .b15w .elementor-shortcode{display:contents}'
+HEADER='<style>'+NEUT+css+'</style>'+top
+def view(name):
+    i=VIEWS_RAW.index('data-page="%s"'%name); i=VIEWS_RAW.index('>',i)+1
+    j=VIEWS_RAW.find('<div class="page',i); x=VIEWS_RAW[i:j if j>0 else len(VIEWS_RAW)]
+    x=x[:x.rindex('</div>')]
+    return links(x)
 def rid(): return secrets.token_hex(4)[:7]
-data=[]
-for name,html in widgets:
-    tag='header' if name=='header' else 'footer' if name=='footer' else 'div'
-    data.append({'id':rid(),'elType':'container','isInner':False,
-      'settings':{'content_width':'full','flex_direction':'column','css_classes':'bem15 bem15-'+name,'_title':'v15 '+name,'html_tag':tag,
-                  'padding':{'unit':'px','top':'0','right':'0','bottom':'0','left':'0','isLinked':True},
-                  'flex_gap':{'unit':'px','size':0,'column':'0','row':'0','isLinked':True}},
-      'elements':[{'id':rid(),'elType':'widget','widgetType':'html','isInner':False,'settings':{'html':html,'_title':name},'elements':[]}]})
-data=json.loads(json.dumps(data).replace('var(--line)','var(--b15-line)'))
-json.dump(data,open('elementor_data.json','w'))
-open('preview_local.html','w').write('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body class="page-id-%s">'%PID+''.join(e['elements'][0]['settings']['html'] for e in data)+'</body></html>')
-print('widgets',[(n,len(h)) for n,h in widgets]); print('urls',sorted(used)); print('total',sum(len(h) for _,h in widgets))
+def con(children,classes='',tag='div',title='',attrs=''):
+    st={'content_width':'full','flex_direction':'column','css_classes':classes,'html_tag':tag,
+        'padding':{'unit':'px','top':'0','right':'0','bottom':'0','left':'0','isLinked':True},
+        'flex_gap':{'unit':'px','size':0,'column':'0','row':'0','isLinked':True}}
+    if title: st['_title']=title
+    if attrs: st['_attributes']=attrs
+    return {'id':rid(),'elType':'container','isInner':False,'settings':st,'elements':children}
+def w(kind,settings,title=''):
+    settings['_css_classes']=('b15w '+settings.get('_css_classes','')).strip()
+    if title: settings['_title']=title
+    return {'id':rid(),'elType':'widget','widgetType':kind,'isInner':False,'settings':settings,'elements':[]}
+def htmlw(h,title=''): return w('html',{'html':h},title)
+def fix(data): return json.loads(json.dumps(data).replace('var(--line)','var(--b15-line)'))
+def push(data):
+    data=fix(data)
+    def mark(e,top=True):
+        e['isInner']=not top
+        for c in e.get('elements',[]): mark(c,False)
+    for e in data: mark(e)
+    body=json.dumps({"meta":{"_elementor_edit_mode":"builder","_elementor_template_type":"wp-page","_elementor_data":json.dumps(data)}})
+    open('put_%s.json'%PID,'w').write(body)
+    r=subprocess.run(['curl','-s','-K',AUTH,'-X','POST','-H','Content-Type: application/json','--data-binary','@put_%s.json'%PID,API+'pages/'+PID,'-o','/dev/null','-w','%{http_code}'],capture_output=True,text=True)
+    subprocess.run(['curl','-s','-K',AUTH,'-X','DELETE',B+'/wp-json/elementor/v1/cache','-o','/dev/null'])
+    return r.stdout,len(body)
