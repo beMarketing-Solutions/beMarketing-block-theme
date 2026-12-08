@@ -6,6 +6,8 @@ B='https://bemarketing.com'
 API=B+'/wp-json/wp/v2/'
 PRE='body.page-id-%s.elementor-page'%PID
 s=open(SRC,encoding='utf-8',errors='replace').read()
+s=s.replace('(484) 246-8504','(484) 261-1149').replace('484-246-8504','484-261-1149').replace('484.246.8504','484.261.1149').replace('4842468504','4842611149')
+assert '246-8504' not in s and '2468504' not in s
 
 # ---------- assets ----------
 CACHE='assets.json'; cache=json.load(open(CACHE)) if os.path.exists(CACHE) else {}

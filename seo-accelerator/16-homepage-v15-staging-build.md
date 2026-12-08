@@ -48,7 +48,7 @@ The password is in the session chat, not in this repo. Neither page is linked fr
 | Page CSS weight | About 335KB inline including two embedded fonts. Fine for staging. Move it to a stylesheet file and prune unused rules before launch. |
 | Team, testimonials, awards, resource guides | Team goes to /meet-our-team/. Testimonials and awards go to /about/, guides to /blog/, until those pages exist. |
 | Scroll reveal animations | Left out. |
-| Phone number | Both pages show (484) 246-8504 from the approved file. Live site uses 484-261-1149. |
+| Phone number | Done Dec 8. Both pages use (484) 261-1149, the number on the live site. The approved file had (484) 246-8504. |
 | Hero video | Same 768x448 file as the handoff. |
 | Homepage switch | Not done. Brandon approves the release. |
 
@@ -63,7 +63,7 @@ From a folder holding `auth.cfg`, the v15 SEO build (`tools/build_v15_seo.py` ou
 
 ## Release steps when approved
 
-1. Answer the phone number question and update both pages.
+1. Phone number is already set to the live number.
 2. Remove the password and noindex from the audit page first, so the homepage buttons never point at a locked page.
 3. Remove the password and noindex from the homepage, set the Yoast title and description from file 15, set it as the front page. Keep page 6 as a draft for rollback.
 4. Purge NitroPack, WP Engine and Cloudflare. Check in an incognito window.
