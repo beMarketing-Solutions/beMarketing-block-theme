@@ -2,6 +2,18 @@
 
 The approved v15 homepage with the SEO layer from file 15 is built in WordPress with native Elementor widgets, plus a new Free Marketing Audit page. The live homepage (page 6) and the front-page setting were not touched.
 
+## Launched Dec 8, 2026 (Brandon: "Launch")
+
+- Page 11360 is the front page. Its slug is now `homepage`, password and noindex are off, and it carries the same Yoast title, description and focus keyword the old homepage had. Canonical is https://bemarketing.com/.
+- Old homepage (page 6) is a draft, kept for rollback. /home/ redirects to /.
+- Audit page 11362 is public and indexable at /free-marketing-audit/.
+- The Let's Go button's hide rule was removed, so it shows in the header sitewide on desktop.
+- Right after the switch Yoast still printed the staging URL as the canonical. Re-saving the page with a new slug fixed it.
+- Open: NitroPack serves older copies of inner pages (no button yet) until it refreshes or someone purges it. A third-party script (OTTO, class `otto-missing-headings-module`) injects a zero-size second H1 "BeMarketing: Your Partner in Growth" on the homepage; that is set in the OTTO / Search Atlas account, not in WordPress.
+- Rollback: publish page 6, set it as the front page in Settings > Reading, set 11360 to draft.
+
+The table and steps below describe the staging state before launch.
+
 ## Where things are
 
 | Page | URL | ID | State |
