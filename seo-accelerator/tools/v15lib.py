@@ -4,7 +4,7 @@ import re,sys,json,hashlib,base64,os,subprocess,secrets
 SRC,ASSETS,AUTH=sys.argv[1:4]; PID=os.environ['B15_PID']; DRY=False
 B='https://bemarketing.com'
 API=B+'/wp-json/wp/v2/'
-PRE='body.page-id-%s.elementor-page'%PID
+PRE='body.page-id-%s .elementor-%s'%(PID,PID)
 s=open(SRC,encoding='utf-8',errors='replace').read()
 s=s.replace('(484) 246-8504','(484) 261-1149').replace('484-246-8504','484-261-1149').replace('484.246.8504','484.261.1149').replace('4842468504','4842611149')
 assert '246-8504' not in s and '2468504' not in s
@@ -135,12 +135,12 @@ tail=re.sub(r'<dialog class="concept-search".*?</dialog>','',tail,flags=re.S)
 
 JS=r"""<script>(function(){var d=document,nav=d.querySelector('.navlinks'),menu=d.querySelector('.menu');
 if(menu)menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
-function pos(){if(innerWidth>800)d.documentElement.style.setProperty('--b15-mega-top',Math.ceil(nav.getBoundingClientRect().bottom+16)+'px')}
+function pos(){if(nav&&innerWidth>800)d.documentElement.style.setProperty('--b15-mega-top',Math.ceil(nav.getBoundingClientRect().bottom+16)+'px')}
 d.querySelectorAll('.nav-group').forEach(function(g){g.addEventListener('toggle',function(){if(g.open){pos();d.querySelectorAll('.nav-group').forEach(function(o){if(o!==g)o.open=false})}})});
 d.addEventListener('keydown',function(e){if(e.key==='Escape')d.querySelectorAll('.nav-group[open]').forEach(function(g){g.open=false;g.querySelector('summary').focus()})});
 d.addEventListener('click',function(e){if(!e.target.closest('.navlinks'))d.querySelectorAll('.nav-group[open]').forEach(function(g){g.open=false})});
 d.querySelectorAll('.nav-group>summary').forEach(function(s){s.addEventListener('click',pos)});addEventListener('resize',pos);
-var h=d.querySelector('.retained-header');function sync(){h.classList.toggle('scrolled',scrollY>20)}addEventListener('scroll',sync,{passive:true});sync();
+var h=d.querySelector('.retained-header');if(h){var sync=function(){h.classList.toggle('scrolled',scrollY>20)};addEventListener('scroll',sync,{passive:true});sync()}
 var dlg=d.querySelector('.client-access-dialog');if(dlg){d.querySelectorAll('.client-login-button,.footer-client-login').forEach(function(b){b.addEventListener('click',function(){dlg.showModal()})});dlg.querySelector('.close-client-access').onclick=function(){dlg.close()}}
 var film=d.getElementById('hero-film'),ft=d.querySelector('.film-toggle');if(film&&ft){var sf=function(){ft.textContent=film.paused?'Enable motion':'Pause motion';ft.setAttribute('aria-label',film.paused?'Play background video':'Pause background video')};ft.addEventListener('click',function(){if(film.paused)film.play().catch(function(){});else film.pause()});film.addEventListener('play',sf);film.addEventListener('pause',sf);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)film.play().catch(function(){});sf()}
 d.querySelectorAll('.motion-marquee').forEach(function(root){var button=root.querySelector('.marquee-toggle');root.querySelectorAll('.marquee-belt').forEach(function(belt){var group=belt.querySelector('.marquee-group'),copy=group.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.inert=true;copy.querySelectorAll('img').forEach(function(i){i.alt=''});belt.appendChild(copy);function measure(){var w=group.getBoundingClientRect().width;if(w){belt.style.setProperty('--b15-marquee-distance',w+'px');belt.style.setProperty('--b15-marquee-duration',(w/(root.classList.contains('client-marquee')?32:46))+'s')}}new ResizeObserver(measure).observe(group);d.fonts.ready.then(measure);measure()});if(button)button.addEventListener('click',function(){var p=root.dataset.paused!=='true';root.dataset.paused=String(p);button.setAttribute('aria-pressed',String(p));button.textContent=(p?'Resume ':'Pause ')+(root.classList.contains('client-marquee')?'client logos':'services')})});
@@ -151,7 +151,8 @@ var pr=d.querySelector('.partner-ribbon');if(pr){var belt=pr.querySelector('.par
 ld=re.search(r'<script type="application/ld\+json">.*?</script>',s,re.S).group(0)
 ft_i=tail.index('<footer'); dl_i=tail.index('<dialog')
 CTA,FOOTER,DIALOGS=tail[:ft_i],tail[ft_i:dl_i],tail[dl_i:]
-NEUT='html .elementor-page :is(a,h1,h2,h3,h4,h5,h6){font-family:inherit}html .e-con.b15c{display:block;padding:0;gap:normal;width:auto;max-width:none;min-height:0;height:auto;margin:0;position:static;overflow:visible;text-align:inherit;align-self:auto;z-index:auto;border-radius:0;transition:none;flex-direction:row;flex-wrap:nowrap;justify-content:normal;align-items:normal;align-content:normal;flex:0 1 auto}html .elementor-widget.b15w,html .b15w>.elementor-widget-container,html .b15w .elementor-button-wrapper,html .b15w .elementor-shortcode{display:contents}'
+NEUT='html .elementor-@@PID@@ :is(a,h1,h2,h3,h4,h5,h6){font-family:inherit}html .e-con.b15c{display:block;padding:0;gap:normal;width:auto;max-width:none;min-height:0;height:auto;margin:0;position:static;overflow:visible;text-align:inherit;align-self:auto;z-index:auto;border-radius:0;transition:none;flex-direction:row;flex-wrap:nowrap;justify-content:normal;align-items:normal;align-content:normal;flex:0 1 auto}html .elementor-widget.b15w,html .b15w>.elementor-widget-container,html .b15w .elementor-button-wrapper,html .b15w .elementor-shortcode{display:contents}'
+NEUT=NEUT.replace('@@PID@@',PID)
 HEADER='<style>'+NEUT+css+'</style>'+top
 def view(name):
     i=VIEWS_RAW.index('data-page="%s"'%name); i=VIEWS_RAW.index('>',i)+1
@@ -172,7 +173,7 @@ def w(kind,settings,title=''):
     return {'id':rid(),'elType':'widget','widgetType':kind,'isInner':False,'settings':settings,'elements':[]}
 def htmlw(h,title=''): return w('html',{'html':h},title)
 def fix(data): return json.loads(json.dumps(data).replace('var(--line)','var(--b15-line)'))
-def push(data,page_css=None):
+def push(data,page_css=None,template=None):
     data=fix(data)
     def mark(e,top=True):
         e['isInner']=not top
@@ -180,7 +181,9 @@ def push(data,page_css=None):
     for e in data: mark(e)
     meta={"_elementor_edit_mode":"builder","_elementor_template_type":"wp-page","_elementor_data":json.dumps(data)}
     if page_css is not None: meta["_elementor_page_settings"]={"custom_css":page_css}
-    body=json.dumps({"meta":meta})
+    payload={"meta":meta}
+    if template: payload["template"]=template
+    body=json.dumps(payload)
     open('put_%s.json'%PID,'w').write(body)
     r=subprocess.run(['curl','-s','-K',AUTH,'-X','POST','-H','Content-Type: application/json','--data-binary','@put_%s.json'%PID,API+'pages/'+PID,'-o','/dev/null','-w','%{http_code}'],capture_output=True,text=True)
     subprocess.run(['curl','-s','-K',AUTH,'-X','DELETE',B+'/wp-json/elementor/v1/cache','-o','/dev/null'])

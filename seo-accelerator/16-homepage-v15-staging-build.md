@@ -6,10 +6,18 @@ The approved v15 homepage with the SEO layer from file 15 is built in WordPress 
 
 | Page | URL | ID | State |
 |---|---|---|---|
-| Homepage v15 staging | https://bemarketing.com/home-v15-staging/ | 11360 | Password-protected, noindex + nofollow, Elementor Canvas |
-| Free Marketing Audit | https://bemarketing.com/free-marketing-audit/ | 11362 | Same password, noindex + nofollow, Elementor Canvas |
+| Homepage v15 staging | https://bemarketing.com/home-v15-staging/ | 11360 | Password-protected, noindex + nofollow, site header and footer (Elementor Full Width) |
+| Free Marketing Audit | https://bemarketing.com/free-marketing-audit/ | 11362 | Same password, noindex + nofollow, site header and footer (Elementor Full Width) |
 
 The password is in the session chat, not in this repo. Neither page is linked from the live site.
+
+## Header and footer (changed Dec 8, Brandon: "keep the current nav and footer, add the Let's Go button")
+
+- Both pages now use the site's own Theme Builder header (template 9813, Header 2025) and footer (8446). The v15 header, mega menu, footer and dialogs are no longer on either page.
+- The site header sits transparent over the top of a page with white text. The homepage hero has extra top padding on desktop so its text clears the menu (96px, 185px when the visitor has reduced motion on). The audit page has a 150px dark band behind the header on desktop. Mobile needs neither: the mobile header is solid white and in the flow.
+- "Let's Go" button: one Button widget (id `b15lg001`, class `bem-letsgo`) added to the end of the header's top row, after the social icons, in template 9813. It links to /free-marketing-audit/. Its own Custom CSS hides it everywhere except pages 11360 and 11362, so the live site header looks exactly as before. At launch, delete that Custom CSS on the widget and it shows sitewide.
+- First try put the button in the menu row. Six menu items plus a button do not fit: "Contact us" dropped to a second row at every desktop width. That was rolled back from `before/el_9813_pre_letsgo.json` and the top row used instead. The menu itself was not changed.
+- Desktop only. The mobile header (logo and hamburger) has no button.
 
 ## How the homepage is built
 
@@ -28,10 +36,10 @@ The password is in the session chat, not in this repo. Neither page is linked fr
 
 ## Verified
 
-- Homepage height equals the approved reference: 9,210px at 1440 wide. Every section height matches at 1440 and 390 wide except trophy case and podcast, which are 1px taller.
+- With the approved v15 header and footer (before the Dec 8 switch) homepage height equalled the approved reference: 9,210px at 1440 wide. With the site header and footer it is 9,269px. Every section height matches at 1440 and 390 wide except trophy case and podcast, which are 1px taller.
 - Pixel diff at 1440: cookie banner, the moving logo row and a few 1px shifts. Nothing else.
 - 132 links, all 200. One H1. No image without alt text. Robots tag `noindex, nofollow` on both pages.
-- "Let's Go!" in the header lands on the audit page. The form shows its five fields and carries the hidden service tag.
+- The header "Let's Go" button shows on both staging pages, is hidden on the live homepage and /about/, and the menu stays on one row (checked at 1440 wide). It lands on the audit page. The form shows its five fields and carries the hidden service tag.
 
 ## Found along the way
 
@@ -44,7 +52,7 @@ The password is in the session chat, not in this repo. Neither page is linked fr
 |---|---|
 | Opening the page in the Elementor editor | Not verified. This login has no browser session, only the API. The front end renders from the saved data, so the structure is valid, but Cecile should open it once and confirm the Navigator looks right before editing. |
 | Text Editor widgets on small tags | 18 widgets hold a `small` or `strong` tag. If one is edited in the visual tab Elementor may wrap it in a paragraph. Edit those in the Text tab. |
-| Header and footer as Theme Builder templates | Not done. They sit on each page as HTML widgets. |
+| Header and footer as Theme Builder templates | Done Dec 8. Both pages use the site's existing header and footer templates. |
 | Page CSS weight | Done Dec 8. Unused rules removed and the CSS moved from an inline block into each page's Elementor Custom CSS (Page Settings > Advanced), so it is served as a cached stylesheet. Homepage: 335KB inline down to a 67KB compressed file. Renders checked identical before and after, including mega menu and mobile menu. |
 | Team, testimonials, awards, resource guides | Team goes to /meet-our-team/. Testimonials and awards go to /about/, guides to /blog/, until those pages exist. |
 | Scroll reveal animations | Left out. |
@@ -64,8 +72,9 @@ From a folder holding `auth.cfg`, the v15 SEO build (`tools/build_v15_seo.py` ou
 ## Release steps when approved
 
 1. Phone number is already set to the live number.
-2. Remove the password and noindex from the audit page first, so the homepage buttons never point at a locked page.
-3. Remove the password and noindex from the homepage, set the Yoast title and description from file 15, set it as the front page. Keep page 6 as a draft for rollback.
-4. Purge NitroPack, WP Engine and Cloudflare. Check in an incognito window.
+2. Unlock the audit page first (step 3), then delete the Custom CSS on header widget `b15lg001` so the Let's Go button shows sitewide.
+3. Remove the password and noindex from the audit page first, so the homepage buttons never point at a locked page.
+4. Remove the password and noindex from the homepage, set the Yoast title and description from file 15, set it as the front page. Keep page 6 as a draft for rollback.
+5. Purge NitroPack, WP Engine and Cloudflare. Check in an incognito window.
 
-Rollback: set page 6 back as the front page. To remove everything, trash pages 11360 and 11362 and the `bem-v15-` media files.
+Rollback: set page 6 back as the front page. Remove widget `b15lg001` from header template 9813 to drop the button. To remove everything, trash pages 11360 and 11362 and the `bem-v15-` media files.

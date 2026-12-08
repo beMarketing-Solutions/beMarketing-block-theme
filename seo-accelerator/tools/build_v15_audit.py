@@ -28,4 +28,11 @@ data=[top_con('header',[htmlw(top if os.environ.get('B15_FILE') else HEADER,'hea
  top_con('audit-scope',[htmlw(scope_sec,'What the review answers')]),
  top_con('footer',[htmlw(FOOTER,'footer')],'footer'),
  top_con('dialogs-schema-js',[htmlw(DIALOGS+JS,'dialogs + script')])]
-print(push(data,open('css_audit_pruned.css').read() if os.environ.get('B15_FILE') else None))
+SITEHF=os.environ.get('B15_SITEHF')
+PAGECSS=open('css_audit_pruned.css').read() if os.environ.get('B15_FILE') else None
+if SITEHF:
+    open('css_audit_full.css','w').write(NEUT+css+'@media(min-width:1025px){%s::before{content:"";display:block;height:150px;background:#161616}}'%PRE+FORMCSS[7:-8])
+    st='' if PAGECSS else '<style>'+NEUT+css+'@media(min-width:1025px){%s::before{content:"";display:block;height:150px;background:#161616}}'%PRE+'</style>'
+    data=data[1:3]+[top_con('script',[htmlw(st+JS,'Style and script (HTML)')])]
+    print(push(data,PAGECSS or '','elementor_header_footer'))
+else: print(push(data,PAGECSS))

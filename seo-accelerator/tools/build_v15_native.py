@@ -111,16 +111,22 @@ NEUT2=("html .b15w .elementor-heading-title{color:inherit;font-family:inherit;li
  "html .b15w .elementor-heading-title span{color:inherit}html .elementor-widget-text-editor.b15w a{font-weight:inherit;color:inherit}"
  "html .b15w .elementor-button-content-wrapper,html .b15w .elementor-button-text{display:contents}")
 print('css',len(css),'->',len(css2))
-STY=''.join('%s .%s img{%s}'%(PRE,k,v) for k,v in N.get('styles',{}).items())
+STY=('@media(min-width:1025px){%s .video-led-hero{padding-top:96px}}@media(min-width:1025px) and (prefers-reduced-motion:reduce){%s .video-led-hero{padding-top:185px}}'%(PRE,PRE) if os.environ.get('B15_SITEHF') else '')+''.join('%s .%s img{%s}'%(PRE,k,v) for k,v in N.get('styles',{}).items())
 PAGECSS=open('css_home_pruned.css').read() if os.environ.get('B15_FILE') else None
-HEADER2=top if PAGECSS else '<style>'+NEUT+NEUT2+css2+STY+'</style>'+top
+SITEHF=os.environ.get('B15_SITEHF')
+STYLE='' if PAGECSS else '<style>'+NEUT+NEUT2+css2+STY+'</style>'
+open('css_home_full.css','w').write(NEUT+NEUT2+css2+STY)
+HEADER2=STYLE+top
 def strip(e):
     e['settings'].pop('_b15',None)
     for c in e.get('elements',[]): strip(c)
 for sct in N['secs']: strip(sct)
-data=[con([htmlw(HEADER2,'Header (HTML)' if PAGECSS else 'Header + page CSS (HTML)')],'bem15 bem15-header','header','v15 header')]+N['secs']+[
- con([htmlw(FOOTER,'Footer (HTML)')],'bem15 bem15-footer','footer','v15 footer'),
- con([htmlw(DIALOGS+ld+JS,'Dialogs, schema, script (HTML)')],'bem15 bem15-dialogs','div','v15 dialogs + script')]
+if SITEHF:
+    data=N['secs']+[con([htmlw(STYLE+ld+JS,'Schema and script (HTML)')],'bem15 bem15-script','div','v15 schema + script')]
+else:
+    data=[con([htmlw(HEADER2,'Header (HTML)')],'bem15 bem15-header','header','v15 header')]+N['secs']+[
+     con([htmlw(FOOTER,'Footer (HTML)')],'bem15 bem15-footer','footer','v15 footer'),
+     con([htmlw(DIALOGS+ld+JS,'Dialogs, schema, script (HTML)')],'bem15 bem15-dialogs','div','v15 dialogs + script')]
 json.dump(N['alts'],open('alts.json','w'))
 if os.environ.get('B15_LOCAL'): json.dump(fix(data),open('native_data.json','w'));print('local only')
-else: print(push(data,PAGECSS))
+else: print(push(data,PAGECSS or '','elementor_header_footer' if SITEHF else 'elementor_canvas'))
