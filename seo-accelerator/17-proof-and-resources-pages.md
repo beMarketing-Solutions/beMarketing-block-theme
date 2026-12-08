@@ -24,13 +24,21 @@ Button: Get a Free Marketing Audit
 
 **H2:** Home services clients
 
-**H3:** Gavin Milligan, Advanced Comfort Solutions
+**H3:** Gavin Milligan, Advanced Comfort Specialists
 "What sets beMarketing apart is not only their technical prowess but also their genuine willingness to invest time and mental bandwidth to ensure the desired results."
 "It's rare to find a team so dedicated to exceeding client expectations, and beMarketing has undoubtedly set a new standard."
+[Read the Advanced Comfort Specialists case study](/case-studies/advancedcomfortspecialists/)
 
 **H3:** Jennifer Pierce, Clay's Climate Control
 "beMarketing has been our marketing provider for years. They have increased our market share in our community year over year through all of the different marketing streams they manage."
 [Read the Clay's Climate Control case study](/case-studies/clays-climate-control/)
+
+**H3:** LaBrusciano Roofing & Exteriors
+"Could not be happier with beMarketing. The service is great, the people are great, and they deliver on what they say they are going to. This is definitely a first-class company."
+
+**H3:** Rutter Roofing
+"We are an exterior remodeling company, and beMarketing handles several aspects of our marketing/advertising. The entire team is great to work with. Everyone is extremely professional, informative, and helpful! I recommend giving them a try for your business!"
+[Read the Rutter Roofing case study](/case-studies/rutter-roofing/)
 
 **H2:** Healthcare, B2B and local business clients
 
@@ -61,14 +69,7 @@ Button: Get a Free Marketing Audit
 
 Sources: /lp/nexstar/ (Milligan first quote, Pierce), homepage (Milligan second quote, CCI Consulting), service page "client wins" carousel (LaBrusciano, Rutter; the carousel has shown the two attributions swapped on different pages, so [confirm which company said which] before publishing), /who-we-help/healthcare/ (Rosenberg), /case-studies/ (Winnie's Manayunk). The homepage and the Nexstar page both say "Advanced Comfort Solutions" while the case study says "Advanced Comfort Specialists": [confirm the company name].
 
-Held back at launch (Dec 8) until the attribution is confirmed:
-
-> LaBrusciano Roofing & Exteriors
-> "Could not be happier with beMarketing. The service is great, the people are great, and they deliver on what they say they are going to. This is definitely a first-class company."
->
-> Rutter Roofing
-> "We are an exterior remodeling company, and beMarketing handles several aspects of our marketing/advertising. The entire team is great to work with. Everyone is extremely professional, informative, and helpful! I recommend giving them a try for your business!"
-> [Read the Rutter Roofing case study](/case-studies/rutter-roofing/)
+Resolved Dec 8: the company is Advanced Comfort Specialists, Inc. (its own website lists Gavin Milligan as General Manager). The LaBrusciano and Rutter attributions match on every bemarketing.com page read directly, and Rutter is the one described elsewhere as an exterior remodeling company, so both quotes are back in. The original public reviews were not found.
 
 Publishing note: /testimonials/ currently 301s to /about/ in the Redirection plugin. That redirect has to be removed when this page publishes.
 

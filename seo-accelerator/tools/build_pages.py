@@ -102,12 +102,24 @@ CLUSTERS = {
     },
     "17-proof-and-resources-pages.md": {
         "trade": "beMarketing", "eyebrow": "beMarketing", "audience": "Business owners", "base": "/", "key": "site",
-        "nav": [], "crumb": ("Home", "/"), "no_service": True,
+        "nav": [], "crumb": ("Home", "/"), "no_service": True, "more": ("/who-we-help/", "who we help"),
         "results": [
             ("Frank's AC", "$56,292 attributed revenue from $1,787 in Local Services Ads", "/case-studies/franks-ac-case-study/"),
             ("Connor Plumbing", "280 search leads in Q1 2026. Local Services leads at $37", "/case-studies/connor-plumbing/"),
             ("Porter Family Exteriors", "Cost per conversion down 40%", "/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/"),
             ("Raynor Services", "318 conversions at $51.14 each, Feb to May 2023", "/case-studies/raynor-services/"),
+        ],
+    },
+    "18-healthcare-hub.md": {
+        "trade": "Healthcare", "eyebrow": "Healthcare Marketing", "audience": "Medical, dental and behavioral health practices", "base": "/who-we-help/healthcare/", "key": "healthcare",
+        "nav": [("", "Healthcare"), ("markets/healthcare-specialists", "Specialists"), ("markets/dentists", "Dentists"), ("markets/orthodontists", "Orthodontists"),
+                ("markets/addiction-centers", "Addiction Centers"), ("markets/cardiologists", "Cardiologists")],
+        "crumb": ("Who We Help", "/who-we-help/"), "more": ("/who-we-help/", "everyone we help"),
+        "results": [
+            ("Z Urology", "4,078 patient conversions at a $7.36 cost per lead over 11 months, across five clinics", "/case-studies/z-urology-scaling-paid-search-for-multi-location-urology-clinics/"),
+            ("Guide to Wellness", "Weekly referrals from 10 to between 19 and 25, at about $53 per lead", "/case-studies/guide-to-wellness-casestudy-2/"),
+            ("Orthodontic practice", "1,096 leads from paid social at about $51.33 each", "/case-studies/scaling-patient-volume-for-a-premier-orthodontic-practice/"),
+            ("Hello Pediatrics", "Organic visits from 135 to 470 and conversions from 3 to 30, July 2023", "/case-studies/hello-pediatrics/"),
         ],
     },
     "07-home-services-service-pages.md": {
@@ -131,6 +143,9 @@ KW = {
     "site-testimonials": {"eyebrow": "Client Testimonials", "title": None, "h1": None, "svc": "Testimonials page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
     "site-awards": {"eyebrow": "Awards and Recognition", "title": None, "h1": None, "svc": "Awards page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
     "site-resources": {"eyebrow": "Resources", "title": None, "h1": None, "svc": "Resources page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
+    "healthcare-pillar": {"eyebrow": "Healthcare Marketing Agency", "title": None, "h1": None, "svc": "Healthcare: Full marketing review",
+        "about": 'beMarketing is a full-service healthcare marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, paid search, SEO, social, websites, creative and media, so a practice gets one plan across every location instead of a vendor for each channel.',
+        "faq": ('What does a healthcare marketing agency do?', 'It plans and runs the marketing that brings a practice new patients: search ads, local search and SEO, the website, social and creative, and the tracking that shows which of those produced patient leads. A good one also knows the advertising and privacy rules that apply to healthcare.')},
     "hvac-pillar": {"eyebrow": "HVAC Marketing Agency", "title": None, "h1": "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "svc": "HVAC: Full marketing review",
         "about": 'beMarketing is an HVAC marketing agency inside a full-service home services marketing company. Since 2010 one team has handled strategy, SEO, paid search, Local Services Ads, websites and creative for contractors, so the plan for your shoulder months and your peak-season capacity sits in one place.',
         "faq": ('How do I choose an HVAC marketing agency?', 'Ask three things. Do they report on booked jobs and revenue, or only clicks and impressions? Can they show named HVAC clients with numbers? Do they adjust spend to your schedule and the season? Any HVAC marketing company worth hiring can answer all three with examples. Ours are on this page.')},
@@ -385,8 +400,8 @@ def build(page, cfg):
         items = sec["items"]
         if idx == len(sections) - 1 and any(i[0] == "btn" for i in items):
             btn = next(i[1] for i in items if i[0] == "btn")
-            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="/who-we-help/home-services/">all home services marketing</a>.</p></div></div>'
-                         % (" bs-alt" if alt else "", inline(kw["about"])))
+            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="%s">%s</a>.</p></div></div>'
+                         % (" bs-alt" if alt else "", inline(kw["about"]), cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[0], cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[1]))
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue

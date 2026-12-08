@@ -6,7 +6,7 @@ B='https://bemarketing.com'
 API=B+'/wp-json/wp/v2/'
 PRE='body.page-id-%s .elementor-%s'%(PID,PID)
 s=open(SRC,encoding='utf-8',errors='replace').read()
-s=s.replace('(484) 246-8504','(484) 261-1149').replace('484-246-8504','484-261-1149').replace('484.246.8504','484.261.1149').replace('4842468504','4842611149')
+s=s.replace('(484) 246-8504','(484) 261-1149').replace('484-246-8504','484-261-1149').replace('484.246.8504','484.261.1149').replace('4842468504','4842611149').replace('Advanced Comfort Solutions','Advanced Comfort Specialists')
 assert '246-8504' not in s and '2468504' not in s
 
 # ---------- assets ----------
@@ -94,8 +94,8 @@ top=b[:m]; home=b[h0:h1]; tail=b[f:]; VIEWS_RAW=b[h1:f]
 home=home[home.index('>')+1:home.rindex('</div>')]
 
 GO={'home':'/','carolina':'/case-studies/franks-ac-case-study/','pediatrics':'/case-studies/hello-pediatrics/','work':'/case-studies/gastec-case-study/',
-    'stories':'/case-studies/','ai-search':'/who-we-help/home-services/services/ai-search/','services':'/how-we-help/','resources':'/blog/',
-    'contact':'/free-marketing-audit/','team':'/meet-our-team/','reviews':'/about/','awards':'/about/','podcast':'/beline-podcast/'}
+    'stories':'/case-studies/','ai-search':'/who-we-help/home-services/services/ai-search/','services':'/how-we-help/','resources':'/resources/',
+    'contact':'/free-marketing-audit/','team':'/meet-our-team/','reviews':'/testimonials/','awards':'/awards/','podcast':'/beline-podcast/'}
 JUMP={'services-found':'/how-we-help/get-more-leads/','services-connected':'/how-we-help/re-engage-your-customers/','services-attract':'/how-we-help/attract-more-customers/'}
 INT={'b2b':'/who-we-help/business-services/','other-industries':'/who-we-help/','hvac':'/who-we-help/home-services/markets/hvac/','plumbing':'/who-we-help/home-services/markets/plumbers/',
      'roofing':'/who-we-help/home-services/markets/roofers/','dental':'/who-we-help/healthcare/markets/dentists/','cardiology':'/who-we-help/healthcare/markets/cardiologists/',
@@ -121,7 +121,7 @@ def links(x):
     x=re.sub(r'<button((?:(?!>)[^<])*data-go="[^"]+"[^>]*)>(.*?)</button>',btn,x,flags=re.S)
     def a(mm):
         k=mm.group(1); used.add(INT[k]); return 'href="%s%s"'%(B,INT[k])
-    x=re.sub(r'<button((?:(?!>)[^<])*)\sdata-guide="[^"]+"([^>]*)>(.*?)</button>',lambda mm:'<a href="%s/blog/" class="bx"%s%s>%s</a>'%(B,mm.group(1).replace(' type="button"',''),mm.group(2).replace(' type="button"',''),mm.group(3)),x,flags=re.S)
+    x=re.sub(r'<button((?:(?!>)[^<])*)\sdata-guide="[^"]+"([^>]*)>(.*?)</button>',lambda mm:'<a href="%s/resources/" class="bx"%s%s>%s</a>'%(B,mm.group(1).replace(' type="button"',''),mm.group(2).replace(' type="button"',''),mm.group(3)),x,flags=re.S)
     x=re.sub(r'href="interiors\.html#([^"]+)"',a,x)
     x=re.sub(r'(<a[^>]*?)\s*data-go="home"([^>]*?)href="#home"',r'\1\2href="%s/"'%B,x)
     x=x.replace('href="#home"','href="%s/"'%B)
