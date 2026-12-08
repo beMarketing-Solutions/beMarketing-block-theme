@@ -1,6 +1,6 @@
 # Homepage Implementation Package
 
-Status: DRAFTED. Not implemented. Items marked [confirm] need a fact check before publishing.
+Status: body copy SUPERSEDED by `15-homepage-v15-seo-layer.md`, which fits the approved v15 design. Titles, descriptions and the fixes list below are still current. Items marked [confirm] need a fact check before publishing.
 
 | Field | Value |
 |---|---|
