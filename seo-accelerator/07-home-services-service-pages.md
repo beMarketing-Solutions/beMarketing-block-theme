@@ -1,10 +1,10 @@
 # Cross-Trade Home Services Service Pages: Implementation Package
 
-Status (Dec 8, 2026): pages 1, 2, 3, 6 and 7 are LIVE. Pages 4 and 5 are partly done.
+Status (Dec 8, 2026): all seven pages are LIVE.
 
 - 1 SEO (2817), 2 website design (2828), 3 paid social (5186): published Dec 8 on Brandon's "go live". Built by `tools/build_pages.py` into the page content, template set to Elementor Full Width. The old layout came from single template 8638 and custom fields; those fields were left as they were, so rollback is clearing the content and setting the template back to Default.
 - Left out of page 2 until confirmed: the integrations card, the Dara Bortman quote, the timeline and ownership FAQs, the three site examples.
-- 4 Google Ads (2809) and 5 organic social (11099): the body lives in custom fields that the API login cannot read or write. Only the organic social Yoast title was changed. The additions below (results sections, trade links, H1, FAQs) still need someone in WP admin, or a decision to rebuild those two pages in the block template.
+- 4 Google Ads (2809) and 5 organic social (11099): rebuilt Dec 8 in the block template on Brandon's "rebuild both pages". Live copy carried over word for word with the additions below worked in; the Copy sections under each are what was published. Organic social still needs a second named result.
 - 6 and 7 were published earlier with the cluster pages.
 
 Seven pages under `/who-we-help/home-services/services/`.
@@ -315,6 +315,103 @@ For the full picture, see [Local Services Ads management for home services](/who
 **Add 4. New description** (the current one is fine, this one carries proof):
 Google Ads and Local Services Ads for home services companies, built by service line and tracked to booked jobs. See HVAC and plumbing results.
 
+Copy below: carried over from the live page on Dec 8, 2026, with the four additions above worked in. Existing wording is unchanged.
+
+## Copy
+
+**H1:** Google Ads Management for Home Service Businesses
+
+Google Search Ads and Local Services Ads built for HVAC, plumbing, roofing, electrical, and other home service companies. We put you in front of homeowners the moment they search, and we track every call back to booked jobs.
+
+Button: Get a Free Google Ads Review
+
+**H2:** Google Search Ads
+
+Search Ads show your business at the top of Google when homeowners search for the services you offer.
+
+- **Keyword targeting built around high-intent searches** like "AC repair near me" and "emergency plumber," not tire-kickers looking for DIY tips
+- **Negative keywords** that keep your budget off searches for jobs, parts, and services you do not offer
+- **Service-area targeting** so you only pay for clicks from the towns and zip codes you actually serve
+- **Seasonal budgets and ad scheduling** that follow your busy seasons and your call center hours
+- **Ad copy and landing pages** written for homeowners, with clear offers, financing, and click-to-call
+- **Call tracking and conversion tracking** so you know which keywords produce phone calls and form fills
+
+**H2:** Local Services Ads
+
+Local Services Ads appear above every other result on Google, with the Google badge homeowners trust. You pay per lead, not per click.
+
+- **Setup and verification**, including the business checks Google requires
+- **Profile optimization** with service categories, service areas, hours, and reviews
+- **Lead management and disputes**, so you get credit back for leads that are spam, out of area, or for services you do not provide
+- **Budget and bidding management** to keep lead volume steady without overspending
+
+For the full picture, see [Local Services Ads management for home services](/who-we-help/home-services/services/local-services-ads/).
+
+**H2:** Search Ads and Local Services Ads Work Better Together
+
+Local Services Ads win the top of the page for homeowners ready to call now. Search Ads cover the specific services, promotions, and towns you want to own. Running both, with one team managing the budget, means more booked jobs from the same search.
+
+**H2:** Reporting Tied to Booked Jobs, Not Clicks
+
+Clicks do not pay your technicians. We connect your Google Ads to call tracking and your CRM, including ServiceTitan, so you can see which campaigns produce booked jobs and revenue. Every month you get a clear report and a review of what is working and what we are changing.
+
+**H2:** Real Results for Home Service Companies
+
+**H3:** Frank's AC: $56,292 in HVAC Revenue From Local Services Ads
+Frank's AC, a family-owned HVAC company in Central Florida, needed Local Services Ads that produced real appointments, not just phone calls. Over one quarter, we focused their campaign on core HVAC services, tightened their service area, disputed invalid leads, and tracked every lead through to booked and completed jobs.
+- **$56,292** in attributed marketing revenue from **$1,787** in ad spend
+- **$31.50** in attributed revenue for every $1 spent
+- **50 HVAC leads**, up 72% from the prior period
+- **Cost per lead down 43%**, to $36
+- **28 booked jobs** and **20 completed jobs**
+[Read the Frank's AC case study](/case-studies/franks-ac-case-study/)
+
+**H3:** Glick's Exteriors: So Many Roofing Leads They Asked Us to Slow Down
+Glick's Exteriors set a clear goal for their Google Search Ads: 30 booked roofing leads per week. We expanded into high-intent local and niche roofing searches, cut wasted spend with negative keywords, reactivated remarketing, and set a $100 target cost per acquisition.
+- **Hit the target of 30 booked leads per week**
+- **Fully booked for two weeks**, to the point that Glick's asked us to pull back the campaigns
+- **14 new exact match keywords** targeting homeowners ready to hire
+[Read the Glick's Exteriors case study](/case-studies/glicks-exterior-case-study/)
+
+**H2:** Google Ads results for home services companies
+
+- **Connor Plumbing.** 104 qualified search leads at $89.04 each with a 21.71% conversion rate, plus 176 Local Services leads at $37 each, in Q1 2026. This work won the 2026 US Search Award for Best Integrated Campaign. [Read the case study](/case-studies/connor-plumbing/)
+- **Porter Family Exteriors.** Rebuilt campaigns cut cost per conversion 40%, from $429 to $259, while monthly spend dropped 24%. [Read the case study](/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/)
+- **Raynor Services.** A new electrical campaign produced 318 conversions at $51.14 each with a 19.21% conversion rate, February to May 2023. [Read the case study](/case-studies/raynor-services/)
+- **Advanced Comfort Specialists.** 416 qualified search leads, including 121 system install leads. [Read the case study](/case-studies/advancedcomfortspecialists/)
+
+**H2:** Built for Home Service Companies
+
+We manage Google Ads for HVAC companies, plumbers, roofers, electricians, landscapers, pest control companies, painters, and restoration businesses. Our paid search team works alongside our SEO, web, and social teams, so your ads, website, and Google Business Profile all work together.
+
+Google Ads by trade: [HVAC Google Ads](/who-we-help/home-services/markets/hvac/google-ads/) · [Plumbing Google Ads](/who-we-help/home-services/markets/plumbers/google-ads/) · [Roofing Google Ads](/who-we-help/home-services/markets/roofers/google-ads/) · [Electrical Google Ads](/who-we-help/home-services/markets/electricians/google-ads/)
+
+**H2:** Frequently Asked Questions
+
+**What is the difference between Google Search Ads and Local Services Ads?**
+Search Ads charge per click and let you target specific keywords, services, and towns. Local Services Ads charge per lead, show above every other result, and display a Google badge. Most home service companies get the best results running both.
+
+**How much should a home service company spend on Google Ads?**
+It depends on your trade, service area, and how many jobs you want to book. We recommend a starting budget during onboarding based on search volume and competition in your market, then adjust by season.
+
+**How long does it take to see results?**
+Search Ads can drive calls within days of launch. Most accounts improve over the first few months as we refine keywords, bids, and landing pages based on which calls turn into jobs.
+
+**Can you dispute bad Local Services Ads leads?**
+Yes. We review your leads and dispute the ones Google allows, such as spam, out-of-area calls, and requests for services you do not offer.
+
+**Do you work with ServiceTitan and other CRMs?**
+Yes. We connect Google Ads to your CRM and call tracking so reporting reflects booked jobs and revenue, not just clicks and calls.
+
+**Do I own my Google Ads account?**
+If you already have a Google Ads account, it stays yours. If we build a new account for you, it is managed by beMarketing as part of our proprietary strategy. Local Services Ads profiles can transfer to you, since your business completes Google's verification.
+
+**H2:** Ready to Book More Jobs From Google?
+
+Let us manage your Google Ads so your phones ring with the right calls.
+
+Button: Get a Free Google Ads Review
+
 ---
 
 # 5. Organic Social for Home Services (light refresh)
@@ -354,6 +451,104 @@ Project galleries, storm response updates, and safety content. See [roofing](/wh
 - How often should a contractor post on social media?
 - Which platforms matter for home services companies?
 - Does social media help my Google rankings? (Honest answer: not directly. It helps people recognize and trust you when they do search.)
+
+Copy below: carried over from the live page on Dec 8, 2026, with the additions above worked in. Existing wording is unchanged. The second named result is still open, so the results section has one.
+
+## Copy
+
+**H1:** Social Media Management for Contractors and Home Services Companies
+
+Consistent, local, on-brand social content for HVAC, plumbing, roofing, electrical, and other home service companies, handled for you every month.
+
+Button: Get a Free Social Media Review
+
+**H2:** Why Social Media Matters for Contractors
+
+Homeowners check your social pages before they call. An active page with real job photos, familiar faces, and recent reviews tells them you are established, local, and easy to work with. A page that has not posted in months makes them wonder.
+
+Most contractors know this and still cannot keep up, because the crews, trucks, and phones come first. We take social media off your plate so your pages stay active all year, including your busiest season.
+
+**H2:** What We Handle
+
+- **4 to 6 posts per week,** including 2 to 3 story posts to maximize reach and engagement
+- **Monthly content calendar** planned around your services, seasons, and promotions, which you approve before anything is posted
+- **5 custom graphics per month** designed to match your brand
+- **Scheduling and posting** on the platforms that matter most for your business, including Facebook, Instagram, Google Business Profile, LinkedIn, and more
+- **Hashtags, post timing, and algorithm changes** handled so your posts go out when your audience is active
+- **Monthly reporting and a strategy meeting** so you know what is working and what we are adjusting
+
+**H2:** Need Fresh Photos and Video?
+
+Add a Social Shoot to your plan. We come on-site for a professional photoshoot and deliver edited brand photos and b-roll for your content library, tailored to homeowners in your area. It is ideal for companies without a library of job photos or ready to refresh their visuals.
+
+**H2:** A Sample Month of Contractor Content
+
+Here is what a typical fall month could look like for an HVAC company. Every calendar is built around your trades, your service area, and your goals.
+
+| Week | Posts |
+|---|---|
+| Week 1 | Seasonal tip: 3 signs your furnace needs a tune-up before winter. Job spotlight: before and after of a system replacement. |
+| Week 2 | Meet the team: technician spotlight. Promotion: fall maintenance plan. |
+| Week 3 | Customer review graphic. Homeowner FAQ: how often should you change your air filter? |
+| Week 4 | Community post: local event or sponsorship. Short video: what happens during a furnace inspection. |
+| Every week | Story posts with behind-the-scenes job content, plus a Google Business Profile update with a photo and offer. |
+
+**H2:** Social media results for home services companies
+
+- **Carolina Custom Air (HVAC).** Facebook impressions up 678.7% and post link clicks up 466.4%, February 2024 against February 2023. [Read the case study](/case-studies/carolina-custom-air/)
+
+**H2:** Social media by trade
+
+**H3:** Social media for plumbers
+Before-and-after job photos, quick tips that prevent emergencies, and the faces of the techs who show up at the door. See [plumbing marketing](/who-we-help/home-services/markets/plumbers/) and our [social media strategies for plumbing businesses](/social-media-marketing-strategies-for-plumbing-businesses/).
+
+**H3:** Social media for HVAC companies
+Seasonal reminders, maintenance plan promotion, and install photos that show clean work. See [HVAC marketing](/who-we-help/home-services/markets/hvac/).
+
+**H3:** Social media for roofers and electricians
+Project galleries, storm response updates, and safety content. See [roofing](/who-we-help/home-services/markets/roofers/) and [electrical](/who-we-help/home-services/markets/electricians/).
+
+**H2:** Organic Social and Social Advertising Work Better Together
+
+Organic social builds trust with people who already know you: past customers, neighbors, and homeowners checking you out after a referral. Social advertising puts your offer in front of new homeowners in your service area who have not heard of you yet. Most home service companies get the best results using both.
+
+See [Facebook and Instagram ads for home services](/who-we-help/home-services/services/social-advertising/), our [home service social calendar](/home-service-social-calendar/) and [social media tips for home service pros in 2026](/top-social-media-tips-for-home-service-pros-in-2026/).
+
+**H2:** Built for Home Service Companies
+
+We create social content for HVAC companies, plumbers, roofers, electricians, landscapers, pest control companies, painters, and restoration businesses. Our social team works alongside our SEO, web, and advertising teams, so your posts, website, and ads all tell the same story.
+
+**H2:** Frequently Asked Questions
+
+**How often will you post?**
+4 to 6 times per week, including 2 to 3 story posts. We plan every post in a monthly content calendar built around your services and seasons.
+
+**Will I approve posts before they go live?**
+Yes. You review and approve each monthly content calendar before anything is published.
+
+**Which platforms do you manage?**
+We can post on every major platform, including Facebook, Instagram, Google Business Profile, and LinkedIn. Your plan is built around the channels where your customers spend their time.
+
+**Do I need to send you photos?**
+Real job photos perform best, so we will ask your team to share them. If your photo library is limited, we fill the calendar with custom graphics, tips, and promotions, or you can add a Social Shoot for professional photos and video.
+
+**Do you respond to reviews and comments?**
+Review management is part of our separate [Reputation Management service](/who-we-help/home-services/services/reputation-management/), which can be paired with social media management.
+
+**Can organic social media bring in leads?**
+Organic social builds the trust that makes homeowners choose you when they are ready to call. For direct lead generation, we pair it with social advertising targeted to your service area.
+
+**How do you measure results?**
+You get a monthly performance report and a strategy meeting to review what is working and refine the plan for the next month.
+
+**Does social media help my Google rankings?**
+Not directly. It helps people recognize and trust you when they do search, and an active Google Business Profile with fresh photos and posts supports your local listing.
+
+**H2:** Ready to Keep Your Social Pages Active All Year?
+
+Let us handle the calendar, the graphics and the posting so your crews can stay on the job.
+
+Button: Get a Free Social Media Review
 
 ---
 

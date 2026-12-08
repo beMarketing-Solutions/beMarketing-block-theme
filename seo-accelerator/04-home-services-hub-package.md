@@ -1,6 +1,6 @@
 # Home Services Hub Implementation Package
 
-Status: body copy SUPERSEDED by `15-homepage-v15-seo-layer.md`, which fits the approved v15 design. Titles, descriptions and the fixes list below are still current. Items marked [confirm] need a fact check before publishing.
+Status (Dec 8, 2026): hub is LIVE, built from `04b-home-services-hub-copy.md` in the block template (page 2466, template Elementor Full Width). Rollback: clear the page content and set the template back to Default. Earlier note: body copy SUPERSEDED by `15-homepage-v15-seo-layer.md`, which fits the approved v15 design. Titles, descriptions and the fixes list below are still current. Items marked [confirm] need a fact check before publishing.
 
 | Field | Value |
 |---|---|

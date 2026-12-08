@@ -88,6 +88,18 @@ CLUSTERS = {
         "nav": [("", "Electrical Marketing"), ("google-ads", "Google Ads")],
         "results": [],
     },
+    "04b-home-services-hub-copy.md": {
+        "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "HVAC, plumbing, roofing and electrical contractors", "base": HS, "key": "hub",
+        "nav": [("", "Home Services"), ("markets/hvac", "HVAC"), ("markets/plumbers", "Plumbing"), ("markets/roofers", "Roofing"), ("markets/electricians", "Electrical")],
+        "results": [
+            ("Frank's AC", "$56,292 revenue from $1,787 in Local Services Ads spend", "/case-studies/franks-ac-case-study/"),
+            ("Connor Plumbing", "280 leads in a quarter, 21.71% search conversion rate", "/case-studies/connor-plumbing/"),
+            ("Porter Family Exteriors", "Cost per conversion down 40%", "/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/"),
+            ("Advanced Comfort Specialists", "512 leads from paid search and Local Services Ads", "/case-studies/advancedcomfortspecialists/"),
+            ("Bachman's Roofing", "69,000+ tracked conversions over ten years", "/case-studies/bachmans-roofing-digital-growth/"),
+            ("Unique Indoor Comfort", "Cooling page conversions from 14 to 140, July year over year", "/case-studies/unique-indoor-comfort/"),
+        ],
+    },
     "07-home-services-service-pages.md": {
         "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "Home services contractors", "base": HS + "services/", "key": "services",
         "nav": [], "only_new": True,
@@ -103,6 +115,9 @@ CLUSTERS = {
 # Search wording per page: eyebrow, title override, H1 override, form service tag, About paragraph, agency FAQ (question, answer).
 # Title and H1 overrides replace the rows in the cluster files. About and FAQ copy is unique per page.
 KW = {
+    "hub-pillar": {"eyebrow": "Home Services Marketing Agency for Contractors", "title": None, "h1": None, "svc": "Home Services: Full marketing review",
+        "about": 'beMarketing is a home services marketing agency and contractor marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, Google Ads, Local Services Ads, websites, creative and media for HVAC, plumbing, roofing and electrical companies, so the plan matches the work the business can actually take on.',
+        "faq": ('What does a home services marketing agency do?', 'It plans and runs the marketing that brings a contractor calls and booked jobs: search and Google Maps visibility, Google Ads and Local Services Ads, the website, social and creative, and the tracking that shows which of those produced revenue. A good one also knows how seasons, capacity and ticket size change the plan.')},
     "hvac-pillar": {"eyebrow": "HVAC Marketing Agency", "title": None, "h1": "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "svc": "HVAC: Full marketing review",
         "about": 'beMarketing is an HVAC marketing agency inside a full-service home services marketing company. Since 2010 one team has handled strategy, SEO, paid search, Local Services Ads, websites and creative for contractors, so the plan for your shoulder months and your peak-season capacity sits in one place.',
         "faq": ('How do I choose an HVAC marketing agency?', 'Ask three things. Do they report on booked jobs and revenue, or only clicks and impressions? Can they show named HVAC clients with numbers? Do they adjust spend to your schedule and the season? Any HVAC marketing company worth hiring can answer all three with examples. Ours are on this page.')},
@@ -160,6 +175,12 @@ KW = {
     "services-social-advertising": {"eyebrow": "Paid Social Agency for Contractors", "title": None, "h1": None, "svc": "Home Services: Paid Social",
         "about": 'beMarketing runs Facebook and Instagram ads for home services companies as part of a full-service marketing agency. Paid social is planned with your search ads, website and creative by one team, so offers, audiences and budgets line up with the season and with what your crews can take on.',
         "faq": ('What should a paid social agency report on for a contractor?', 'Leads, cost per lead and which of those leads booked. Reach and clicks are supporting numbers. If the report stops at impressions, you cannot tell whether the ads are producing jobs.')},
+    "services-pay-per-click": {"eyebrow": "Home Services Google Ads Agency", "title": "Google Ads Management for Home Services | beMarketing", "h1": "Google Ads Management for Home Service Businesses", "svc": "Home Services: Google Ads",
+        "about": 'beMarketing manages Google Ads and Local Services Ads for home services companies as part of a full-service marketing agency. The same team handles your SEO, website and creative, so budgets, landing pages and tracking are planned together and reported against booked jobs.',
+        "faq": ('What should I ask a Google Ads agency before I hire one?', 'Ask who owns the account, how they track calls back to booked jobs, how they handle Local Services Ads disputes, and whether they can show named home services clients with numbers. A good agency answers all four without hedging.')},
+    "services-organic-social-media": {"eyebrow": "Social Media Marketing for Contractors", "title": None, "h1": None, "svc": "Home Services: Organic Social",
+        "about": 'beMarketing handles social media marketing for contractors as part of a full-service home services marketing agency. Content, design, photo and video are in-house, and the social team plans with the people running your ads, SEO and website, so every channel is pushing the same services and the same season.',
+        "faq": ('How often should a contractor post on social media?', 'Often enough that a homeowner checking your page sees recent work. For most home services companies that is several posts a week plus stories, kept up through the busy season when it is hardest to do yourself.')},
     "services-ai-search": {"eyebrow": "AI Search Optimization Agency", "title": None, "h1": None, "svc": "Home Services: AI Search",
         "about": 'beMarketing is a home services marketing agency that added AI search optimization to its SEO work once assistants like ChatGPT started answering questions about which contractor to call. We test what the assistants say about contractors and work on the sources they draw from.',
         "faq": ('What does an AI search optimization agency do?', 'It checks how AI assistants describe and recommend your company, then improves the inputs: reviews, listings, service pages, structured data and mentions on sites the assistants cite. It should show you the test prompts and the before and after answers.')},
