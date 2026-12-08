@@ -18,6 +18,8 @@ Sessions 1 to 5, Dec 7, 2026. 17 pages were published Dec 7, 30 blog posts now l
 | 13-held-back-at-publish.txt | The 45 unconfirmed items left out of the live pages | Needs answers from the confirm list |
 | 14-needs-admin-access.md | What is left after the Dec 8 admin upgrade: Elementor edits, form test, decisions | Short list |
 | 15-homepage-v15-seo-layer.md | SEO layer on the approved v15 homepage and the hub draft: every change, real URLs for preview links, decisions | Ready for Cecile and Brandon |
+- `17-proof-and-resources-pages.md`: copy and sources for the testimonials, awards and resources pages (review drafts, IDs 11405 to 11407).
+- `04b-home-services-hub-copy.md`: the hub copy as published Dec 8.
 - `16-homepage-v15-staging-build.md`: the v15 homepage built with native Elementor widgets on a password-protected staging page (ID 11360), the Free Marketing Audit page (ID 11362), what was verified and the release steps.
 | mockups/v15-seo/ | Browser mockup of the v15 homepage and hub with the SEO layer applied | Open index.html |
 | tools/ | build_pages.py turns the cluster copy into styled, publish-ready page blocks | Working |

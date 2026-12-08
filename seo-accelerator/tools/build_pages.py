@@ -100,6 +100,16 @@ CLUSTERS = {
             ("Unique Indoor Comfort", "Cooling page conversions from 14 to 140, July year over year", "/case-studies/unique-indoor-comfort/"),
         ],
     },
+    "17-proof-and-resources-pages.md": {
+        "trade": "beMarketing", "eyebrow": "beMarketing", "audience": "Business owners", "base": "/", "key": "site",
+        "nav": [], "crumb": ("Home", "/"), "no_service": True,
+        "results": [
+            ("Frank's AC", "$56,292 attributed revenue from $1,787 in Local Services Ads", "/case-studies/franks-ac-case-study/"),
+            ("Connor Plumbing", "280 search leads in Q1 2026. Local Services leads at $37", "/case-studies/connor-plumbing/"),
+            ("Porter Family Exteriors", "Cost per conversion down 40%", "/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/"),
+            ("Raynor Services", "318 conversions at $51.14 each, Feb to May 2023", "/case-studies/raynor-services/"),
+        ],
+    },
     "07-home-services-service-pages.md": {
         "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "Home services contractors", "base": HS + "services/", "key": "services",
         "nav": [], "only_new": True,
@@ -118,6 +128,9 @@ KW = {
     "hub-pillar": {"eyebrow": "Home Services Marketing Agency for Contractors", "title": None, "h1": None, "svc": "Home Services: Full marketing review",
         "about": 'beMarketing is a home services marketing agency and contractor marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, Google Ads, Local Services Ads, websites, creative and media for HVAC, plumbing, roofing and electrical companies, so the plan matches the work the business can actually take on.',
         "faq": ('What does a home services marketing agency do?', 'It plans and runs the marketing that brings a contractor calls and booked jobs: search and Google Maps visibility, Google Ads and Local Services Ads, the website, social and creative, and the tracking that shows which of those produced revenue. A good one also knows how seasons, capacity and ticket size change the plan.')},
+    "site-testimonials": {"eyebrow": "Client Testimonials", "title": None, "h1": None, "svc": "Testimonials page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
+    "site-awards": {"eyebrow": "Awards and Recognition", "title": None, "h1": None, "svc": "Awards page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
+    "site-resources": {"eyebrow": "Resources", "title": None, "h1": None, "svc": "Resources page", "about": 'beMarketing is a full-service marketing agency in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, digital, media and creative for home services, healthcare and B2B companies.', "faq": ("", "")},
     "hvac-pillar": {"eyebrow": "HVAC Marketing Agency", "title": None, "h1": "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "svc": "HVAC: Full marketing review",
         "about": 'beMarketing is an HVAC marketing agency inside a full-service home services marketing company. Since 2010 one team has handled strategy, SEO, paid search, Local Services Ads, websites and creative for contractors, so the plan for your shoulder months and your peak-season capacity sits in one place.',
         "faq": ('How do I choose an HVAC marketing agency?', 'Ask three things. Do they report on booked jobs and revenue, or only clicks and impressions? Can they show named HVAC clients with numbers? Do they adjust spend to your schedule and the season? Any HVAC marketing company worth hiring can answer all three with examples. Ours are on this page.')},
@@ -346,7 +359,7 @@ def build(page, cfg):
     label = dict(nav).get(slug) or f["h1"]
     parts = ['<div id="bem-spoke"><style>%s</style>' % re.sub(r"\s*\n\s*", "", CSS)]
 
-    crumb = '<a href="%s">Home Services</a>' % HS
+    crumb = '<a href="%s">%s</a>' % (cfg.get("crumb", ("Home Services", HS))[1], cfg.get("crumb", ("Home Services", HS))[0])
     if nav and slug:
         crumb += ' &rsaquo; <a href="%s">%s</a> &rsaquo; %s' % (cfg["base"], nav[0][1], html.escape(label))
     elif nav:
@@ -435,6 +448,8 @@ def build(page, cfg):
     url = BASE + f["url"]
     graph = [{"@type": "Service", "name": f["title"].split(" | ")[0], "provider": {"@id": BASE + "/#organization"},
               "areaServed": "United States", "audience": {"@type": "BusinessAudience", "audienceType": cfg["audience"]}, "url": url}]
+    if cfg.get("no_service"):
+        graph = [{"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": f["title"].split(" | ")[0], "publisher": {"@id": BASE + "/#organization"}}]
     if faqs:
         graph.append({"@type": "FAQPage", "@id": url + "#faq",
                       "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
