@@ -159,3 +159,22 @@ Checked on every page: returns 200, index and follow, in the page sitemap, one v
 - **10 case studies** have result-led meta descriptions, set through the excerpt field.
 - **Not possible with this login:** case study SEO titles (Yoast fields closed to Editors) and links inside case study bodies (Elementor documents). Both are in `14-needs-admin-access.md` ready to paste.
 - `/digital-marketing-trends-for-roofing-in-2026/` already linked to the roofing pillar and was left alone. `/hvac-marketing-strategies-for-2022-success/` was left alone pending the update-or-redirect decision.
+
+## Dec 8: admin access
+
+`claude-seo` was upgraded to Administrator. What that opened up:
+
+- Yoast fields for case studies through the abilities API (`/wp-abilities/v1/abilities/yoast-seo/update-post-seo-data/run`). Nine titles set.
+- Elementor template data for the header and footer through `wp/v2/elementor_library` meta. Footer phone link and two header links fixed with exact string swaps, verified by reading the stored data back.
+- Cache clears: `POST /wpe/cache-plugin/v1/clear_all_caches` and `DELETE /elementor/v1/cache`. NitroPack marks pages stale after the WP Engine clear and rebuilds them.
+- Redirection and Gravity Forms APIs.
+
+Still closed: case study bodies. The case study post type does not expose `_elementor_data`, so the 14 body links and the Clays placeholder need the Elementor editor.
+
+Page builder changes (`tools/build_pages.py`):
+
+- `FORM` and `CTA_URL`: the hero carries Gravity Forms 44 and every button scrolls to it. The old target, /free-consultation/, has 12 fields.
+- `KW`: eyebrow, title and H1 overrides per page plus the phrase used in the About beMarketing paragraph. These override the title and H1 rows in the cluster files.
+- `SHOTS`: site examples per page, taken from the public portfolio.
+
+Not tested: a real submission through form 44. Validation was checked through the API only, to avoid sending a fake lead to four inboxes.

@@ -20,7 +20,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_spokes import CSS as BASE_CSS  # noqa: E402
 
 BASE = "https://bemarketing.com"
-CTA_URL = "/free-consultation/"
+CTA_URL = "#bs-form"
+FORM = '[gravityform id="44" title="false" description="false" ajax="true"]'
 HS = "/who-we-help/home-services/"
 
 CSS = BASE_CSS + """
@@ -34,6 +35,26 @@ CSS = BASE_CSS + """
 #bem-spoke table.bs-table th{background:#00497C;color:#fff;text-align:left;padding:12px 14px;font-weight:700}
 #bem-spoke table.bs-table td{padding:12px 14px;border-bottom:1px solid #e5e7eb}
 #bem-spoke table.bs-table td:first-child{font-weight:600}
+#bem-spoke .bs-hero .bs-wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:start}
+#bem-spoke .bs-form{background:#fff;border-radius:10px;padding:26px 24px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);border-top:6px solid #febf3b;scroll-margin-top:120px}
+#bem-spoke .bs-formtitle{font-size:22px;font-weight:800;color:#00497C;line-height:1.25;margin:0 0 4px}
+#bem-spoke .bs-formsub{font-size:14px;color:#4b5563;margin:0 0 14px}
+#bem-spoke .bs-form .gform_wrapper .gform_fields{display:grid;grid-template-columns:1fr;gap:12px}
+#bem-spoke .bs-form .gfield_label{font-size:14px;font-weight:700;color:#1a1818;margin:0 0 4px}
+#bem-spoke .bs-form .gfield_required{display:none}
+#bem-spoke .bs-form input[type=text],#bem-spoke .bs-form input[type=tel],#bem-spoke .bs-form input[type=email]{width:100%;border:1px solid #c7ccd3;border-radius:6px;padding:11px 12px;font-size:16px;color:#1a1818;background:#fff;box-sizing:border-box}
+#bem-spoke .bs-form .gform_footer{margin:14px 0 0;padding:0}
+#bem-spoke .bs-form .gform_footer input[type=submit],#bem-spoke .bs-form .gform_footer button{width:100%;background:#febf3b;color:#1a1818;border:0;border-radius:6px;padding:14px 16px;font-size:17px;font-weight:800;cursor:pointer}
+#bem-spoke .bs-form .gform_confirmation_message{color:#1a1818;font-size:17px}
+#bem-spoke .bs-form .validation_message,#bem-spoke .bs-form .gform_validation_errors{color:#b42318;font-size:13px}
+#bem-spoke .bs-form p{color:#1a1818}
+#bem-spoke .bs-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:18px 0 26px}
+#bem-spoke .bs-shot{background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
+#bem-spoke .bs-shotimg{aspect-ratio:4/3;overflow:hidden;background:#eef1f4}
+#bem-spoke .bs-shotimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+#bem-spoke .bs-cap{padding:14px 16px;font-weight:700}
+#bem-spoke .bs-cap span{display:block;font-weight:400;font-size:14px;color:#4b5563}
+@media(max-width:900px){#bem-spoke .bs-hero .bs-wrap{grid-template-columns:1fr;gap:28px}}
 """
 
 CLUSTERS = {
@@ -73,6 +94,36 @@ CLUSTERS = {
             ("Raynor Services", "318 conversions at $51.14 each, Feb to May 2023", "/case-studies/raynor-services/"),
         ],
     },
+}
+
+# Search wording per page: (eyebrow, title override or None, H1 override or None, phrase used in the About block)
+KW = {
+    "hvac-pillar": ("HVAC Marketing Agency", None, "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "an HVAC marketing agency"),
+    "hvac-seo": ("HVAC SEO Agency", "HVAC SEO Agency | SEO for HVAC Contractors | beMarketing", None, "an HVAC SEO agency"),
+    "hvac-google-ads": ("HVAC Google Ads Agency", "HVAC Google Ads Agency | PPC Management | beMarketing", None, "an HVAC Google Ads agency"),
+    "hvac-local-services-ads": ("HVAC Local Services Ads Agency", "HVAC Local Services Ads Agency | beMarketing", None, "an agency to manage HVAC Local Services Ads"),
+    "hvac-website-design": ("HVAC Website Design Company", "HVAC Website Design Company | beMarketing", None, "an HVAC website design company"),
+    "hvac-ai-search": ("HVAC AI Search Agency", None, None, "an agency for HVAC AI search optimization"),
+    "plumbing-pillar": ("Plumbing Marketing Agency", None, "The Plumbing Marketing Agency That Keeps the Phones Ringing and the Trucks Out", "a plumbing marketing agency"),
+    "plumbing-google-ads": ("Plumbing Google Ads Agency", "Plumbing Google Ads Agency | PPC Management | beMarketing", None, "a plumbing Google Ads agency"),
+    "plumbing-local-services-ads": ("Plumbing Local Services Ads Agency", "Local Services Ads Agency for Plumbers | beMarketing", None, "an agency to manage plumbing Local Services Ads"),
+    "roofing-pillar": ("Roofing Marketing Agency", None, "The Roofing Marketing Agency That Books Qualified Estimates", "a roofing marketing agency"),
+    "roofing-seo": ("Roofing SEO Agency", "Roofing SEO Agency for Roofing Contractors | beMarketing", None, "a roofing SEO agency"),
+    "roofing-google-ads": ("Roofing Google Ads Agency", "Roofing Google Ads Agency | PPC Management | beMarketing", None, "a roofing Google Ads agency"),
+    "roofing-website-design": ("Roofing Website Design Company", "Roofing Website Design Company | beMarketing", None, "a roofing website design company"),
+    "electrical-pillar": ("Electrician Marketing Agency", None, "The Electrician Marketing Agency That Brings In the Jobs You Want", "an electrician marketing agency"),
+    "electrical-google-ads": ("Google Ads Agency for Electricians", "Google Ads Agency for Electricians | beMarketing", None, "a Google Ads agency for electricians"),
+    "services-local-services-ads": ("Local Services Ads Agency", "Local Services Ads Agency for Contractors | beMarketing", None, "a Local Services Ads agency"),
+    "services-ai-search": ("AI Search Optimization Agency", None, None, "an AI search optimization agency"),
+}
+
+# Site examples already published in the beMarketing portfolio: (client, image, portfolio URL, caption)
+SHOTS = {
+    "hvac-website-design": [
+        ("Keath HVAC", "/wp-content/uploads/2025/09/Mockup-Keath-website.jpg", "/portfolio/karl-keath/", "HVAC website design"),
+        ("Advanced Comfort Specialists", "/wp-content/uploads/2024/05/advanced-comfort.jpg", "/website-example/advanced-comfort-specialists/", "HVAC website design"),
+        ("Pullman Plumbing", "/wp-content/uploads/2025/12/beMarketing_Pullman-Plumbing_Website_2025.jpg", "/portfolio/pullman-plumbing/", "Plumbing website design"),
+    ],
 }
 
 DRAFT = False
@@ -219,6 +270,7 @@ def render_items(items, where):
 
 def build(page, cfg):
     f, slug, where = page["fields"], page["slug"], page["key"]
+    eyebrow, _, _, phrase = KW.get(where, (cfg["eyebrow"], None, None, "a home services marketing agency"))
     intro, sections, strip = parse(page["body"])
     nav = cfg["nav"]
     label = dict(nav).get(slug) or f["h1"]
@@ -234,12 +286,12 @@ def build(page, cfg):
     hero_btn = next((i[1] for i in intro if i[0] == "btn"), "Get a Free Marketing Audit")
     strip = [s for s in strip if keep(s, where + " proof strip")]
     parts.append(
-        '<div class="bs-hero"><div class="bs-wrap"><div class="bs-crumb">%s</div><div class="bs-eyebrow">%s</div><h1>%s</h1>%s'
-        '<p><a class="bs-btn" href="%s">%s</a></p>%s</div></div>'
-        % (crumb, cfg["eyebrow"], inline(f["h1"]),
+        '<div class="bs-hero"><div class="bs-wrap"><div class="bs-herotext"><div class="bs-crumb">%s</div><div class="bs-eyebrow">%s</div><h1>%s</h1>%s'
+        '%s</div><div class="bs-form" id="bs-form"><div class="bs-formtitle">%s</div><div class="bs-formsub">Four fields. No obligation.</div>%s</div></div></div>'
+        % (crumb, eyebrow, inline(f["h1"]),
            "".join("<p>%s</p>" % inline(i[1]) for i in intro if i[0] == "p" and keep(i[1], where)),
-           CTA_URL, inline(hero_btn),
-           '<div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else ""))
+           '<div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else "",
+           inline(hero_btn), FORM))
 
     if nav:
         links = ["<span>%s</span>" % n if s == slug else '<a href="%s">%s</a>' % (cfg["base"] + (s + "/" if s else ""), n) for s, n in nav]
@@ -250,6 +302,9 @@ def build(page, cfg):
         items = sec["items"]
         if idx == len(sections) - 1 and any(i[0] == "btn" for i in items):
             btn = next(i[1] for i in items if i[0] == "btn")
+            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>beMarketing is a full-service marketing agency for home services companies. '
+                         'Since 2010 we have been the marketing company behind HVAC, plumbing, roofing and electrical contractors, with strategy, ads, SEO, websites and creative handled by one team. '
+                         'If you are looking for %s, start with <a href="/case-studies/">our case studies</a>.</p></div></div>' % (" bs-alt" if alt else "", phrase))
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue
@@ -293,6 +348,11 @@ def build(page, cfg):
                 faqs.append((q[1], " ".join(plain(a) for a in ans)))
         if rows:
             inner += '<div class="bs-faq">%s</div>' % "".join(rows)
+        if "recent work" in sec["h2"].lower() and SHOTS.get(where):
+            lead += '<div class="bs-shots">%s</div>' % "".join(
+                '<div class="bs-shot"><div class="bs-shotimg"><a href="%s"><img src="%s" alt="%s website built by beMarketing" loading="lazy"></a></div><div class="bs-cap"><a href="%s">%s</a><span>%s</span></div></div>'
+                % (u, img, html.escape(n), u, html.escape(n), c) for n, img, u, c in SHOTS[where])
+            wide = True
         if not (lead or inner):
             DROPPED.append("%s: whole section empty: %s" % (where, sec["h2"]))
             continue
@@ -338,6 +398,10 @@ def main(src_dir, out_dir):
                  "h1": field(fields, "h1", "new h1"), "keyword": field(fields, "primary keyword")}
             slug = url.rstrip("/").split("/")[-1] if is_new else ""
             key = cfg["key"] + ("-" + slug if slug else "-pillar")
+            if KW.get(key, (0, None))[1]:
+                f["title"] = KW[key][1]
+            if KW.get(key, (0, 0, None))[2]:
+                f["h1"] = KW[key][2]
             body = re.split(r"\n## ", pg.split("## Copy", 1)[1])[0]
             out = build({"fields": f, "slug": slug, "body": body, "key": key}, cfg)
             open(os.path.join(out_dir, key + ".html"), "w").write(out)
