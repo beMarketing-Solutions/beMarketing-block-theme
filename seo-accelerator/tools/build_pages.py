@@ -151,6 +151,15 @@ KW = {
     "services-local-services-ads": {"eyebrow": "Local Services Ads Agency", "title": "Local Services Ads Agency for Contractors | beMarketing", "h1": None, "svc": "Home Services: Local Services Ads",
         "about": 'beMarketing is a Local Services Ads agency for HVAC, plumbing, roofing and electrical companies, and a full-service home services marketing company for everything around it. LSA is managed next to Google Ads and SEO so the three are planned as one budget.',
         "faq": ('What does a Local Services Ads agency do?', 'It sets up and verifies the profile, manages budget and job types, disputes invalid leads, and works on the ranking factors Google uses, including reviews and how quickly calls are answered.')},
+    "services-search-engine-optimization": {"eyebrow": "Home Services SEO Agency", "title": None, "h1": None, "svc": "Home Services: SEO",
+        "about": 'beMarketing is a home services SEO agency inside a full-service marketing company. Since 2010 the same team has handled SEO, Google Ads, Local Services Ads, websites and creative for contractors, so your service pages, city pages and Google Business Profile are planned alongside the ads that run next to them.',
+        "faq": ('What should I look for in a home services SEO agency?', 'Named contractor clients with numbers you can check, reporting on calls and booked jobs instead of rankings alone, and a plan that covers your service pages, your towns and your Google Business Profile together. Ask who does the work and how often you will hear from them.')},
+    "services-website-design-development": {"eyebrow": "Contractor Website Design Agency", "title": None, "h1": None, "svc": "Home Services: Website Design",
+        "about": 'beMarketing designs and builds contractor websites as part of a full-service home services marketing company. The team that builds the site also runs SEO and ads for contractors, so pages are planned around the services and towns you want jobs from and the calls are tracked from day one.',
+        "faq": ('How do I choose a website design agency for a home services company?', 'Look at contractor sites they have built and try them on your phone. Check that the phone number and booking button are always one tap away, that each service has its own page, and that they can show what happened to calls and form leads after launch.')},
+    "services-social-advertising": {"eyebrow": "Paid Social Agency for Contractors", "title": None, "h1": None, "svc": "Home Services: Paid Social",
+        "about": 'beMarketing runs Facebook and Instagram ads for home services companies as part of a full-service marketing agency. Paid social is planned with your search ads, website and creative by one team, so offers, audiences and budgets line up with the season and with what your crews can take on.',
+        "faq": ('What should a paid social agency report on for a contractor?', 'Leads, cost per lead and which of those leads booked. Reach and clicks are supporting numbers. If the report stops at impressions, you cannot tell whether the ads are producing jobs.')},
     "services-ai-search": {"eyebrow": "AI Search Optimization Agency", "title": None, "h1": None, "svc": "Home Services: AI Search",
         "about": 'beMarketing is a home services marketing agency that added AI search optimization to its SEO work once assistants like ChatGPT started answering questions about which contractor to call. We test what the assistants say about contractors and work on the sources they draw from.',
         "faq": ('What does an AI search optimization agency do?', 'It checks how AI assistants describe and recommend your company, then improves the inputs: reviews, listings, service pages, structured data and mentions on sites the assistants cite. It should show you the test prompts and the before and after answers.')},
@@ -432,13 +441,11 @@ def main(src_dir, out_dir):
             if "## Copy" not in pg:
                 continue
             is_new = "(new)" in name
-            if cfg.get("only_new") and not is_new:
-                continue
             fields = dict((m.group(1).strip(), m.group(2).strip().replace("\\|", "|")) for m in re.finditer(r"^\| ([^|]+?) \| (.+) \|$", pg, re.M))
             url = field(fields, "proposed url", "url").split(" ")[0]
             f = {"url": url, "title": field(fields, "title", "new title"), "description": field(fields, "description", "new description"),
                  "h1": field(fields, "h1", "new h1"), "keyword": field(fields, "primary keyword")}
-            slug = url.rstrip("/").split("/")[-1] if is_new else ""
+            slug = url.rstrip("/").split("/")[-1] if (is_new or cfg.get("only_new")) else ""
             key = cfg["key"] + ("-" + slug if slug else "-pillar")
             if KW[key]["title"]:
                 f["title"] = KW[key]["title"]

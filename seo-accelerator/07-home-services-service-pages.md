@@ -1,6 +1,13 @@
 # Cross-Trade Home Services Service Pages: Implementation Package
 
-Status: DRAFTED. Not implemented. Seven pages under `/who-we-help/home-services/services/`.
+Status (Dec 8, 2026): pages 1, 2, 3, 6 and 7 are LIVE. Pages 4 and 5 are partly done.
+
+- 1 SEO (2817), 2 website design (2828), 3 paid social (5186): published Dec 8 on Brandon's "go live". Built by `tools/build_pages.py` into the page content, template set to Elementor Full Width. The old layout came from single template 8638 and custom fields; those fields were left as they were, so rollback is clearing the content and setting the template back to Default.
+- Left out of page 2 until confirmed: the integrations card, the Dara Bortman quote, the timeline and ownership FAQs, the three site examples.
+- 4 Google Ads (2809) and 5 organic social (11099): the body lives in custom fields that the API login cannot read or write. Only the organic social Yoast title was changed. The additions below (results sections, trade links, H1, FAQs) still need someone in WP admin, or a decision to rebuild those two pages in the block template.
+- 6 and 7 were published earlier with the cluster pages.
+
+Seven pages under `/who-we-help/home-services/services/`.
 
 | # | Page | Action | Why |
 |---|---|---|---|
