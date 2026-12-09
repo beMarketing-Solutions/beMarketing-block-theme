@@ -1,5 +1,6 @@
-# 21. Addiction centers and behavioral health market page (draft, Dec 9, 2026)
+# 21. Addiction centers and behavioral health market page (LIVE since Dec 9, 2026)
 
+Published on Brandon's "Launch". The [confirm] lines below were left out of the live pages. Rollback per page: clear the content and set the template back to Default. The review pages are drafts.
 Rewrite of the existing page at /who-we-help/healthcare/markets/addiction-centers/. The current page promises "the first spot, on the first page" and has no result. Every number below comes from the Guide to Wellness case study published on bemarketing.com, read Dec 9, 2026. [confirm] marks what needs a yes before publishing.
 
 Guide to Wellness is a mental health referral service, not an addiction treatment center. The page says so. It never presents that result as an addiction treatment result.

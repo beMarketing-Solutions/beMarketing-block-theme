@@ -1,5 +1,6 @@
-# 20. Orthodontist and dentist market pages (drafts, Dec 9, 2026)
+# 20. Orthodontist and dentist market pages (LIVE since Dec 9, 2026)
 
+Published on Brandon's "Launch". The [confirm] lines below were left out of the live pages. Rollback per page: clear the content and set the template back to Default. The review pages are drafts.
 Rewrites of two existing pages under /who-we-help/healthcare/markets/. Both are on the old field template with pun copy ("we'll straighten out your marketing", "hit the right nerve") and no result. Every number below comes from a case study published on bemarketing.com, read Dec 9, 2026. [confirm] marks what needs a yes before publishing.
 
 There is no published dental result. The dentist page says so by using the orthodontic and urology results under their own names, and never calls either one a dental result.

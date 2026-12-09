@@ -1,5 +1,6 @@
-# 19. Healthcare Google Ads and SEO pages (drafts, Dec 8, 2026)
+# 19. Healthcare Google Ads and SEO pages (LIVE since Dec 9, 2026)
 
+Published on Brandon's "Launch". The [confirm] lines below were left out of the live pages. Rollback per page: clear the content and set the template back to Default. The review pages are drafts.
 Rewrites of two existing pages under /who-we-help/healthcare/services/. The current pages are generic ("record time results at a cost that can't be beaten", "the number one spot on a Google search result page") with no named result. Every number below comes from a case study published on bemarketing.com, read Dec 8, 2026. [confirm] marks what needs a yes before publishing.
 
 # Healthcare Google Ads (rewrite)
