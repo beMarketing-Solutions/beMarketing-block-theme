@@ -132,6 +132,11 @@ CLUSTERS = {
         "nav": [], "only_new": True, "crumb": ("Healthcare", "/who-we-help/healthcare/"), "more": ("/who-we-help/healthcare/", "all healthcare marketing"),
         "results": [],
     },
+    "21-addiction-behavioral-health-page.md": {
+        "trade": "Healthcare", "eyebrow": "Healthcare Marketing", "audience": "Addiction treatment and behavioral health centers", "base": "/who-we-help/healthcare/markets/", "key": "hcmkt",
+        "nav": [], "only_new": True, "crumb": ("Healthcare", "/who-we-help/healthcare/"), "more": ("/who-we-help/healthcare/", "all healthcare marketing"),
+        "results": [],
+    },
     "07-home-services-service-pages.md": {
         "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "Home services contractors", "base": HS + "services/", "key": "services",
         "nav": [], "only_new": True,
@@ -168,6 +173,9 @@ KW = {
     "hcmkt-dentists": {"eyebrow": "Dental Marketing Agency", "title": None, "h1": None, "svc": "Healthcare: Dentists",
         "about": 'beMarketing is a dental marketing agency inside a full-service healthcare marketing company. One team handles local SEO, Google Ads, paid social, websites and creative, so every office has one plan and one report.',
         "faq": ('What should I ask a dental marketing agency before hiring one?', 'Ask how they track calls and appointment requests back to each campaign, whether they report by office and by treatment, and how they handle reviews. If the report stops at rankings and clicks, you cannot tell whether the work is producing patients.')},
+    "hcmkt-addiction-centers": {"eyebrow": "Addiction Treatment Marketing", "title": None, "h1": None, "svc": "Healthcare: Addiction treatment and behavioral health",
+        "about": 'beMarketing works as a marketing agency for addiction treatment and behavioral health programs inside a full-service healthcare marketing company. One team handles paid search, SEO, websites and creative, so compliance, campaigns and tracking are planned together.',
+        "faq": ('What should I ask an addiction treatment marketing agency before hiring one?', 'Ask how they handle ad certification and disapprovals, how they separate qualified inquiries from other calls, and whether campaigns run in accounts you can see. Ask for a result in a restricted health category with a cost per lead.')},
     "hvac-pillar": {"eyebrow": "HVAC Marketing Agency", "title": None, "h1": "The HVAC Marketing Agency That Fills the Schedule, Not Just the Inbox", "svc": "HVAC: Full marketing review",
         "about": 'beMarketing is an HVAC marketing agency inside a full-service home services marketing company. Since 2010 one team has handled strategy, SEO, paid search, Local Services Ads, websites and creative for contractors, so the plan for your shoulder months and your peak-season capacity sits in one place.',
         "faq": ('How do I choose an HVAC marketing agency?', 'Ask three things. Do they report on booked jobs and revenue, or only clicks and impressions? Can they show named HVAC clients with numbers? Do they adjust spend to your schedule and the season? Any HVAC marketing company worth hiring can answer all three with examples. Ours are on this page.')},

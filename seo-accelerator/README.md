@@ -21,6 +21,7 @@ Sessions 1 to 5, Dec 7, 2026. 17 pages were published Dec 7, 30 blog posts now l
 - `18-healthcare-hub.md`: healthcare cluster plan and the hub copy. LIVE on page 3434.
 - `19-healthcare-service-pages.md`: healthcare Google Ads and healthcare SEO rewrites, staged as locked review pages (IDs 11416, 11417). Live pages 3480 and 3485 not changed yet.
 - `20-orthodontist-dentist-market-pages.md`: orthodontist and dentist market page rewrites, staged as locked review pages (IDs 11418, 11419). Live pages 3502 and 3499 not changed yet.
+- `21-addiction-behavioral-health-page.md`: addiction centers and behavioral health market page rewrite, staged as a locked review page (ID 11420). Live page 3491 not changed yet.
 - `17-proof-and-resources-pages.md`: copy and sources for the testimonials, awards and resources pages (review drafts, IDs 11405 to 11407).
 - `04b-home-services-hub-copy.md`: the hub copy as published Dec 8.
 - `16-homepage-v15-staging-build.md`: the v15 homepage built with native Elementor widgets on a password-protected staging page (ID 11360), the Free Marketing Audit page (ID 11362), what was verified and the release steps.
