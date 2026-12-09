@@ -12,6 +12,14 @@ The approved v15 homepage with the SEO layer from file 15 is built in WordPress 
 - Open: NitroPack serves older copies of inner pages (no button yet) until it refreshes or someone purges it. A third-party script (OTTO, class `otto-missing-headings-module`) injects a zero-size second H1 "BeMarketing: Your Partner in Growth" on the homepage; that is set in the OTTO / Search Atlas account, not in WordPress.
 - Rollback: publish page 6, set it as the front page in Settings > Reading, set 11360 to draft.
 
+## Updates Dec 9, 2026 (Brandon)
+
+- Moving rows (partner ribbon, client logos, services): the loop now translates by -50% of the belt, which holds two identical groups in the page HTML. The script no longer clones a third group or sets distance and duration variables. Speeds are fixed in the page Custom CSS (45s logos, 62s services, 51s partners). Hover and focus no longer pause the rows; the pause buttons still do.
+- Team row: the two "Portrait needed" tiles (Traci, Cecile) are now Melissa Rodier and Scott Vautrin, using their team library headshots (media 9967, 10788). Swap back when the new portraits exist.
+- Trophy case: US Search Awards reads "4x winner", Web Excellence reads "Multi-year winner" with "5+ awards". The /awards/ page still lists the dated wins it can source (2024, 2026 and three in 2023) and needs the full list from Brandon to match.
+- Hero video: still the 768x448 handoff file. A sharper version needs the original brand film file.
+- Rollback: restore the page meta from `before/page_11360_meta_pre_updates.json` and clear the Elementor cache.
+
 The table and steps below describe the staging state before launch.
 
 ## Where things are
