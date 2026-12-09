@@ -29,6 +29,7 @@ CSS = BASE_CSS + """
 #bem-spoke ol.bs-steps li{counter-increment:s;position:relative;padding:0 0 0 46px;margin:0 0 16px}
 #bem-spoke ol.bs-steps li:before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#febf3b;color:#161616;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
 #bem-spoke .bs-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+#bem-spoke .bs-jump{display:none}@media(max-width:900px){#bem-spoke .bs-jump{display:block;text-align:center;margin:18px 0 6px}}
 #bem-spoke .bs-strip div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:8px 14px;font-size:14px;font-weight:600;color:#fff}
 #bem-spoke .bs-tablewrap{overflow-x:auto;margin:8px 0 20px}
 #bem-spoke table.bs-table{width:100%;border-collapse:collapse;font-size:16px;background:#fff}
@@ -418,7 +419,7 @@ def build(page, cfg):
         '%s</div><div class="bs-form" id="bs-form"><div class="bs-formtitle">%s</div><div class="bs-formsub">Takes under a minute. No obligation.</div>%s</div></div></div>'
         % (crumb, eyebrow, inline(f["h1"]),
            "".join("<p>%s</p>" % inline(i[1]) for i in intro if i[0] == "p" and keep(i[1], where)),
-           '<div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else "",
+           '<a class="bs-btn bs-jump" href="#bs-form">Get My Free Audit</a><div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else "",
            inline(hero_btn), FORM % svc))
 
     if nav:
