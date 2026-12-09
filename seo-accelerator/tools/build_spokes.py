@@ -66,7 +66,7 @@ CSS = """
 #bem-spoke .bs-cta p{color:rgba(255,255,255,.9);max-width:640px;margin:0 auto 10px}
 #bem-spoke .bs-confirm{background:#fff1f2;border:2px dashed #dc2626;color:#991b1b;font-weight:700;padding:2px 8px;border-radius:4px;font-size:.9em}
 #bem-spoke .bs-note{background:#fff7e0;border:2px dashed #b45309;color:#7c2d12;padding:10px 14px;border-radius:6px;font-size:15px;font-weight:600}
-@media(max-width:767px){#bem-spoke{font-size:16px}#bem-spoke .bs-hero{padding:110px 0 44px}#bem-spoke .bs-hero h1{font-size:31px}#bem-spoke .bs-hero p{font-size:17px}#bem-spoke .bs-sec{padding:44px 0}#bem-spoke .bs-sec h2{font-size:25px}#bem-spoke .bs-cta h2{font-size:26px}#bem-spoke .bs-btn{display:block;text-align:center}}
+@media(max-width:1024px){#bem-spoke .bs-hero{padding:40px 0 56px}}@media(max-width:767px){#bem-spoke{font-size:16px}#bem-spoke .bs-hero{padding:28px 0 44px}#bem-spoke .bs-hero h1{font-size:31px}#bem-spoke .bs-hero p{font-size:17px}#bem-spoke .bs-sec{padding:44px 0}#bem-spoke .bs-sec h2{font-size:25px}#bem-spoke .bs-cta h2{font-size:26px}#bem-spoke .bs-btn{display:block;text-align:center}}
 @media(prefers-reduced-motion:reduce){#bem-spoke .bs-btn{transition:none}}
 """
 
