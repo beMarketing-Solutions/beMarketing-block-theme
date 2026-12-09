@@ -1,13 +1,17 @@
 import json,html,subprocess,sys
 T={t['title']['raw']:t for t in json.load(open('team_raw.json'))}
-TITLE={'Brandon Rost':'CEO & Founder','Alex Marella':'Digital Account Manager','Ashley Wilkinson':'Creative Team Lead & Sr. Graphic Designer','Erin Haughey':'Account Manager','Jamie Klejna':'Finance Manager','Jason Lubar':'Paid Advertising Manager','Jeff Cartago':'WordPress Web Developer','Jordyn Slocum':'Digital Team Lead','Marc Caparros':'SEO Specialist','Mariana Gabriel':'Paid Ad Specialist','Melissa Rodier':'Sr. Account Manager','Nadia Fajardo':'Video Editor','Nathan Weikel':'Brand Manager','Nicole Sarzaba':'Social Media Specialist','Renee Ebersole':'Accounting','Scott Vautrin':'Sr. Account Manager / Growth Specialist, Home Services Division','Shane Suniga':'SEO Specialist','Sofia Ivanko':'Social Media Coordinator'}
-LEAD=['Brandon Rost','Jordyn Slocum','Ashley Wilkinson','Jason Lubar','Nathan Weikel','Jamie Klejna']
+TITLE={'Brandon Rost':'CEO & Founder','Alex Marella':'Digital Account Manager','Ashley Wilkinson':'Creative Team Lead & Sr. Graphic Designer','Erin Haughey':'Account Manager','Jamie Klejna':'Finance Manager','Jason Lubar':'Paid Advertising Manager','Jeff Cartago':'WordPress Web Developer','Jordyn Slocum':'Digital Team Lead','Marc Caparros':'SEO Specialist','Mariana Gabriel':'Paid Ad Specialist','Melissa Rodier':'Sr. Account Manager','Nadia Fajardo':'Video Editor','Nathan Weikel':'Brand Manager','Nicole Sarzaba':'Social Media Specialist','Renee Ebersole':'Accounting','Scott Vautrin':'Sr. Account Manager / Growth Specialist, Home Services Division','Shane Suniga':'SEO Specialist','Sofia Ivanko':'Social Media Coordinator','Traci Fisher':'Director of Client Services','Cecile Trusa':'Head of Web and SEO','Jed Bartolome':'Website Developer','Kevin Ambs':'Marketing Intern'}
+NOPHOTO=['Traci Fisher','Cecile Trusa','Jed Bartolome','Kevin Ambs']
+LEAD=['Brandon Rost','Traci Fisher','Cecile Trusa','Jordyn Slocum','Ashley Wilkinson','Jason Lubar','Nathan Weikel','Jamie Klejna']
 GROUPS=[('Client Services','Your day-to-day contacts. They own the plan, the reporting and the results.',['Melissa Rodier','Scott Vautrin','Erin Haughey','Alex Marella']),
  ('Search and Paid Media','SEO, Google Ads, Local Services Ads and paid social.',['Marc Caparros','Shane Suniga','Mariana Gabriel']),
- ('Creative, Content and Social','Design, video, social content and the words on the page.',['Nadia Fajardo','Nicole Sarzaba','Sofia Ivanko']),
- ('Web and Operations','The people who build the site and keep the agency running.',['Jeff Cartago','Renee Ebersole'])]
-used=LEAD+[n for g in GROUPS for n in g[2]]; assert sorted(used)==sorted(T), set(T)^set(used)
+ ('Creative, Content and Social','Design, video, social content and the words on the page.',['Nadia Fajardo','Nicole Sarzaba','Sofia Ivanko','Kevin Ambs']),
+ ('Web and Operations','The people who build the site and keep the agency running.',['Jeff Cartago','Jed Bartolome','Renee Ebersole'])]
+used=LEAD+[n for g in GROUPS for n in g[2]]; assert sorted(used)==sorted(list(T)+NOPHOTO), set(T)^set(used)
 def card(n,big=False):
+    if n in NOPHOTO:
+        e=html.escape
+        return '<span class="tm-card tm-np%s"><span class="tm-photo tm-init" role="img" aria-label="%s"><span>%s</span></span><span class="tm-name">%s</span><span class="tm-role">%s</span></span>'%(' tm-lead' if big else '',e(n+', '+TITLE[n]),n[0],e(n),e(TITLE[n]))
     t=T[n]; fm=t['_embedded']['wp:featuredmedia'][0]; e=html.escape
     return ('<a class="tm-card%s" href="%s"><span class="tm-photo"><img src="%s" alt="%s" width="600" height="770" loading="lazy"></span>'
             '<span class="tm-name">%s</span><span class="tm-role">%s</span></a>')%(' tm-lead' if big else '',t['link'].replace('https://bemarketing.com',''),fm['source_url'],e(n+', '+TITLE[n]),e(n),e(TITLE[n]))
@@ -22,18 +26,19 @@ CSS=(S+'{font-family:Montserrat,"Work Sans",Arial,sans-serif;color:#1a1818;font-
 +S+' h2{font-size:32px;font-weight:800;margin:0 0 8px;color:inherit}'+S+' h2:after{content:"";display:block;width:56px;height:4px;background:#febf3b;margin-top:12px}'
 +S+' .tm-sub{margin:14px 0 30px;max-width:720px;opacity:.85}'
 +S+' h3{font-size:21px;font-weight:800;margin:0 0 4px;color:#1a1818}'+S+' .tm-group{margin-top:44px}'+S+' .tm-group:first-of-type{margin-top:26px}'+S+' .tm-gsub{margin:0 0 18px;color:#555;font-size:16px}'
-+S+' .tm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}'+S+' .tm-grid.tm-leads{grid-template-columns:repeat(3,1fr);gap:26px}'
++S+' .tm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}'+S+' .tm-grid.tm-leads{grid-template-columns:repeat(4,1fr);gap:22px}'
 +S+' .tm-card{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:10px;overflow:hidden;border:1px solid #e6e6e6;transition:transform .15s ease,box-shadow .15s ease}'
 +S+' .tm-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.14)}'
 +S+' .tm-dark .tm-card{background:#222;border-color:#333}'
 +S+' .tm-photo{display:block;background:#febf3b;aspect-ratio:1/1;overflow:hidden}'+S+' .tm-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}'
++S+' .tm-init{display:flex;align-items:center;justify-content:center}'+S+' .tm-init span{display:flex;align-items:center;justify-content:center;width:46%;aspect-ratio:1/1.12;background:#161616;color:#febf3b;font-size:64px;font-weight:800;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}'+S+' .tm-np:hover{transform:none;box-shadow:none}'
 +S+' .tm-name{display:block;font-weight:800;font-size:18px;padding:14px 16px 2px;color:#1a1818}'+S+' .tm-dark .tm-name{color:#fff;font-size:20px}'
 +S+' .tm-role{display:block;font-size:14px;line-height:1.4;padding:0 16px 16px;color:#555}'+S+' .tm-dark .tm-role{color:#febf3b}'
 +S+' .tm-cta{background:#161616;color:#fff;text-align:center;padding:64px 0}'+S+' .tm-cta h2{color:#fff}'+S+' .tm-cta h2:after{margin-left:auto;margin-right:auto}'+S+' .tm-cta p{max-width:620px;margin:16px auto 24px;opacity:.9}'
 +S+' .tm-btn{display:inline-block;background:#febf3b;color:#1a1a1a!important;font-weight:700;padding:15px 30px;border-radius:8px;text-decoration:none!important;margin:6px}'
 +S+' .tm-btn.tm-ghost{background:transparent;color:#fff!important;border:2px solid #febf3b}'
 +'@media(max-width:1024px){'+S+' .tm-hero{padding:44px 0 54px}'+S+' .tm-grid{grid-template-columns:repeat(3,1fr)}}'
-+'@media(max-width:767px){'+S+' .tm-hero{padding:30px 0 44px}'+S+' h1{font-size:33px}'+S+' h2{font-size:26px}'+S+' .tm-sec{padding:44px 0}'+S+' .tm-grid,'+S+' .tm-grid.tm-leads{grid-template-columns:repeat(2,1fr);gap:14px}'+S+' .tm-name{font-size:16px;padding:12px 12px 2px}'+S+' .tm-role{font-size:13px;padding:0 12px 14px}'+S+' .tm-btn{display:block;margin:10px 0}}'
++'@media(max-width:1024px){'+S+' .tm-grid.tm-leads{grid-template-columns:repeat(3,1fr)}}'+'@media(max-width:767px){'+S+' .tm-init span{font-size:42px}'+S+' .tm-hero{padding:30px 0 44px}'+S+' h1{font-size:33px}'+S+' h2{font-size:26px}'+S+' .tm-sec{padding:44px 0}'+S+' .tm-grid,'+S+' .tm-grid.tm-leads{grid-template-columns:repeat(2,1fr);gap:14px}'+S+' .tm-name{font-size:16px;padding:12px 12px 2px}'+S+' .tm-role{font-size:13px;padding:0 12px 14px}'+S+' .tm-btn{display:block;margin:10px 0}}'
 +'@media(prefers-reduced-motion:reduce){'+S+' .tm-card{transition:none}}')
 H=['<div id="bem-team"><style>'+CSS+'</style>',
  '<div class="tm-hero"><div class="tm-wrap"><span class="tm-eyebrow">The beHive</span><h1>Meet the Team Behind Your Marketing</h1><p>One team handles your strategy, search, advertising, creative and website. These are the people who plan the work, do the work and report on what it produced.</p></div></div>',
