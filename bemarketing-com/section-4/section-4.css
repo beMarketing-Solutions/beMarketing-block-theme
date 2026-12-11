@@ -1,0 +1,30 @@
+/* beMarketing.com Section 4: conversion path. Requires section-1.css and section-3.css. Mobile first. */
+/* Header phone */
+.be-hdr-phone{display:inline-flex;align-items:center;gap:8px;font-family:var(--be-body);font-weight:700;color:var(--be-yellow);text-decoration:none;padding:12px 8px;min-height:44px}
+.be-hdr-phone:hover{color:var(--be-white)}
+@media (max-width:799px){.be-hdr-phone span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+/* Mobile call bar */
+.be-callbar{position:fixed;left:0;right:0;bottom:0;z-index:999;display:grid;grid-template-columns:1fr 1fr;background:var(--be-black);border-top:1px solid #333;padding-bottom:env(safe-area-inset-bottom)}
+.be-callbar a{display:flex;align-items:center;justify-content:center;min-height:52px;font-family:var(--be-body);font-weight:700;color:var(--be-white);text-decoration:none}
+.be-callbar__cta{background:var(--be-yellow);color:var(--be-black)!important}
+body{padding-bottom:52px}
+@media (min-width:800px){.be-callbar{display:none}body{padding-bottom:0}}
+
+/* Form + booking */
+.be-conv__lead{color:#d9d9d9;max-width:40rem;margin:0 0 24px}
+.be-conv__grid{display:grid;grid-template-columns:1fr;gap:16px}
+.be-conv__card{background:#141414;border:1px solid #2b2b2b;border-radius:6px;padding:22px 20px}
+.be-conv__card h3{color:var(--be-white);font-size:1.25rem}
+.be-conv__card p{color:#bdbdbd}
+.be-conv__card--book{border-top:4px solid var(--be-blue)}
+.be-form{display:grid;gap:14px}
+.be-form label{display:grid;gap:6px;font-family:var(--be-body);font-size:.9rem;font-weight:600;color:var(--be-white)}
+.be-form input,.be-form select,.be-form textarea,.be-conv .gform_wrapper input,.be-conv .gform_wrapper select{font:16px var(--be-body);padding:14px 12px;border-radius:4px;border:1px solid #444;background:#fff;color:#000;min-height:48px;width:100%}
+.be-form__step{font-size:.8rem;margin:0}
+.be-book{width:100%;cursor:pointer;background:transparent}
+.be-book__frame iframe{width:100%;height:640px;border:0;border-radius:4px;background:#fff}
+.be-conv__call{margin:16px 0 0}
+.be-conv__call a{color:var(--be-yellow);font-weight:700}
+@media (min-width:900px){.be-conv__grid{grid-template-columns:3fr 2fr}}
+button.be-btn--primary{border:0;cursor:pointer;width:100%}
