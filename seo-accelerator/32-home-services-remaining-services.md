@@ -1,6 +1,6 @@
 # 32. Home services digital advertising, direct mail and branding
 
-Status: STAGED Dec 11, 2026. Three rewrites, URLs unchanged. These are the last home services service pages on the old layout. No published result exists for display, mail or branding work, so no page quotes one.
+Status: LIVE Dec 11, 2026. Three rewrites, URLs unchanged. These are the last home services service pages on the old layout. No published result exists for display, mail or branding work, so no page quotes one.
 
 # Home Services Digital Advertising (rewrite)
 
