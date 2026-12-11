@@ -52,6 +52,6 @@
 .be-awards{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr;gap:10px}
 .be-awards li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:baseline;background:var(--be-white);border-radius:4px;padding:16px 18px}
 .be-awards b{font-family:var(--be-head);font-size:1.1rem}
-.be-awards em{font-style:normal;white-space:nowrap;font-family:var(--be-body);font-weight:700;color:var(--be-navy);text-align:right}
+.be-awards em{font-style:normal;font-family:var(--be-body);font-weight:700;color:var(--be-navy);text-align:right}
 .be-awards span{grid-column:1/-1;font-size:.9rem;color:var(--be-grey-dk)}
 @media (min-width:800px){.be-awards{grid-template-columns:repeat(3,1fr)}}
