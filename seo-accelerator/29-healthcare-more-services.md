@@ -1,6 +1,6 @@
 # 29. Healthcare email marketing, media buying and reputation management
 
-Status: STAGED for review, Dec 11, 2026. Email marketing is a new page. Media buying and reputation management are rewrites, URLs unchanged. No published result exists for these three services in healthcare, so no page quotes one.
+Status: LIVE since Dec 11, 2026. Email marketing is a new page. Media buying and reputation management are rewrites, URLs unchanged. No published result exists for these three services in healthcare, so no page quotes one.
 
 # Email Marketing for Healthcare Practices (new)
 

@@ -1,6 +1,6 @@
 # 28. Healthcare market pages: specialists, cardiologists, orthopaedics, urgent care, family doctors, chiropractors
 
-Status: STAGED for review, Dec 11, 2026. Six rewrites of existing pages, URLs unchanged. Built on Brandon's call to build pages now and add case studies later. Every number is from a case study published on bemarketing.com. Where a practice type has no published result, the page says so.
+Status: LIVE since Dec 11, 2026. Six rewrites of existing pages, URLs unchanged. Built on Brandon's call to build pages now and add case studies later. Every number is from a case study published on bemarketing.com. Where a practice type has no published result, the page says so.
 
 # Healthcare Specialists (rewrite)
 
