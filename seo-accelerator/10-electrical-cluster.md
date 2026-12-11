@@ -216,6 +216,313 @@ Electrical pillar, home services Google Ads page, LSA service page, Raynor case 
 
 ---
 
+# Page 3. Electrician SEO (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/electricians/seo/ |
+| Primary keyword | electrician seo |
+| Secondary | seo for electricians, electrical contractor seo, local seo for electricians, electrician seo company |
+| Intent | Commercial |
+| Parent | Electrical pillar. Cross-trade parent: /services/search-engine-optimization/ |
+| Title | Electrician SEO Agency for Contractors \| beMarketing |
+| Description | SEO for electricians: a page for every job type and town, Google Maps and reviews, built to bring in panel upgrades, EV chargers and generators. |
+| H1 | Electrician SEO for the Jobs Worth Rolling a Truck For |
+
+## Copy
+
+**H1:** Electrician SEO for the Jobs Worth Rolling a Truck For
+
+"Electrician near me" brings in outlet repairs. "EV charger installation" and "200 amp panel upgrade" bring in real jobs. Electrician SEO done properly gets you found for both, and puts more of your effort behind the second kind.
+
+Button: Get a Free Electrician SEO Audit
+
+Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Why electrical SEO is different
+
+- **The valuable searches are specific.** Panel upgrades, generators, EV chargers, knob and tube rewires. Each is its own search with its own customer.
+- **Residential and commercial are two audiences.** One page trying to serve both ranks for neither.
+- **Safety and licensing matter to the reader.** Homeowners want proof before they let anyone near the panel, and so does Google.
+
+**H2:** What we do for electrical contractors
+
+**H3:** A page per job type
+Panel upgrades, EV chargers, whole-home generators, rewiring, lighting, surge protection. Each page covers cost factors, permits, timelines and signs you need it.
+
+**H3:** Town pages with something to say
+Older housing with fuse boxes, newer developments adding chargers. Each town page reflects the work that is really there.
+
+**H3:** Google Business Profile
+Services, categories, photos and posts kept current, with a review process after every job.
+
+**H3:** Separate commercial section
+Tenant fit-outs, service contracts and lighting retrofits get their own pages and their own keywords.
+
+**H3:** Technical foundation
+Speed, mobile layout, and schema for services, FAQs and your license details.
+
+**H2:** What we can show you today
+
+Our published electrical result is from Google Ads, not SEO. Raynor Services ran a dedicated electrical campaign from February to May 2023 and received 318 conversions at $51.14 each. [Read the Raynor Services case study](/case-studies/raynor-services/)
+
+For SEO, the closest published work is in HVAC: a 12-month local SEO program for PCG Mechanical produced 182 organic lead actions in 2025. [Read the PCG Mechanical case study](/case-studies/pcg-mechanical/)
+
+**H2:** Pair SEO with paid while it builds
+
+[Google Ads for electricians](/who-we-help/home-services/markets/electricians/google-ads/) and [Local Services Ads for electricians](/who-we-help/home-services/markets/electricians/local-services-ads/) bring leads in the first weeks. SEO lowers what you pay for them over time. Also read [how local SEO helps your electrical business](/how-local-seo-helps-your-electrical-business-rank-first-in-your-service-area/).
+
+**H2:** Electrician SEO FAQs
+
+**How long does it take?**
+Three to four months for early movement, six to twelve for steady leads, depending on your market and your starting point.
+
+**Can you get us ranking for EV chargers and generators specifically?**
+That is the point of building a page per job type. We put the most work behind the jobs you want most.
+
+**Do you write the content?**
+Yes, and you review it for accuracy before it goes live.
+
+**How is it reported?**
+Calls, forms and booked jobs from organic search and Maps, split by job type where tracking allows.
+
+**H2:** See which electrical searches you are missing
+
+Button: Get a Free Electrician SEO Audit
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 4. Electrician Local Services Ads (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/electricians/local-services-ads/ |
+| Primary keyword | local services ads for electricians |
+| Secondary | electrician lsa management, google local services ads electrician, electrician lsa agency |
+| Intent | Commercial |
+| Parent | Electrical pillar. Cross-trade parent: /services/local-services-ads/ |
+| Title | Local Services Ads for Electricians \| beMarketing |
+| Description | Local Services Ads management for electricians. Profile and verification, job type settings, reviews and lead disputes, so you pay for the right calls. |
+| H1 | Local Services Ads Management for Electricians |
+
+## Copy
+
+**H1:** Local Services Ads Management for Electricians
+
+Local Services Ads put three electricians at the very top of Google with a badge, a star rating and a call button. You pay per lead. Managed well, it is often the lowest cost lead an electrician can buy. Left alone, it fills the schedule with small calls.
+
+Button: Get a Free LSA Review
+
+Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Where electricians lose money on LSA
+
+- **Every job type switched on.** You pay the same for a tripped breaker as for a panel upgrade lead.
+- **A service area that is too wide.** Leads from an hour away that you will never run.
+- **Slow answers.** Missed calls push you down the list and you still pay for some of them.
+- **No disputes filed.** Wrong service, wrong area and sales calls can be credited back.
+
+**H2:** What we manage
+
+**H3:** Setup and verification
+License, insurance, background checks and a complete profile with photos and hours.
+
+**H3:** Job types that match your goals
+Panel work, EV chargers, generators, rewiring, lighting. On for what you want, off for what you do not.
+
+**H3:** Service area and schedule
+Zip codes matched to your real coverage, and ad hours matched to when someone answers the phone.
+
+**H3:** Reviews
+A process for asking every customer through the LSA review link, because review count and rating drive how often you show.
+
+**H3:** Call review and disputes
+We listen to the calls, mark what booked and dispute the leads that should not have been charged.
+
+**H2:** What we can show you today
+
+We have not published an electrical Local Services Ads result yet. In plumbing, Connor Plumbing received 176 Local Services leads at $37 each in the first quarter of 2026. [Read the Connor Plumbing case study](/case-studies/connor-plumbing/)
+
+Our published electrical result is from Google Ads: 318 conversions at $51.14 each for Raynor Services, February to May 2023. [Read the Raynor Services case study](/case-studies/raynor-services/)
+
+**H2:** Run it with Google Ads
+
+LSA takes the top spot. [Google Ads for electricians](/who-we-help/home-services/markets/electricians/google-ads/) lets you run a campaign per job type below it. Read [how Local Services Ads help plumbers and electricians win more leads](/stop-losing-jobs-how-google-local-services-ads-help-plumbers-and-electricians-win-more-leads/) and see [Local Services Ads management](/who-we-help/home-services/services/local-services-ads/).
+
+**H2:** Electrician LSA FAQs
+
+**Are electricians eligible?**
+Yes, in most US markets, after Google's verification steps.
+
+**What does a lead cost?**
+Google sets it by market and job type. We show you local rates before you set a budget.
+
+**Can I limit it to certain jobs?**
+Yes. Job type settings are the first thing we fix.
+
+**How fast does it start?**
+Once verification clears, leads can start the same week.
+
+**H2:** Find out what your LSA profile is costing you
+
+Button: Get a Free LSA Review
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 5. Electrician Website Design (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/electricians/website-design/ |
+| Primary keyword | electrician website design |
+| Secondary | websites for electricians, electrical contractor website design, electrician web design company |
+| Intent | Commercial |
+| Parent | Electrical pillar. Cross-trade parent: /services/website-design-development/ |
+| Title | Electrician Website Design \| beMarketing |
+| Description | Website design for electrical contractors: fast on mobile, a page per job type, residential and commercial paths and tracking on every lead. |
+| H1 | Electrician Website Design That Sorts the Big Jobs From the Small Ones |
+
+## Copy
+
+**H1:** Electrician Website Design That Sorts the Big Jobs From the Small Ones
+
+An electrician's website has two jobs. Get the urgent call from the homeowner with no power, and convince the one planning a panel upgrade or a generator that you are the safe choice. We build for both.
+
+Button: Get a Free Website Review
+
+Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** What an electrical website needs
+
+- **License and insurance up front.** Homeowners look for it before they call.
+- **Two clear paths.** Residential and commercial visitors want different things and should not share a page.
+- **A page for each high-value job.** EV chargers, generators and panel upgrades each need room for cost factors, permits and photos.
+- **Speed on a phone.** Most visits are mobile, and some are in the dark.
+
+**H2:** What we build
+
+**H3:** Mobile-first design
+Tap-to-call on every page, short forms and a layout that loads fast on a weak signal.
+
+**H3:** Job type pages ready for SEO
+Structured so [electrician SEO](/who-we-help/home-services/markets/electricians/seo/) has a page to work with for every service and town.
+
+**H3:** Estimate requests that qualify
+Forms that ask what the job is, so your office can sort a charger install from a dead outlet before calling back.
+
+**H3:** Landing pages for campaigns
+Dedicated pages for [Google Ads](/who-we-help/home-services/markets/electricians/google-ads/) traffic, one job type and one action each.
+
+**H3:** Call and form tracking
+Every lead tied to the page and campaign that produced it.
+
+**H2:** What we can show you today
+
+We have not published an electrical website case study yet. Our contractor website work is on the [website examples page](/website-examples/). The landing pages behind the Raynor Services electrical campaign converted at 19.21% over four months in 2023. [Read the Raynor Services case study](/case-studies/raynor-services/)
+
+**H2:** Electrician website FAQs
+
+**How long does it take?**
+Usually eight to twelve weeks, depending on the number of service and town pages.
+
+**Will we lose rankings in the move?**
+We map and redirect every old URL before launch so you keep what you have earned.
+
+**Do we own the site?**
+Yes. It is WordPress and it is yours.
+
+**Can you add online booking?**
+Yes, connected to your field software where it allows. See [contractor website design](/who-we-help/home-services/services/website-design-development/).
+
+**H2:** See what your website is costing you in jobs
+
+Button: Get a Free Website Review
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 6. AI Search for Electricians (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/electricians/ai-search/ |
+| Primary keyword | ai search optimization for electricians |
+| Secondary | electrician chatgpt recommendations, aeo for electricians, geo for electrical contractors |
+| Intent | Commercial |
+| Parent | Electrical pillar. Cross-trade parent: /services/ai-search/ |
+| Title | AI Search Optimization for Electricians \| beMarketing |
+| Description | Get your electrical company named when homeowners ask ChatGPT, Gemini or Google AI who to hire. Testing, reviews, listings and content assistants can cite. |
+| H1 | AI Search Optimization for Electrical Contractors |
+
+## Copy
+
+**H1:** AI Search Optimization for Electrical Contractors
+
+"Who installs EV chargers near me" and "do I need a panel upgrade for a heat pump" are now questions people ask an AI assistant. The answer comes back with a few company names. We test whether yours is one of them and work on getting it there.
+
+Button: Get a Free AI Search Check
+
+Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Why electrical is a good fit for AI search
+
+- **Homeowners have technical questions.** Amperage, permits, rebates, charger levels. Assistants answer those and name who can do the work.
+- **New categories have few established names.** EV chargers and battery backup are still open in most markets.
+- **Credentials are easy to verify.** Licenses and manufacturer certifications are exactly what assistants look for.
+
+**H2:** What we do
+
+**H3:** Baseline testing
+Electrical questions for your towns across ChatGPT, Gemini, Perplexity and Google AI Overviews, with a record of who is named and what is cited.
+
+**H3:** Answer-first content
+Pages and FAQs that answer the technical questions plainly, with your service attached.
+
+**H3:** Schema and listings
+Structured data for services, FAQs and credentials, and consistent details on every listing.
+
+**H3:** Reviews and outside mentions
+Reviews that name the job, plus manufacturer installer directories, utility programs and local sources.
+
+**H3:** Retesting
+The same questions on a schedule, with a report on what moved.
+
+**H2:** This sits on top of SEO
+
+Start with [electrician SEO](/who-we-help/home-services/markets/electricians/seo/). AI search adds testing, source work and answer-style content. Nobody outside the AI companies knows the exact formula, so we measure instead of guessing. See [AI search optimization for home services](/who-we-help/home-services/services/ai-search/).
+
+**H2:** AI search FAQs for electricians
+
+**Can you guarantee we get recommended?**
+No. We can measure where you stand and do the work the named companies have in common.
+
+**Is this replacing SEO?**
+No. It builds on it.
+
+**How do you measure it?**
+Share of test questions where you are named, sources cited, and leads that mention an assistant.
+
+**H2:** Find out if AI assistants are naming your company
+
+Button: Get a Free AI Search Check
+
+Schema: Service + FAQPage.
+
+---
+
 # Internal linking for the cluster
 
 | From | To | Anchor |

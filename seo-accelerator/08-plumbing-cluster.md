@@ -322,6 +322,235 @@ Plumbing pillar, home services LSA page, Plumbing Google Ads spoke, HVAC LSA spo
 
 ---
 
+# Page 4. Plumbing SEO (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/plumbers/seo/ |
+| Primary keyword | plumbing seo |
+| Secondary | seo for plumbers, plumber seo company, local seo for plumbers, plumbing seo agency |
+| Intent | Commercial |
+| Parent | Plumbing pillar. Cross-trade parent: /services/search-engine-optimization/ |
+| Title | Plumbing SEO Agency for Plumbing Companies \| beMarketing |
+| Description | SEO for plumbers: service pages, city pages, Google Maps and reviews, built around the plumbing jobs you want and reported by calls and booked work. |
+| H1 | Plumbing SEO That Gets You Found Before the Other Three Plumbers |
+
+## Copy
+
+**H1:** Plumbing SEO That Gets You Found Before the Other Three Plumbers
+
+When a water heater fails, a homeowner searches, looks at the map and calls one of the first three plumbers. Plumbing SEO is the work that puts you in that group without paying for every click.
+
+Button: Get a Free Plumbing SEO Audit
+
+Proof strip: 2026 US Search Award, Best Integrated Campaign (Connor Plumbing). Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Why plumbing SEO is its own job
+
+- **Half the searches are emergencies.** "Burst pipe" and "no hot water" get a call in minutes. The map pack and your reviews decide who gets it.
+- **The other half is planned work.** Repipes, water heater replacements, sewer lines and bathroom remodels are researched for days. Those need real pages that answer real questions.
+- **Every town is a separate race.** You can rank first in the town your shop is in and be invisible ten miles away.
+
+**H2:** What we do for plumbing companies
+
+**H3:** A page for every service you want more of
+Drain cleaning, water heaters, sewer repair, repiping, sump pumps, gas lines. One page each, written for the homeowner, with pricing factors, signs you need it and what the visit looks like.
+
+**H3:** City and service area pages that are not copies
+Each town page covers the work you do there, the housing stock and the problems that come with it. Pages that only swap the town name do not rank and we do not build them.
+
+**H3:** Google Business Profile and the map pack
+Categories, services, photos, posts and questions kept current, and a review process your techs can follow after every job.
+
+**H3:** Technical cleanup
+Speed, mobile layout, schema for services and FAQs, and fixing the duplicate and thin pages that hold a site back.
+
+**H3:** Content that answers the questions people type
+"Why is my water bill so high", "tankless or tank". Articles like these bring in homeowners before they need a plumber and link back to the service pages.
+
+**H2:** What we can show you today
+
+Our published plumbing numbers so far are from paid search. Connor Plumbing received 280 search leads in the first quarter of 2026, and the program won the 2026 US Search Award for Best Integrated Campaign. [Read the Connor Plumbing case study](/case-studies/connor-plumbing/)
+
+For SEO results, the closest published work is in HVAC, where the same method took one client's cooling page conversions from 14 to 140 in a year. [Read the Unique Indoor Comfort case study](/case-studies/unique-indoor-comfort/)
+
+**H2:** SEO works better next to paid
+
+SEO builds the leads you do not pay for per click. [Google Ads for plumbers](/who-we-help/home-services/markets/plumbers/google-ads/) and [Local Services Ads for plumbers](/who-we-help/home-services/markets/plumbers/local-services-ads/) cover you while it builds. See also [home services SEO](/who-we-help/home-services/services/search-engine-optimization/).
+
+**H2:** Plumbing SEO FAQs
+
+**How long does plumbing SEO take?**
+Expect early movement in the map pack and on service pages in three to four months, and steady lead flow in six to twelve. It depends on your market and where the site starts.
+
+**Do I need a page for every town?**
+For every town you want work in, yes, as long as each page says something specific about that town.
+
+**Can you work with my current website?**
+Usually. We audit it first. If the platform cannot be fixed we will tell you, and we also do [plumbing website design](/who-we-help/home-services/markets/plumbers/website-design/).
+
+**How do you report on it?**
+Calls, forms and booked jobs from organic search and Google Maps. Rankings are a supporting number.
+
+**H2:** Find out where your plumbing company is missing in search
+
+Button: Get a Free Plumbing SEO Audit
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 5. Plumbing Website Design (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/plumbers/website-design/ |
+| Primary keyword | plumbing website design |
+| Secondary | plumber website design, websites for plumbers, plumbing web design company |
+| Intent | Commercial |
+| Parent | Plumbing pillar. Cross-trade parent: /services/website-design-development/ |
+| Title | Plumbing Website Design for Plumbing Companies \| beMarketing |
+| Description | Plumbing website design built for phone calls: fast on mobile, a page per service and town, online booking and tracking on every call and form. |
+| H1 | Plumbing Website Design Built to Make the Phone Ring |
+
+## Copy
+
+**H1:** Plumbing Website Design Built to Make the Phone Ring
+
+Most plumbing visitors are on a phone, in a hurry, with water on the floor. Your website has about five seconds to show them you serve their town, you are open and how to reach you. We design plumbing websites around that moment.
+
+Button: Get a Free Website Review
+
+Proof strip: 2026 US Search Award, Best Integrated Campaign (Connor Plumbing). Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** What a plumbing website has to do
+
+- **Get the emergency call.** Tap-to-call at the top of every page, hours and service area in plain sight.
+- **Sell the planned job.** Water heaters, repipes and sewer work need pages with detail, financing and photos of your own crew.
+- **Prove you are safe to let in the house.** License, insurance, reviews and real team photos, not stock.
+- **Feed your ads and your SEO.** Every campaign needs a page to land on, and every page needs to load fast.
+
+**H2:** What we build
+
+**H3:** Mobile-first pages
+Designed on a phone screen first, then scaled up. Buttons you can hit with a thumb and forms that take three fields.
+
+**H3:** Service and city page structure
+A clean structure for every service and every town, so the site is ready for [plumbing SEO](/who-we-help/home-services/markets/plumbers/seo/) from day one.
+
+**H3:** Booking and call tracking
+Online scheduling connected to your field software where it allows, and call tracking so you know which page and which campaign produced each lead.
+
+**H3:** Landing pages for ads
+Separate pages for [Google Ads](/who-we-help/home-services/markets/plumbers/google-ads/) and [Local Services Ads](/who-we-help/home-services/markets/plumbers/local-services-ads/) traffic, one offer and one action each.
+
+**H3:** Your crew, your trucks
+We plan a photo and video day so the site shows your people. Homeowners notice.
+
+**H2:** What we can show you today
+
+We have not published a plumbing website case study yet. Our website work for contractors is on the [website examples page](/website-examples/), and the Bachman's Roofing redesign won Silver at the 2024 MUSE Creative Awards. [See the Bachman's Roofing case study](/case-studies/bachmans-roofing-digital-growth/)
+
+**H2:** Plumbing website FAQs
+
+**How long does a new plumbing website take?**
+Most take eight to twelve weeks from kickoff to launch, depending on how many service and town pages are included.
+
+**Will I lose my rankings when the site changes?**
+Not if it is done properly. We map every old URL to a new one and redirect them before launch.
+
+**Do I own the website?**
+Yes. It is built on WordPress and it is yours.
+
+**Can you just fix my current site?**
+Sometimes. We review it first and tell you whether a rebuild or a repair makes more sense. See [contractor website design](/who-we-help/home-services/services/website-design-development/).
+
+**H2:** See what your website is costing you in calls
+
+Button: Get a Free Website Review
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 6. AI Search for Plumbers (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/plumbers/ai-search/ |
+| Primary keyword | ai search optimization for plumbers |
+| Secondary | plumber chatgpt recommendations, aeo for plumbers, geo for plumbing companies |
+| Intent | Commercial |
+| Parent | Plumbing pillar. Cross-trade parent: /services/ai-search/ |
+| Title | AI Search Optimization for Plumbers \| beMarketing |
+| Description | Get your plumbing company named when homeowners ask ChatGPT, Gemini or Google AI who to call. Testing, reviews, listings and content assistants can cite. |
+| H1 | AI Search Optimization for Plumbing Companies |
+
+## Copy
+
+**H1:** AI Search Optimization for Plumbing Companies
+
+Homeowners now ask ChatGPT, Gemini and Google "who is the best plumber near me" and get three or four names back. We test whether your company is one of them and do the work that gets you named.
+
+Button: Get a Free AI Search Check
+
+Proof strip: 2026 US Search Award, Best Integrated Campaign (Connor Plumbing). Nexstar Network Strategic Partner. In business since 2010.
+
+[Cluster nav]
+
+**H2:** How assistants pick a plumber
+
+Nobody outside those companies knows the exact formula. We run fixed sets of homeowner questions across ChatGPT, Gemini, Perplexity and Google AI Overviews and record who gets named and which sources get cited. The plumbers that show up consistently have a few things in common:
+
+- **Reviews in volume, recent and specific.** Reviews that mention the job and the town.
+- **Consistent listings.** The same name, address, phone and services everywhere.
+- **Pages that answer questions directly.** Cost factors, timelines, what to do right now.
+- **Mentions on other sites.** Local news, associations, supplier and manufacturer directories.
+
+**H2:** What we do
+
+**H3:** Baseline testing
+We run plumbing questions for your towns and services and show you who is named today and why.
+
+**H3:** Answer-style content
+Service pages and FAQs written so an assistant can quote them: clear question, direct answer, real detail.
+
+**H3:** Schema and listings
+Structured data for your business, services and FAQs, and cleanup of every listing an assistant might read.
+
+**H3:** Reviews and third-party sources
+A review process for your techs and a plan to get your company mentioned on the sites assistants cite in your market.
+
+**H3:** Retesting
+We rerun the same questions on a schedule and report what changed.
+
+**H2:** This sits on top of SEO
+
+Most of this work overlaps with [plumbing SEO](/who-we-help/home-services/markets/plumbers/seo/). AI search adds the testing, the third-party source work and the answer-style content. See [AI search optimization for home services](/who-we-help/home-services/services/ai-search/) for the full method.
+
+**H2:** AI search FAQs for plumbers
+
+**Can you guarantee ChatGPT will recommend us?**
+No, and nobody honest can. We can show you where you stand, do the work that the named companies have in common and measure the change.
+
+**Is this different from SEO?**
+Mostly overlap. A plumbing company with weak SEO will not be fixed by AI work alone.
+
+**How do you measure it?**
+The share of test questions where you are named, which sources are cited, and leads that say an assistant sent them.
+
+**H2:** Find out if AI assistants are naming your plumbing company
+
+Button: Get a Free AI Search Check
+
+Schema: Service + FAQPage.
+
+---
+
 # Internal linking for the cluster
 
 | From | To | Anchor |

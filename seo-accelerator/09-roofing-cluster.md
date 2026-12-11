@@ -409,6 +409,162 @@ Roofing pillar, home services web design page, SEO and Google Ads spokes, MUSE p
 
 ---
 
+# Page 5. Roofing Local Services Ads (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/roofers/local-services-ads/ |
+| Primary keyword | local services ads for roofers |
+| Secondary | roofing lsa management, google local services ads roofing, roofing lsa agency |
+| Intent | Commercial |
+| Parent | Roofing pillar. Cross-trade parent: /services/local-services-ads/ |
+| Title | Local Services Ads for Roofers \| beMarketing |
+| Description | Local Services Ads management for roofing companies. Profile setup, job type and area settings, review growth and lead disputes handled. |
+| H1 | Local Services Ads Management for Roofing Companies |
+
+## Copy
+
+**H1:** Local Services Ads Management for Roofing Companies
+
+Local Services Ads sit above everything else on Google: three roofers, a badge from Google, star ratings and a call button. You pay per lead, not per click. For roofers, the hard part is keeping those leads to the jobs you want.
+
+Button: Get a Free LSA Review
+
+Proof strip: Nexstar Network Strategic Partner. 3x Inc 5000 Honoree. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Why roofers need this managed, not just switched on
+
+- **Repair calls and replacement leads cost the same.** If your job types are not set carefully you pay replacement prices for a leak patch.
+- **Storm weeks change everything.** Demand spikes, budgets burn in hours and out-of-area calls pour in.
+- **Ranking is driven by reviews and response.** How fast you answer and how many recent reviews you have decide how often you show.
+- **Bad leads can be disputed.** Wrong service, wrong area, solicitors. Most roofers never file.
+
+**H2:** What we manage
+
+**H3:** Profile and verification
+License, insurance and background check steps, business hours, photos and a complete service list.
+
+**H3:** Job types and service area
+Set to the work you want: replacement, repair, inspections, gutters, siding. Zip codes matched to where your crews go.
+
+**H3:** Budget and bidding by season
+Weekly budgets that move with weather and your backlog, so you are not buying leads you cannot serve for three weeks.
+
+**H3:** Review growth
+A simple process to ask every finished job for a review through the LSA link, which counts toward ranking.
+
+**H3:** Lead review and disputes
+We listen to recorded calls, mark what was booked and dispute what should not have been charged.
+
+**H2:** What we can show you today
+
+We have not published a roofing Local Services Ads result yet. Our published roofing numbers are from Google Ads and SEO: Porter Family Exteriors cut cost per conversion 40%, from $429 to $259. [Read the Porter case study](/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/)
+
+In HVAC, a Local Services Ads program we manage produced $56,292 in attributed revenue from $1,787 in spend between April and June 2026. [Read the Frank's AC case study](/case-studies/franks-ac-case-study/)
+
+**H2:** Run it next to Google Ads
+
+Local Services Ads take the top of the page. [Google Ads for roofers](/who-we-help/home-services/markets/roofers/google-ads/) covers the searches below it and lets you say more about financing and materials. See also [Local Services Ads management for home services](/who-we-help/home-services/services/local-services-ads/).
+
+**H2:** Roofing LSA FAQs
+
+**Are roofers eligible for Local Services Ads?**
+Yes, in most US markets. You need to pass Google's verification steps first.
+
+**How much does a roofing lead cost?**
+It varies by market and job type, and Google sets the price. We will show you the going rate in your area before you commit a budget.
+
+**Can I pause it when we are booked out?**
+Yes. We adjust weekly, and daily in storm season.
+
+**Do you handle the disputes?**
+Yes.
+
+**H2:** Find out what your LSA profile is missing
+
+Button: Get a Free LSA Review
+
+Schema: Service + FAQPage.
+
+---
+
+# Page 6. AI Search for Roofers (new)
+
+| Field | Value |
+|---|---|
+| Proposed URL | /who-we-help/home-services/markets/roofers/ai-search/ |
+| Primary keyword | ai search optimization for roofers |
+| Secondary | roofing company chatgpt recommendations, aeo for roofers, geo for roofing companies |
+| Intent | Commercial |
+| Parent | Roofing pillar. Cross-trade parent: /services/ai-search/ |
+| Title | AI Search Optimization for Roofers \| beMarketing |
+| Description | Get your roofing company named when homeowners ask ChatGPT, Gemini or Google AI who to trust with a roof. Testing, reviews, listings and citable content. |
+| H1 | AI Search Optimization for Roofing Companies |
+
+## Copy
+
+**H1:** AI Search Optimization for Roofing Companies
+
+A roof is a five-figure decision. Homeowners research it, and more of them now ask ChatGPT, Gemini or Google's AI Overviews who to trust. We test whether your company is named and do the work that gets it there.
+
+Button: Get a Free AI Search Check
+
+Proof strip: 69,000+ tracked conversions for Bachman's Roofing. 900+ keywords ranking. In business since 2010.
+
+[Cluster nav]
+
+**H2:** Why this matters more for roofers
+
+- **The questions are long.** "Is a metal roof worth it in Pennsylvania" and "how do I know if a roofer is legit after a storm" are exactly what people type into an assistant.
+- **Trust is the whole sale.** Assistants lean on reviews, certifications and third-party mentions, the same things a careful homeowner checks.
+- **Storm chasers muddy the results.** Clear local signals separate an established roofer from a truck with a magnet on the door.
+
+**H2:** What we do
+
+**H3:** Baseline testing
+We run roofing questions for your towns across ChatGPT, Gemini, Perplexity and Google AI Overviews and record who is named and which sources are cited.
+
+**H3:** Content an assistant can quote
+Material comparisons, cost factors, insurance claim steps and warranty explanations, each written as a clear question with a direct answer.
+
+**H3:** Credentials made readable
+Manufacturer certifications, licenses, years in business and warranty terms marked up with schema, not buried in an image.
+
+**H3:** Reviews and outside mentions
+A review process after every job, and a plan for manufacturer directories, local news and association listings.
+
+**H3:** Retesting
+Same questions, on a schedule, with a report on what changed.
+
+**H2:** What we can show you today
+
+AI search work is new and we have not published a roofing result for it yet. The foundation is SEO, and there the numbers are published: Bachman's Roofing has more than 900 non-branded keywords ranking, 127 of them on page one. [Read the Bachman's Roofing case study](/case-studies/bachmans-roofing-digital-growth/)
+
+**H2:** This sits on top of SEO
+
+Start with [roofing SEO](/who-we-help/home-services/markets/roofers/seo/). AI search adds testing, source work and answer-style content. See [AI search optimization for home services](/who-we-help/home-services/services/ai-search/).
+
+**H2:** AI search FAQs for roofers
+
+**Can you guarantee an assistant will recommend us?**
+No. Nobody outside those companies controls the answers. We measure where you stand and work on what the named companies have in common.
+
+**How long before we see a change?**
+Assistants update on their own schedules. Plan on a few months between the work and a measurable change.
+
+**How do you measure it?**
+Share of test questions where you are named, the sources cited, and leads that tell you an assistant sent them.
+
+**H2:** Find out if AI assistants are naming your roofing company
+
+Button: Get a Free AI Search Check
+
+Schema: Service + FAQPage.
+
+---
+
 # Internal linking for the cluster
 
 | From | To | Anchor |
