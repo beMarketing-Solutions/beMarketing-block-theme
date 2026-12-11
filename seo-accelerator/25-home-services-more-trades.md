@@ -1,6 +1,6 @@
 # 25. More home services trade pages
 
-Status: STAGED for review, Dec 11, 2026. Five rebuilds of existing pages (URLs unchanged) and one new page (tree service). Built on Brandon's call to build pages now and add case studies later. No trade-specific result is published for any of these six trades, so no page quotes one.
+Status: LIVE since Dec 11, 2026. Five rebuilds of existing pages (URLs unchanged) and one new page (tree service). Built on Brandon's call to build pages now and add case studies later. No trade-specific result is published for any of these six trades, so no page quotes one.
 
 # Restoration Company Marketing (rewrite)
 

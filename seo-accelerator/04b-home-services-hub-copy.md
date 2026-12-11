@@ -47,7 +47,7 @@ Long sales cycles and high ticket sizes mean lead quality matters more than volu
 **H3:** [Electrical contractor marketing](/who-we-help/home-services/markets/electricians/)
 Panel upgrades, EV chargers and generators each need their own campaigns and pages. See how we built electrical lead flow for [Raynor Services](/case-studies/raynor-services/).
 
-We also work with [landscapers](/who-we-help/home-services/markets/landscapers/), [painters](/who-we-help/home-services/markets/painters/), [pest control](/who-we-help/home-services/markets/pest-control/), [restoration](/who-we-help/home-services/markets/restoration-businesses/) and [moving](/who-we-help/home-services/markets/movers/) companies.
+We also work with [landscapers](/who-we-help/home-services/markets/landscapers/), [painters](/who-we-help/home-services/markets/painters/), [pest control](/who-we-help/home-services/markets/pest-control/), [restoration](/who-we-help/home-services/markets/restoration-businesses/), [moving](/who-we-help/home-services/markets/movers/) and [tree service](/who-we-help/home-services/markets/tree-service/) companies.
 
 **H2:** What we do for contractors
 
