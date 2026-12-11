@@ -23,11 +23,19 @@ BASE = "https://bemarketing.com"
 CTA_URL = "#bs-form"
 FORM = '[gravityform id="44" title="false" description="false" ajax="true" field_values="svc=%s"]'
 HS = "/who-we-help/home-services/"
+MID = ["Want to see what this would look like for your business?", "Not sure where your leads are getting lost? We will show you.", "Ready to talk about your numbers?"]
 
 CSS = BASE_CSS + """
 #bem-spoke ol.bs-steps{list-style:none;counter-reset:s;margin:8px 0 20px;padding:0}
 #bem-spoke ol.bs-steps li{counter-increment:s;position:relative;padding:0 0 0 46px;margin:0 0 16px}
 #bem-spoke ol.bs-steps li:before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:#febf3b;color:#161616;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+#bem-spoke .bs-mid{background:#febf3b;padding:24px 0}
+#bem-spoke .bs-mid .bs-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px}
+#bem-spoke .bs-mid .bs-midtext{font-size:21px;font-weight:800;color:#161616;line-height:1.3;margin:0}
+#bem-spoke .bs-mid .bs-midact{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px}
+#bem-spoke .bs-mid .bs-btn{background:#161616;color:#fff!important;margin-top:0;padding:13px 26px}
+#bem-spoke .bs-mid .bs-call{font-size:17px;font-weight:700;color:#161616;text-decoration:underline}
+@media(max-width:700px){#bem-spoke .bs-mid .bs-wrap{display:block;text-align:center}#bem-spoke .bs-mid .bs-midact{display:block;margin-top:12px}#bem-spoke .bs-mid .bs-call{display:block;margin-top:12px}}
 #bem-spoke .bs-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 #bem-spoke .bs-jump{display:none}@media(max-width:900px){#bem-spoke .bs-jump{display:block;text-align:center;margin:18px 0 6px}}
 #bem-spoke .bs-strip div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:8px 14px;font-size:14px;font-weight:600;color:#fff}
@@ -146,6 +154,10 @@ CLUSTERS = {
         "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "Home services contractors", "base": HS + "services/", "key": "services",
         "nav": [], "only_new": True, "results": [],
     },
+    "31-home-services-reporting-and-technology-fold-in.md": {
+        "trade": "Home Services", "eyebrow": "Home Services Marketing", "audience": "Home services contractors", "base": HS + "services/", "key": "services",
+        "nav": [], "only_new": True, "results": [],
+    },
     "28-healthcare-more-market-pages.md": {
         "trade": "Healthcare", "eyebrow": "Healthcare Marketing", "audience": "Medical, dental and behavioral health practices", "base": "/who-we-help/healthcare/markets/", "key": "hcmkt",
         "nav": [], "only_new": True, "crumb": ("Healthcare", "/who-we-help/healthcare/"), "more": ("/who-we-help/healthcare/", "all healthcare marketing"),
@@ -260,6 +272,9 @@ KW = {
     'services-reputation-management': {"eyebrow": 'Home Services Reputation Management Agency', "title": None, "h1": None, "svc": 'Home Services: Reputation management',
         "about": 'beMarketing manages reviews and reputation for home services companies inside a full-service contractor marketing agency. Review requests, responses and monitoring are run by the team that also manages your local SEO and Local Services Ads.',
         "faq": ('What should a contractor ask a reputation management company?', 'Ask whether every customer gets a review request, whether they pay for or filter reviews, and who writes the responses. Filtering and paying both break platform rules and put your profile at risk.')},
+    'services-reporting-analytics': {"eyebrow": 'Home Services Marketing Reporting', "title": None, "h1": None, "svc": 'Home Services: Reporting',
+        "about": 'beMarketing sets up call tracking and marketing reporting for home services companies inside a full-service contractor marketing agency based in Plymouth Meeting, Pennsylvania. The team that reports the numbers is the team that runs the campaigns.',
+        "faq": ('What should a contractor ask about marketing reporting?', 'Ask whether calls are tracked by channel, whether the report shows cost per lead instead of clicks, and whether leads can be compared with booked jobs in your field service software.')},
     'hcmkt-healthcare-specialists': {"eyebrow": 'Specialty Practice Marketing Agency', "title": None, "h1": None, "svc": 'Healthcare: Specialists',
         "about": 'beMarketing is a specialty practice marketing agency inside a full-service healthcare marketing company based in Plymouth Meeting, Pennsylvania. One team handles paid search, SEO, websites, social, video and media, so every clinic and service line has one plan and one report.',
         "faq": ('What should a specialty practice ask a marketing agency?', 'Ask how campaigns are split by location and condition, how tracking avoids passing patient information to ad platforms, and whether they can show a named specialty result with a cost per lead.')},
@@ -566,7 +581,7 @@ def build(page, cfg):
         links = ["<span>%s</span>" % n if s == slug else '<a href="%s">%s</a>' % (cfg["base"] + (s + "/" if s else ""), n) for s, n in nav]
         parts.append('<div class="bs-nav"><div class="bs-wrap">%s</div></div>' % "".join(links))
 
-    faqs, alt = [], False
+    faqs, alt, shown = [], False, 0
     for idx, sec in enumerate(sections):
         items = sec["items"]
         if idx == len(sections) - 1 and any(i[0] == "btn" for i in items):
@@ -630,6 +645,11 @@ def build(page, cfg):
         parts.append('<div class="bs-sec%s"><div class="bs-wrap%s"><h2>%s</h2>%s%s</div></div>' % (
             " bs-alt" if alt else "", "" if wide else " bs-narrow", inline(sec["h2"]), lead, inner))
         alt = not alt
+        shown += 1
+        if shown % 2 == 0 and idx < len(sections) - 2:
+            parts.append('<div class="bs-mid"><div class="bs-wrap"><p class="bs-midtext">%s</p><div class="bs-midact"><a class="bs-btn" href="%s">%s</a>'
+                         '<a class="bs-call" href="tel:+14842468504">or call (484) 246-8504</a></div></div></div>'
+                         % (MID[(shown // 2 - 1) % len(MID)], CTA_URL, inline(hero_btn)))
 
     url = BASE + f["url"]
     graph = [{"@type": "Service", "name": f["title"].split(" | ")[0], "provider": {"@id": BASE + "/#organization"},
