@@ -20,7 +20,7 @@ The live homepage's Hot Honey block (container `#hot-honey`, classes `hot-honey-
 Episode cards (same layout as Hot Honey: thumbnail, duration, title, "Watch on YouTube"):
 | # | Title (as published) | Length | Link |
 |---|---|---|---|
-| 1 | The 1% Mindset: Why You Need to be Obsessed With Entrepreneurship (ft. Rutter Roofing) | [CONFIRM: episode length] | https://www.youtube.com/watch?v=iQBdQ5L77W8 |
+| 1 | The 1% Mindset: Why You Need to be Obsessed With Entrepreneurship (ft. Rutter Roofing) | Full episode (length not shown on the live page) | https://www.youtube.com/watch?v=iQBdQ5L77W8 |
 | 2 | Rebranding and Scaling a 40-Year Trades Business (ft. KJ Doors) | 29:45 | https://www.youtube.com/watch?v=hfii-yfjV6s |
 | 3 | The Truth About Customer Lifetime Value (ft. Porter Family Exteriors) | 32:04 | https://www.youtube.com/watch?v=MmDUCgiADqo |
 

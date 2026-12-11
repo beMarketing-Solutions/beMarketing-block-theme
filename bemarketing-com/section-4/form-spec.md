@@ -34,10 +34,11 @@ Two pages. Page 1 is the old form, so nobody bails on the extra questions before
 - Trade = Something else: hide Trucks/techs and CRM.
 
 ## Routing (notifications, no extra work for Brandon)
-- Revenue $2M to $30M AND trade is a home services trade: notify [CONFIRM: who gets qualified home services leads] with subject "Qualified: {Trade}, {Annual revenue}, {Trucks or techs}".
-- Revenue Under $2M: notify [CONFIRM: who handles small-business leads] (or the same person, flagged "Under $2M").
-- Healthcare: notify [CONFIRM: healthcare lead owner].
+- Keep the form's current notification recipients. Nobody new gets added and nothing new lands on Brandon.
+- Revenue $2M to $30M AND trade is a home services trade: subject "Qualified: {Trade}, {Annual revenue}, {Trucks or techs}".
+- Revenue Under $2M: same recipients, subject starts "Under $2M".
+- Healthcare: same recipients, subject starts "Healthcare".
 - Any value in `program`: add "Clicked {program}" to the subject.
 
 ## Confirmation (page, not message)
-"Got it. [CONFIRM: who] will reach out within [CONFIRM: response time] with your fix-first plan. Want to skip the back and forth? Pick a time below." Then the booking embed.
+"Got it. Our team will reach out within one business day with your fix-first plan. Want to skip the back and forth? Pick a time below." Then the booking embed.

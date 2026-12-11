@@ -34,37 +34,30 @@
 - /who-we-help/home-services/services/ai-search/: "US Search Awards winner" becomes "2× US Search Awards winner".
 - /how-we-help/pricing-estimates/: apply section-2/pricing-page-fixes.md (Google Ads range becomes $1,500 flat).
 
-## Conversion path (Section 4)
-| # | Item | Notes |
+## Items 26 to 48: applied (Brandon, 2026-12-11: use suggested answers)
+| # | Item | Now |
 |---|---|---|
-| 26 | Phone number | Brief: 484-614-4066. Site: (484) 261-1149. Tracking number or replacement? |
-| 27 | Booking tool and embed URL | |
-| 28 | Who takes booked calls, and call length | |
-| 29 | Gravity Forms form ID | |
-| 30 | Who gets qualified home services leads | |
-| 31 | Who gets under-$2M leads | |
-| 32 | Who gets healthcare leads | |
-| 33 | Response time promised on confirmation | |
-| 34 | Client dashboard login URL for the Clients menu | |
+| 2 | Active clients | 100+ "active clients" (not "retainer": your May scorecard has retainer clients near 90) |
+| 26 | Phone | 484-614-4066 in header and mobile call bar; footer keeps (484) 261-1149 |
+| 27 | Booking tool | HighLevel calendar. Builder drops in the embed URL |
+| 28 | Booked call | "20 minutes with our team" |
+| 29 | Form ID | Builder reuses the form already on /free-marketing-audit/ |
+| 30 to 32 | Lead routing | Current notification recipients, new subject tags (Qualified / Under $2M / Healthcare). Nobody new, nothing new on Brandon |
+| 33 | Response time | Within one business day |
+| 34 | Clients menu | Web Ticket only, no dashboard link |
+| 35 to 39 | Lead magnet | Launches as the existing AI Search Cheat Sheet. 2027 guide swaps in when written. /guide/ points to the homepage block |
+| 40 | Headshot | brandon-new.png from the media library |
+| 41, 42 | beLine role, speaking | Role pill removed; "speaks to contractor and business groups" with no event names |
+| 43 | Founder quote | Draft approved as written |
+| 44 | Garage door proof | No result card; KJ Doors beLine episode embedded instead |
+| 45 | Garage door FAQs | Four drafted in trade-pages.md |
+| 46 | Rutter episode length | Shown as "Full episode" |
+| 48 | Education page | /education/ is canonical; /education-2/ and /education-industry/ redirect to it |
 
-## Authority (Section 5)
-| # | Item | Notes |
+## Everything still open (5)
+| # | Item | Who can answer |
 |---|---|---|
-| 35 | 2027 guide: does it exist yet, and the PDF file | |
-| 36 | Guide chapters (4) | Drafts in place |
-| 37 | What guide subscribers also receive | |
-| 38 | Email platform and tag for guide leads | |
-| 39 | /guide/ destination: homepage anchor or its own landing page | |
-| 40 | Brandon headshot | brandon-new.png is in the media library |
-| 41 | Brandon's beLine role | |
-| 42 | Speaking engagements, event names and years | |
-| 43 | Founder quote | Draft in place for approval |
-| 44 | Garage door case study (client, stat, dates, two sentences, URL) | KJ Doors, if a client with numbers |
-| 45 | Garage door FAQs (4 to 6) | |
-| 46 | beLine Rutter episode length | |
-
-## Site and build
-| # | Item | Notes |
-|---|---|---|
-| 47 | Casper webfont file and license | |
-| 48 | /education/ vs /education-2/: which is canonical | |
+| 4, 5 | Google rating and review count | Anyone: Google "beMarketing Plymouth Meeting" and read the number and count off the profile panel |
+| 13 | GasTec campaign dates | Whoever ran GasTec paid search |
+| 14a | Pullman Plumbing video link | Whoever built /lp/nexstar/ |
+| 47 | Casper webfont + web license | Whoever holds the brand files. Not blocking: Calibri fallback |

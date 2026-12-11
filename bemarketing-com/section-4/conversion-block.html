@@ -9,7 +9,7 @@
     <div class="be-conv__grid">
       <div class="be-conv__card">
         <h3>Send us the details</h3>
-        <!-- GRAVITY FORM GOES HERE: [gravityform id="[CONFIRM: form ID]" title="false" ajax="true"] -->
+        <!-- GRAVITY FORM GOES HERE: [gravityform id="{EXISTING_FORM_ID}" title="false" ajax="true"] (the builder uses the ID of the form already on /free-marketing-audit/) -->
         <form class="be-form" onsubmit="return false" aria-label="Layout reference">
           <label>Name<input type="text" autocomplete="name" required></label>
           <label>Company name<input type="text" autocomplete="organization" required></label>
@@ -21,8 +21,8 @@
       </div>
       <div class="be-conv__card be-conv__card--book">
         <h3>Or book a call now</h3>
-        <p>Pick a time that works. [CONFIRM: call length] with [CONFIRM: who takes the call].</p>
-        <button class="be-btn be-btn--ghost be-book" type="button" data-src="[CONFIRM: booking calendar embed URL]">Show open times</button>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
         <div class="be-book__frame" hidden></div>
         <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
       </div>
@@ -35,7 +35,7 @@
 document.querySelectorAll('.be-book').forEach(function(b){
   b.addEventListener('click',function(){
     var src=b.getAttribute('data-src'), f=b.nextElementSibling;
-    if(!src||src.indexOf('[')===0){return;}
+    if(!src||src.indexOf('{')===0){return;}
     f.innerHTML='<iframe src="'+src+'" title="Book a call with beMarketing" loading="lazy"></iframe>';
     f.hidden=false; b.hidden=true;
   },{once:true});

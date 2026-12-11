@@ -3,7 +3,7 @@
 The live site runs WordPress + **Elementor** (pages and the global header/footer are Elementor templates), hosted on WP Engine and cached by **NitroPack**. The files in section-1 to section-5 are plain HTML + CSS that drop into Elementor. No theme change is required.
 
 1. **CSS, once.** Elementor > Site Settings > Custom CSS (or the child theme's style.css). Paste, in order: section-1.css, section-2.css, section-3.css, section-4.css, section-5.css.
-2. **Fonts.** Work Sans and Calibri fallback work as is. Casper needs the webfont file [CONFIRM: Casper webfont + license]; load it in Elementor > Custom Fonts, family name "Casper".
+2. **Fonts.** Work Sans and Calibri fallback work as is. Casper needs the webfont file and a web license (open item; headings fall back to Calibri until then); load it in Elementor > Custom Fonts, family name "Casper".
 3. **Blocks.** For each block: add a full-width Container > HTML widget > paste the file. The `<!-- wp:... -->` comments in sections 1 and 2 are harmless HTML comments; strip them if you like.
 4. **Forms.** Anything marked LAYOUT REFERENCE is built in Gravity Forms (spec in section-4/form-spec.md and section-5/guide-block.html), then placed with the Gravity Forms widget.
 5. **Scripts.** section-3/lite-video.js and the booking script in section-4 go in an HTML widget at the bottom of the page inside `<script></script>`, or in Elementor > Custom Code (footer).
@@ -25,7 +25,7 @@ The live site runs WordPress + **Elementor** (pages and the global header/footer
 10. Founder, short (S5)
 11. beLine, compact (S5)
 12. Hot Honey (existing)
-13. 2027 guide (S5)
+13. Lead magnet: AI Search Cheat Sheet now, 2027 guide when written (S5)
 14. Form + booking (S4)
 15. Footer with "Other industries" (S1)
 
