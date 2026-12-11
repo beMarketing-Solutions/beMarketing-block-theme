@@ -1,39 +1,38 @@
 # Every [CONFIRM], one pass
 
-Suggested answers come from the live site or your own Drive docs. Approve, swap, or cut.
-
-## Numbers and proof
-| # | Item | Where | Suggested / known |
-|---|---|---|---|
-| 1 | Years in business | Stat strip | 16 (since 2010, on site) |
-| 2 | Active retainer clients | Stat strip | Your notes say 125, 100+ and ~90 in different places. Pick one |
-| 3 | Total leads or revenue driven, and since when | Stat strip | None on site. Bachman's alone is 69,000+ tracked conversions |
-| 4 | Google rating | Stat strip | |
-| 5 | Google review count | Stat strip | |
-| 6 | Retention rate and what it measures | Video row | Not the weekly MRR retention on the CS scorecard. Bachman's 14+ years is a strong stand-in |
-| 7 | US Search Awards wins | Awards | Homepage says 4×, /awards/ lists 2 (2024, 2026), your notes say 2× + shortlisted 5 to 6 years |
-| 8 | Philadelphia 100 / Fast 50 years | Awards | /awards/: Philly 100 "selected years 2016 to 2025", Fast 50 "4× by 2024, again 2025" |
-| 9 | Web Excellence count | Awards | Homepage "5+", /awards/ "3 in 2023" |
-| 10 | MUSE year | Awards | /awards/ says 2025 Gold + Silver, roofers page says Bachman's Silver 2024 |
-| 11 | Flagship case study | Homepage results | Bachman's Roofing: 69,000+ tracked conversions, 2015 to 2025 |
-| 12 | Flagship metric type, headline number, two sentences, URL | Homepage results | Follows #11 |
-| 13 | GasTec campaign dates | Homepage results | |
-| 14 | Video testimonials 1 to 5: owner, company, trade, video ID | Video row | Pullman Plumbing exists on /lp/nexstar/. Cut beLine clips: Rutter, Porter, KJ Doors |
-| 15 | Nexstar and ServiceTitan badge image files | Hero, trade pages | |
-
-## Pricing and program (Section 2)
-| # | Item | Suggested (your service menu v4) |
+## Items 1 to 25: applied (Brandon, 2026-12-11: use suggested answers)
+| # | Item | Now on the site |
 |---|---|---|
-| 16 | Essential starting price | $2,750/mo |
-| 17 | Deluxe starting price | $4,000/mo |
-| 18 | Premium starting price | $6,500/mo |
-| 19 | Paid search flat fee | $1,500/mo. The live pricing page says $750 to $2,500; fix that page |
-| 20 | Essential strategy call cadence | Sheet says "bi-monthly": twice a month or every other month? |
-| 21 | What the Presence Plan (social) includes | Undefined on every sheet |
-| 22 | Deluxe email: emails per month | Likely Email Engage Deluxe, 2/mo |
-| 23 | Premium email: emails per month | Likely Email Engage Premium, 4/mo |
-| 24 | Premium branding and collateral scope | |
-| 25 | Call tracking is in Blueprint scope and priced in | Your brief says every program; the Blueprint sheet doesn't list it |
+| 1 | Years in business | 16, "since 2010" (update each January) |
+| 3 | Leads or revenue driven | 69,000+ tracked conversions for one roofing client, 2015 to 2025 |
+| 6 | Retention | 14+ years: Bachman's Roofing, client for 14+ years |
+| 7 | US Search Awards | 2× winner (2024, 2026) |
+| 8 | Philadelphia 100 / Fast 50 | Philly 100: 10×, 2016 to 2025. Fast 50: 5×, four by 2024 plus 2025 |
+| 9 | Web Excellence | 3× winner, 2023 |
+| 10 | MUSE | Silver 2024 (Bachman's website), Gold and Silver 2025 |
+| 11, 12 | Flagship | Bachman's Roofing, 6,129 tracked calls January to July 2025, full story link |
+| 14 | Video row | Pullman Plumbing plus Rutter, KJ Doors and Porter beLine episodes (4 slots) |
+| 15 | Badges | Text badges, no image files needed |
+| 16 to 19 | Prices | Essential $2,750, Deluxe $4,000, Premium $6,500, paid search $1,500 flat |
+| 20 | Essential calls | "Regular strategy calls" (no cadence promised) |
+| 21 | Presence Plan | "Social media posting on your channels" |
+| 22, 23 | Email | Deluxe 2 a month, Premium 4 a month |
+| 24 | Premium branding | "Branding and printed sales collateral" |
+| 25 | Call tracking | Stated on every program, per your brief |
+
+## Still open from 1 to 25 (no suggested answer existed)
+| # | Item | Where |
+|---|---|---|
+| 2 | Active retainer clients | Stat strip. Your notes say 125, 100+ and ~90; the CS scorecard has no count row |
+| 4, 5 | Google rating and review count | Stat strip |
+| 13 | GasTec campaign dates | Homepage case card |
+| 14a | Pullman Plumbing video ID | Video row slot 1 (the video is on /lp/nexstar/) |
+
+## Sitewide: make every page say the same thing
+- Homepage old awards block (4× US Search) is replaced by the new block.
+- /awards/: add the counts above (Philly 100 10×, Fast 50 5×, Web Excellence 3×).
+- /who-we-help/home-services/services/ai-search/: "US Search Awards winner" becomes "2× US Search Awards winner".
+- /how-we-help/pricing-estimates/: apply section-2/pricing-page-fixes.md (Google Ads range becomes $1,500 flat).
 
 ## Conversion path (Section 4)
 | # | Item | Notes |
