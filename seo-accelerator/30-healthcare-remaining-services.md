@@ -1,6 +1,6 @@
 # 30. Remaining healthcare service pages
 
-Status: STAGED for review, Dec 11, 2026. Seven rewrites of existing pages, URLs unchanged. Numbers come only from case studies published on bemarketing.com. Where a service has no published healthcare result, the page says so.
+Status: LIVE since Dec 11, 2026. Seven rewrites of existing pages, URLs unchanged. Numbers come only from case studies published on bemarketing.com. Where a service has no published healthcare result, the page says so.
 
 # Healthcare Website Design (rewrite)
 
