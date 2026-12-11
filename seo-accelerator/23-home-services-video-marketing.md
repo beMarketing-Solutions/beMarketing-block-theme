@@ -1,6 +1,6 @@
 # 23. Home Services Video Marketing page
 
-Status: STAGED for review, Dec 11, 2026. Rewrite of the existing page, URL unchanged. Built on Brandon's call to build service pages now and add case studies later. No video result is published yet, so the page makes no performance claims.
+Status: LIVE since Dec 11, 2026. Rewrite of the existing page, URL unchanged. Built on Brandon's call to build service pages now and add case studies later. No video result is published yet, so the page makes no performance claims.
 
 # Home Services Video Marketing (rewrite)
 

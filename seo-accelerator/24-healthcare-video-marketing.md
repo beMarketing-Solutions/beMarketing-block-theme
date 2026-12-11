@@ -1,6 +1,6 @@
 # 24. Healthcare Video Marketing page
 
-Status: STAGED for review, Dec 11, 2026. Rewrite of the existing page, URL unchanged. No healthcare video result is published yet, so the page makes no performance claims.
+Status: LIVE since Dec 11, 2026. Rewrite of the existing page, URL unchanged. No healthcare video result is published yet, so the page makes no performance claims.
 
 # Healthcare Video Marketing (rewrite)
 
