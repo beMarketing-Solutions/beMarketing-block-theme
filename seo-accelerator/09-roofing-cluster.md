@@ -55,6 +55,8 @@ We help roofing and exterior contractors fill the calendar with homeowners who a
 
 Button: Get a Free Roofing Marketing Audit · Secondary: See Roofing Results
 
+Proof strip: 69,000+ tracked conversions for Bachman's Roofing. Cost per conversion down 40% for Porter Family Exteriors. In business since 2010.
+
 Cluster nav: Roofing Marketing · SEO · Google Ads · Website Design
 
 **H2:** Roofing is a high-ticket, slow-decision sale
@@ -84,6 +86,12 @@ Campaigns separated by replacement, repair, storm damage and material, with the 
 
 **H3:** [Roofing website design](/who-we-help/home-services/markets/roofers/website-design/)
 A site that shows your work, explains financing, and makes requesting an estimate easy. Our Bachman's Roofing redesign won Silver at the 2024 MUSE Creative Awards.
+
+**H3:** [Roofing Local Services Ads](/who-we-help/home-services/markets/roofers/local-services-ads/)
+The pay per lead placement at the top of Google, with job types and budget set so you are buying replacement leads, not leak patches.
+
+**H3:** [AI search for roofers](/who-we-help/home-services/markets/roofers/ai-search/)
+Homeowners research a roof for weeks and more of them ask an AI assistant who to trust. We test whether you are named and work on what gets you there.
 
 **H3:** Paid and organic social
 Before-and-after projects and financing offers to homeowners in your service area. See [Facebook and Instagram ads for contractors](/who-we-help/home-services/services/social-advertising/) and [social media management](/who-we-help/home-services/services/organic-social-media/).
@@ -154,6 +162,8 @@ Schema: Service + FAQPage.
 Ranking for your own company name is easy. The work is ranking when someone searches "roof replacement" and your town, and has no idea who you are yet.
 
 Button: Get a Free Roofing SEO Audit
+
+Proof strip: 900+ non-branded keywords ranking for Bachman's Roofing. 69,000+ tracked conversions, 2015 to 2025. In business since 2010.
 
 [Cluster nav]
 
@@ -240,6 +250,8 @@ Roofing pillar, home services SEO page, Google Ads and Website Design spokes, Ba
 Roofing clicks are some of the most expensive in home services. An account that is a little sloppy does not waste a little money. It wastes thousands a month.
 
 Button: Get a Free Google Ads Account Review
+
+Proof strip: Cost per conversion down 40% for Porter Family Exteriors. From $429 to $259. Ad spend down 24%.
 
 [Cluster nav]
 
@@ -340,6 +352,8 @@ This is the highest-priority new page in the roofing cluster because of the sear
 A homeowner about to spend five figures on a roof will look at your website before they call. It has to prove three things fast: you do good work, you can be trusted, and getting an estimate is easy.
 
 Button: Get a Free Website Review
+
+Proof strip: US Search Awards winner. 3x Inc 5000 honoree. In business since 2010.
 
 [Cluster nav]
 

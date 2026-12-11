@@ -88,10 +88,10 @@ Campaigns split by emergency service and by install type, so a clogged drain and
 **H3:** [Plumbing Local Services Ads](/who-we-help/home-services/markets/plumbers/local-services-ads/)
 The Google Guaranteed spot at the top of the page, managed weekly: job types, service area, budget, reviews and lead disputes.
 
-**H3:** Plumbing SEO and Google Maps
+**H3:** [Plumbing SEO and Google Maps](/who-we-help/home-services/markets/plumbers/seo/)
 A page for every service and every town you want, and a Google Business Profile that is worked every week. For TLC Drain, Sewer, Water Cleanup, ongoing SEO and location pages took the site to 500+ new users a month. [confirm period] See [home services SEO](/who-we-help/home-services/services/search-engine-optimization/).
 
-**H3:** Plumbing websites
+**H3:** [Plumbing website design](/who-we-help/home-services/markets/plumbers/website-design/)
 Fast on a phone, tap-to-call always visible, online booking, and a page per service. See [contractor website design](/who-we-help/home-services/services/website-design-development/).
 
 **H3:** Reviews and reputation
@@ -100,7 +100,7 @@ Review count and rating drive Local Services Ads and the map. We set up a reques
 **H3:** Social, direct mail and media
 [Paid social](/who-we-help/home-services/services/social-advertising/) and [organic social](/who-we-help/home-services/services/organic-social-media/) to stay known before the emergency. [Direct mail](/who-we-help/home-services/services/direct-mail/) for water heater age-outs and membership offers.
 
-**H3:** AI search
+**H3:** [AI search for plumbers](/who-we-help/home-services/markets/plumbers/ai-search/)
 Homeowners are asking assistants who to call. See [AI search optimization for home services](/who-we-help/home-services/services/ai-search/).
 
 **H2:** Tracking comes first
@@ -174,6 +174,8 @@ Hub, both spokes, 5 cross-trade service pages, Connor and TLC case studies, HVAC
 When a pipe bursts, nobody scrolls. They search and they call. Google Ads puts you at the top of that search. Whether it makes you money depends on how the account is built.
 
 Button: Get a Free Google Ads Account Review
+
+Proof strip: 280 search leads in Q1 2026 for Connor Plumbing. Google Ads leads at $89.04. US Search Awards winner.
 
 [Cluster nav]
 
@@ -257,6 +259,8 @@ Plumbing pillar, home services Google Ads page, Plumbing LSA spoke, Connor and R
 For an emergency plumbing search, Local Services Ads are the first thing a homeowner sees: three companies, a Google Guaranteed badge, star ratings and a call button. You pay only when someone contacts you. If you are a plumber and you are not managing this placement closely, you are giving away your cheapest leads.
 
 Button: Get a Free LSA Review
+
+Proof strip: Local Services leads at $37 for Connor Plumbing. 280 search leads in Q1 2026. US Search Awards winner.
 
 [Cluster nav]
 

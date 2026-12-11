@@ -57,6 +57,8 @@ Homeowners do not browse for a contractor. Something breaks, they search, and th
 
 Button: Get a Free SEO Audit
 
+Proof strip: Service page conversions from 14 to 140 for Unique Indoor Comfort. 900+ keywords ranking for Bachman's Roofing. 182 organic lead actions for PCG Mechanical.
+
 **H2:** What makes contractor SEO different
 
 - **The map matters as much as the website.** Most service searches show a map with three businesses before any website. Google Business Profile work is half the job.
@@ -145,6 +147,8 @@ A contractor's website has one job. Someone has a problem, lands on your site, a
 
 Button: Get a Free Website Review
 
+Proof strip: Form submissions up 66.7% for Advanced Comfort Specialists. Service page conversions from 14 to 140 for Unique Indoor Comfort. In business since 2010.
+
 **H2:** What a home services website has to get right
 
 - **Speed on a phone.** Most service searches are mobile and urgent.
@@ -221,6 +225,8 @@ Remove from the current page: "we can guarantee better jobs, increased leads" an
 Search ads catch people who already have a problem. Paid social reaches them before the problem, and puts an offer in front of them when your schedule needs filling.
 
 Button: Get a Free Paid Social Review
+
+Proof strip: Facebook leads up 850% for Detmer & Sons. $31.58 cost per lead. In business since 2010.
 
 **H2:** What paid social is good for, and what it is not
 
@@ -324,6 +330,8 @@ Copy below: carried over from the live page on Dec 8, 2026, with the four additi
 Google Search Ads and Local Services Ads built for HVAC, plumbing, roofing, electrical, and other home service companies. We put you in front of homeowners the moment they search, and we track every call back to booked jobs.
 
 Button: Get a Free Google Ads Review
+
+Proof strip: 416 search leads for Advanced Comfort Specialists. Cost per conversion down 40% for Porter Family Exteriors. 318 conversions for Raynor Services.
 
 **H2:** Google Search Ads
 
@@ -462,6 +470,8 @@ Consistent, local, on-brand social content for HVAC, plumbing, roofing, electric
 
 Button: Get a Free Social Media Review
 
+Proof strip: Facebook impressions up 678.7% for Carolina Custom Air. 3x Inc 5000 honoree. In business since 2010.
+
 **H2:** Why Social Media Matters for Contractors
 
 Homeowners check your social pages before they call. An active page with real job photos, familiar faces, and recent reviews tells them you are established, local, and easy to work with. A page that has not posted in months makes them wonder.
@@ -573,6 +583,8 @@ Local Services Ads are the listings at the very top of Google with the Google Gu
 
 Button: Get a Free LSA Review
 
+Proof strip: $56,292 revenue from $1,787 for Frank's AC. Local Services leads at $37 for Connor Plumbing. In business since 2010.
+
 **H2:** Two clients, two trades, one quarter each
 
 **Frank's AC, HVAC, Saint Cloud, Florida.** April to June 2026: 50 leads and $56,292 in attributed revenue from $1,787 in spend. Revenue up 66% and cost per lead down 43% against the prior period. [Read the case study](/case-studies/franks-ac-case-study/)
@@ -669,6 +681,8 @@ Same proof gap as the HVAC AI page: no published client result yet. The page sel
 More homeowners are asking ChatGPT, Gemini or Google "who should I call" and getting three or four names back. Some call it AEO, some call it GEO. The question is the same: is your company one of the names?
 
 Button: Get an AI Visibility Check
+
+Proof strip: US Search Awards winner. 3x Inc 5000 honoree. In business since 2010.
 
 **H2:** What we see when we test
 

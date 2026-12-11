@@ -73,6 +73,8 @@ We help heating and air conditioning contractors turn search, ads and their webs
 
 Button: Get a Free HVAC Marketing Audit · Secondary: See HVAC Results
 
+Proof strip: $56,292 revenue from $1,787 in Local Services Ads for Frank's AC. 512 leads for Advanced Comfort Specialists. In business since 2010.
+
 [Cluster nav]
 
 **H2:** HVAC marketing is a capacity problem as much as a lead problem
@@ -178,6 +180,8 @@ When a furnace quits, a homeowner searches, looks at the map, and calls one of t
 
 Button: Get a Free HVAC SEO Audit
 
+Proof strip: Service page conversions from 14 to 140 for Unique Indoor Comfort. 182 organic lead actions for PCG Mechanical. Profile calls up 12%.
+
 [Cluster nav]
 
 **H2:** Why HVAC SEO is different
@@ -264,6 +268,8 @@ HVAC pillar, home services SEO page, AI Search spoke, LSA spoke, Website Design 
 Google Ads can fill an HVAC board faster than any other channel. It can also burn a month of budget on tire-kickers and parts shoppers. The difference is structure.
 
 Button: Get a Free Google Ads Account Review
+
+Proof strip: 416 search leads for Advanced Comfort Specialists. $121.97 cost per lead. 121 system install leads.
 
 [Cluster nav]
 
@@ -353,6 +359,8 @@ Decision: separate page, not a section of the Google Ads page. beMarketing's two
 Local Services Ads put your company at the very top of Google with the Google Guaranteed badge, and you pay per lead instead of per click. Managed well, they are often the cheapest booked jobs an HVAC company can buy. Left alone, they quietly send you the wrong calls.
 
 Button: Get a Free LSA Review
+
+Proof strip: $56,292 attributed revenue for Frank's AC. From $1,787 in Local Services Ads. April to June 2026.
 
 [Cluster nav]
 
@@ -454,6 +462,8 @@ Your website has one job: turn a homeowner with a problem into a call or a booki
 
 Button: Get a Free Website Review
 
+Proof strip: Form submissions up 66.7% for Advanced Comfort Specialists. Service page conversions from 14 to 140 for Unique Indoor Comfort. In business since 2010.
+
 [Cluster nav]
 
 **H2:** What an HVAC website has to do
@@ -540,6 +550,8 @@ Proof gap, stated plainly: beMarketing has no published client result for AI vis
 Homeowners are starting to ask ChatGPT, Gemini and Google "who is the best HVAC company near me" and getting a short list of names back. If your company is not on that list, the search is over before your website gets a look.
 
 Button: Get an AI Visibility Check
+
+Proof strip: US Search Awards winner. 3x Inc 5000 honoree. In business since 2010.
 
 [Cluster nav]
 

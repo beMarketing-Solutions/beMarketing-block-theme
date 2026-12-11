@@ -49,6 +49,8 @@ We help electrical contractors get found for the work that pays, panel upgrades,
 
 Button: Get a Free Electrical Marketing Audit · Secondary: See Results
 
+Proof strip: 318 conversions for Raynor Services. $51.14 per conversion. In business since 2010.
+
 Cluster nav: Electrical Marketing · Google Ads
 
 **H2:** The problem with most electrician marketing
@@ -79,14 +81,17 @@ The campaign got better every month because we kept tightening it. [Read the Ray
 **H3:** [Google Ads for electricians](/who-we-help/home-services/markets/electricians/google-ads/)
 Campaigns by job type, targeted to the zip codes you serve, with ads and pages written for that job.
 
-**H3:** Local Services Ads
+**H3:** [Local Services Ads for electricians](/who-we-help/home-services/markets/electricians/local-services-ads/)
 The Google Guaranteed listing at the top of the page, paid per lead. See [Local Services Ads management](/who-we-help/home-services/services/local-services-ads/) and [how LSA helps plumbers and electricians win more leads](/stop-losing-jobs-how-google-local-services-ads-help-plumbers-and-electricians-win-more-leads/).
 
-**H3:** SEO and Google Maps
+**H3:** [Electrician SEO and Google Maps](/who-we-help/home-services/markets/electricians/seo/)
 A page for every service you want more of and every town you work in, and a Google Business Profile that is kept current. See [home services SEO](/who-we-help/home-services/services/search-engine-optimization/) and [how local SEO helps your electrical business](/how-local-seo-helps-your-electrical-business-rank-first-in-your-service-area/).
 
-**H3:** Websites
+**H3:** [Electrician website design](/who-we-help/home-services/markets/electricians/website-design/)
 Fast, mobile-first, with licensing and safety credentials up front and a separate path for residential and commercial visitors. See [contractor website design](/who-we-help/home-services/services/website-design-development/).
+
+**H3:** [AI search for electricians](/who-we-help/home-services/markets/electricians/ai-search/)
+EV charger and panel questions are now asked to AI assistants. We test whether your company is named in the answer.
 
 **H3:** Follow-up
 An estimate request that sits for a day is usually lost. See [automating follow-ups](/stop-losing-plumbing-and-electrical-leads-by-automating-your-follow-ups/).
@@ -155,6 +160,8 @@ Schema: Service + FAQPage.
 If your electrical leads used to come from referrals and now they do not, you are not alone. Google Ads is the fastest way to get back in front of homeowners. Done by job type, it also lets you choose which work you get.
 
 Button: Get a Free Google Ads Account Review
+
+Proof strip: 318 conversions for Raynor Services. $51.14 per conversion. 19.21% conversion rate.
 
 [Cluster nav]
 
