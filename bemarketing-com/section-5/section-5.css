@@ -1,0 +1,27 @@
+/* beMarketing.com Section 5: guide, founder, GEO strip, trade pages. Requires section-1.css and section-3.css. Mobile first. */
+/* GEO strip near the top of the homepage */
+.be-geo{background:var(--be-blue);color:var(--be-white);padding:18px 20px}
+.be-geo__inner{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.be-geo p{margin:0;font-family:var(--be-body)}
+.be-geo b{font-family:var(--be-head)}
+.be-geo a{color:var(--be-white);font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+@media (min-width:800px){.be-geo__inner{flex-direction:row;align-items:center;justify-content:space-between}}
+
+/* Guide lead magnet */
+.be-guide{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.be-guide__cover{background:var(--be-yellow);color:var(--be-black);border-radius:6px;aspect-ratio:3/4;max-width:220px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--be-head);font-size:1.4rem;line-height:1.1;box-shadow:10px 10px 0 var(--be-navy)}
+.be-guide ul{padding-left:20px;margin:0 0 18px}
+.be-guide li{padding:3px 0}
+.be-guide__form{display:grid;gap:12px}
+.be-guide__form input,.be-guide__form select{font:16px var(--be-body);padding:14px 12px;border:1px solid #bbb;border-radius:4px;min-height:48px;width:100%;background:#fff}
+.be-guide__form button{border:0;cursor:pointer;width:100%}
+.be-guide__fine{font-size:.8rem;color:var(--be-grey-dk);margin:0}
+@media (min-width:800px){.be-guide{grid-template-columns:240px 1fr}.be-guide__form{grid-template-columns:1fr 1fr}.be-guide__form button,.be-guide__fine{grid-column:1/-1}}
+
+/* Founder */
+.be-founder{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.be-founder img{width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:6px;border-bottom:6px solid var(--be-yellow);background:#222}
+.be-founder blockquote{margin:16px 0;padding-left:16px;border-left:4px solid var(--be-yellow);font-size:1.1rem}
+.be-founder__facts{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.be-founder__facts li{background:var(--be-grey);border-radius:3px;padding:6px 10px;font-size:.85rem;font-weight:600}
+@media (min-width:800px){.be-founder{grid-template-columns:320px 1fr;gap:48px}}

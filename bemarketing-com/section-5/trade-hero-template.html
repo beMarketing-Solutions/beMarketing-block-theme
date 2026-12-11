@@ -1,0 +1,31 @@
+<!-- Trade page hero. One per trade; fill from trade-pages.md. Replaces the current hero on each existing trade page.
+     Elementor: HTML widget in a full-width container at the top of the page. -->
+<section class="be-s1 be-hero">
+  <div class="be-hero__inner">
+    <p class="be-eyebrow">{EYEBROW}</p>
+    <h1>{H1_LINE_1} <em>{H1_LINE_2}</em></h1>
+    <p class="be-hero__sub">{SUBHEAD}</p>
+    <div class="be-btns">
+      <a class="be-btn be-btn--primary" href="/free-marketing-audit/?trade={TRADE_SLUG}">Get my fix-first plan</a>
+      <a class="be-btn be-btn--ghost" href="#blueprint">See the programs</a>
+    </div>
+    <ul class="be-badges" aria-label="Partner credentials">
+      <li>Nexstar Network Strategic Partner</li>
+      <li>ServiceTitan Marketing Partner</li>
+    </ul>
+  </div>
+</section>
+<section class="be-s1 be-sec be-sec--grey" aria-label="{TRADE} result">
+  <div class="be-sec__inner">
+    <article class="be-flag" style="margin:0">
+      <span class="be-tag" style="background:#febf3b;color:#000">{METRIC_TYPE}</span>
+      <p class="be-flag__stat">{STAT}</p>
+      <h3>{CLIENT_LINE}</h3>
+      <p>{CASE_SENTENCE}</p>
+      <a href="{CASE_URL}">Read the full story →</a>
+    </article>
+  </div>
+</section>
+<!-- Then: the existing page body (pains, services, results, 90 days, FAQs) stays.
+     Insert section-2/blueprint-ladder.html directly after the existing results section.
+     Replace each page's final CTA with section-4/conversion-block.html. -->
