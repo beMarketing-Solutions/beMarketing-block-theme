@@ -1,6 +1,6 @@
 # 31. Home services reporting page rewrite and the technology pages fold-in
 
-Status: STAGED Dec 11, 2026. Reporting page rewrite waits on Brandon's yes. The ten technology pages (five home services, five healthcare) had 0 form fills in 12 months, one internal link each, 170 to 544 words of general copy and no named tool or result. Search Console was not connected, so there is no impression data for them. Plan: redirect each to the service page that covers the topic, then set the old page to draft.
+Status: LIVE Dec 11, 2026. Reporting page rewrite launched and redirects in place. The ten technology pages (five home services, five healthcare) had 0 form fills in 12 months, one internal link each, 170 to 544 words of general copy and no named tool or result. Search Console was not connected, so there is no impression data for them. Plan: redirect each to the service page that covers the topic, then set the old page to draft.
 
 Redirect map (same pattern for /who-we-help/healthcare/):
 
