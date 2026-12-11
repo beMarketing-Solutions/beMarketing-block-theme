@@ -1,0 +1,28 @@
+/* beMarketing.com Section 2: Blueprint program ladder. Requires section-1.css (tokens, buttons). Mobile first. */
+.be-bp{background:var(--be-black);color:var(--be-white);padding:56px 20px}
+.be-bp__inner{max-width:1120px;margin:0 auto}
+.be-bp h2{font-size:clamp(1.75rem,6vw,2.75rem);color:var(--be-white)}
+.be-bp__lead{color:#d9d9d9;max-width:40rem;margin:0 0 28px}
+.be-bp__tiers{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 24px}
+.be-tier{background:#141414;border:1px solid #2b2b2b;border-top:4px solid var(--be-yellow);border-radius:6px;padding:24px 20px;display:flex;flex-direction:column}
+.be-tier h3{font-size:1.5rem;color:var(--be-yellow);margin:0 0 4px}
+.be-tier__for{color:#bdbdbd;font-size:.95rem;margin:0 0 14px}
+.be-tier__price{font-family:var(--be-head);font-size:1.25rem;color:var(--be-white);margin:0 0 16px}
+.be-tier__price small{display:block;font-family:var(--be-body);font-size:.8rem;color:#9a9a9a}
+.be-tier ul{list-style:none;padding:0;margin:0 0 20px;flex:1}
+.be-tier li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid #242424;font-size:.95rem;color:#e6e6e6}
+.be-tier li:before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;background:var(--be-yellow);border-radius:2px}
+.be-tier li.be-tier__plus{color:var(--be-yellow);font-weight:600;border-bottom:none;padding-left:0}
+.be-tier li.be-tier__plus:before{display:none}
+.be-tier .be-btn{margin-top:auto}
+.be-bp__every{background:var(--be-navy);border-radius:6px;padding:20px;margin:0 0 16px}
+.be-bp__every h3{font-size:1.15rem;color:var(--be-white);margin:0 0 10px}
+.be-bp__every ul{margin:0;padding-left:20px;color:#e6eef5}
+.be-bp__every li{padding:3px 0}
+.be-bp__ppc{border-left:4px solid var(--be-blue);padding:6px 0 6px 16px;margin:0 0 20px;color:#d9d9d9}
+.be-bp__ppc strong{color:var(--be-white)}
+.be-bp__links a{color:var(--be-yellow);font-family:var(--be-body);font-weight:600;text-decoration:none;display:inline-block;padding:10px 0}
+@media (min-width:900px){
+  .be-bp{padding:88px 32px}
+  .be-bp__tiers{grid-template-columns:repeat(3,1fr)}
+}
