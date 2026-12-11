@@ -1,0 +1,4 @@
+source,target,code,why
+/other-industries/,/who-we-help/other-industries/,301,Short URL for the new footer page
+/who-we-help/education-industry/,/who-we-help/education/,301,Currently chains to /education-2/. Point straight at the live page once [CONFIRM: which of /education/ or /education-2/ is canonical]
+/who-we-help/education-2/,/who-we-help/education/,301,Duplicate page. Only if /education/ is confirmed canonical
