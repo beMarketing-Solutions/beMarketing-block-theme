@@ -114,6 +114,95 @@ Every call and form is tied to its source with call tracking. For Bachman's Roof
 - **A named account manager.**
 - **Reporting on booked estimates and cost per lead.**
 
+**H2:** The roofing jobs worth marketing, and how each one gets bought
+
+A leak repair and a full replacement come from different searches and different states of mind. So do a storm claim and a planned project.
+
+| Job | How the homeowner shops | What we run for it |
+|---|---|---|
+| Leak or emergency repair | Urgent and local. They call whoever can come out now. | Local Services Ads, Google Maps, call-focused search ads |
+| Full replacement | Weeks of research, several estimates, and a close look at reviews, warranties and financing. | Search campaigns on replacement terms, detailed pages, project galleries, remarketing, review generation |
+| Storm and insurance work | A burst of demand right after hail or wind. They need help with the claim as much as the roof. | Campaigns ready to switch on by area, pages that explain the claim process plainly |
+| Siding, windows and gutters | Often the same customer, a season or a year later. | Separate pages and campaigns, email to past roofing customers |
+| Commercial and flat roofs | A property manager choosing a contractor on credentials and references. | Commercial pages, search on commercial terms, case examples by building type |
+
+Replacement is where the revenue is, and it is the job most often buried inside a general "roofing" campaign.
+
+**H2:** A year of roofing marketing, season by season
+
+| Season | What is happening | Where the budget goes |
+|---|---|---|
+| Winter | Leaks, ice damage and slower install schedules in cold markets. | Repair campaigns, and replacement marketing aimed at spring installs. SEO, page and gallery work. |
+| Spring | Homeowners start planning. Storm season begins. | Replacement campaigns at full weight, storm campaigns ready by area, financing offers |
+| Summer | Peak install season. Crews are full. | Spend follows the backlog. Lead quality matters more than volume, so targeting tightens. |
+| Fall | The push to get a roof on before winter. | Replacement urgency, gutter and exterior add-ons, reviews requested from summer jobs |
+
+A long sales cycle means the lead you pay for in March may sign in May. Reporting has to follow it that far.
+
+**H2:** The numbers a roofing owner should see every month
+
+- **Cost per qualified estimate.** Not cost per lead. An estimate you would not have chosen to run is not a result.
+- **Estimate set rate.** How many leads turned into an appointment.
+- **Repair leads against replacement leads.** Counted and costed separately.
+- **Close rate and revenue by source.** Which channels send the jobs that sign.
+- **Lead to signed contract time.** So budget decisions are not made before the leads have had time to close.
+- **Map visibility by town.** Where you show for roof replacement and roof repair.
+- **Review count and rating.** On a five-figure purchase, this decides who gets the call.
+
+**H2:** What roofing marketing costs
+
+We publish our ranges. These are management fees for home service companies. Ad spend is separate and you control it.
+
+| Service | Typical range |
+|---|---|
+| Local SEO | $1,000 to $3,000 per month |
+| Google Ads management | $750 to $2,500 per month, ad spend not included |
+| Website design | $5,000 to $15,000+, one time |
+| Google Business Profile setup and optimization | $500 to $1,500, one time |
+| Content and reputation management | $400 to $1,500 per month |
+| Direct mail | $0.60 to $0.75 per piece, varies with volume, printing and postage |
+
+Most home service businesses invest between $1,500 and $10,000+ per month in total. See the full [pricing estimates](/how-we-help/pricing-estimates/).
+
+Roofing clicks cost more than most trades and the sale takes longer, so we size the budget against signed jobs over a quarter, not leads in a month.
+
+**H2:** Six mistakes we see in roofing marketing
+
+1. **Paying for leads you would never quote.** Wrong area, wrong job, renters, repairs when you want replacements.
+2. **Judging a channel after 30 days.** The sales cycle is longer than that, so good campaigns get cut early.
+3. **A website with no proof.** No project photos, no named reviews, no warranty details, on the biggest exterior purchase a homeowner makes.
+4. **No plan for storms.** By the time campaigns are built, the out-of-town crews are already on the street.
+5. **Tracking that stops at the form.** Nobody can say which leads became estimates or contracts.
+6. **One page for all of roofing.** Replacement, repair, materials and each town need their own pages to rank.
+
+**H2:** What the first 90 days look like
+
+1. **Audit and tracking (weeks 1 to 2).** We review your search visibility, ad accounts, website and Google Business Profile, and set up tracking that follows a lead through to the estimate.
+2. **Rebuild and launch (weeks 3 to 6).** Replacement and repair campaigns separated, priority pages written, project photos and reviews brought forward on the site.
+3. **Tune (weeks 7 to 12).** Targeting tightens around the leads you would choose to quote. You get a plain report every month.
+
+**H2:** How to choose a roofing marketing agency
+
+Ask these of any agency, including us.
+
+1. **How will you tell a replacement lead from a repair lead?** They should be counted and costed separately.
+2. **How far does your tracking follow a lead?** To the form, to the estimate, or to the signed job.
+3. **How long before you judge a campaign?** The answer should account for a sales cycle of weeks.
+4. **Who owns the ad accounts, the website and the tracking numbers?** You should.
+5. **Can I see results from a roofing company, with the client named?** Published numbers beat a slide of logos.
+6. **Do you have a plan for storms?** It should exist before the first one.
+
+**H2:** Roofing marketing terms in plain English
+
+- **Cost per qualified estimate.** Total spend divided by the estimates you would choose to run.
+- **Estimate set rate.** Out of every ten leads, how many became an appointment.
+- **Close rate.** Out of every ten estimates, how many signed.
+- **Local Services Ads.** Google's pay per lead listings at the top of the page, shown with a verification badge.
+- **Google Business Profile.** Your listing on Google Maps. It drives the map results.
+- **Conversion.** A tracked action, like a call or a form. Not every conversion is a good lead, which is why the definition matters.
+- **Remarketing.** Ads shown to people who already visited your site, useful through a long decision.
+- **Service area page.** A page about one service in one town, written so it can rank there.
+
 **H2:** Roofing marketing FAQs
 
 **How much should a roofing company spend on marketing?**
@@ -133,6 +222,18 @@ We build the campaigns and pages. [confirm any limits on how insurance claims wo
 
 **Do you work outside Pennsylvania?**
 Yes.
+
+**How long before roofing marketing pays for itself?**
+Paid search can produce estimate requests in the first weeks, but replacements take time to sign. We look at signed jobs over a quarter before judging a channel, and tell you that up front.
+
+**Should roofers run Local Services Ads?**
+Often yes, mainly for repair and leak calls. Replacement leads usually come from search campaigns and organic rankings. We run them side by side and report each one.
+
+**How do we get more reviews?**
+Ask every customer at the end of the job, by text, with a direct link. We set up the process and the follow-up. We do not write, buy or filter reviews.
+
+**What do you need from us to get started?**
+Access to your Google Business Profile, ad accounts, website and call tracking, plus project photos and a conversation about the areas and job types you want.
 
 **H2:** Find out what your roofing leads really cost
 

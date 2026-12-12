@@ -112,6 +112,96 @@ Many of our clients do electrical alongside [HVAC](/who-we-help/home-services/ma
 
 [confirm: one named electrical client quote]
 
+**H2:** The electrical jobs worth marketing, and how each one gets bought
+
+Most electrician marketing is aimed at "electrician near me" and nothing else. The higher-ticket jobs are searched for by name.
+
+| Job | How the homeowner shops | What we run for it |
+|---|---|---|
+| Troubleshooting and repair | Urgent and local. Power is out or something smells hot. | Local Services Ads, Google Maps, call-focused search ads |
+| Panel and service upgrades | Triggered by a home sale, an insurer, a new appliance or a charger. They compare quotes. | A dedicated campaign and page that explains when an upgrade is needed and what is involved |
+| EV chargers | Researched carefully, usually right after buying the car. | Pages by charger type, search ads on charger installation terms, content on rebates where they apply |
+| Standby generators | A considered purchase that spikes after every big outage. | A year-round page and campaign, with budget ready to raise when storms hit |
+| Lighting and smart home | Want-to-have projects, planned ahead. | Project pages with photos, paid social, email to past customers |
+| Commercial service | A facilities or property manager choosing a vendor. | Separate commercial pages and campaigns |
+
+When these run as their own campaigns, you can decide how many panel upgrades or generator installs you want to buy each month.
+
+**H2:** A year of electrical marketing, season by season
+
+| Season | What is happening | Where the budget goes |
+|---|---|---|
+| Winter | Heavy loads, space heaters, holiday lighting and storm outages. | Repair campaigns, generator follow-up after outages, panel upgrades |
+| Spring | Home projects and home sales pick up. | Panel upgrades, EV chargers, outdoor and landscape lighting |
+| Summer | Air conditioning pushes old panels past their limit. Storm season. | Panel and service upgrades, generator campaigns ahead of storms |
+| Fall | Storm season continues and homeowners prepare for winter. | Generators at full weight, indoor lighting projects, safety inspections |
+
+Generator demand follows the weather more than the calendar, so that budget is held ready and released when the forecast turns.
+
+**H2:** The numbers an electrical contractor should see every month
+
+- **Cost per booked job, by job type.** A repair call, a panel upgrade and a generator are reported separately.
+- **Booking rate.** The share of calls that became appointments.
+- **Share of leads by job type.** How much of the month was small repairs against the work you want.
+- **Average ticket by source.** Which channels send the larger jobs.
+- **Residential against commercial.** Kept apart so one does not hide the other.
+- **Map visibility by town.** Where you show in the top three on Google Maps.
+- **Review count and rating.** Against the companies you lose jobs to.
+
+**H2:** What electrical marketing costs
+
+We publish our ranges. These are management fees for home service companies. Ad spend is separate and you control it.
+
+| Service | Typical range |
+|---|---|
+| Local SEO | $1,000 to $3,000 per month |
+| Google Ads management | $750 to $2,500 per month, ad spend not included |
+| Website design | $5,000 to $15,000+, one time |
+| Google Business Profile setup and optimization | $500 to $1,500, one time |
+| Content and reputation management | $400 to $1,500 per month |
+| Direct mail | $0.60 to $0.75 per piece, varies with volume, printing and postage |
+
+Most home service businesses invest between $1,500 and $10,000+ per month in total. See the full [pricing estimates](/how-we-help/pricing-estimates/).
+
+For electrical contractors, the budget depends on how many of the higher-ticket job types get their own campaigns. We start with the one or two you most want to grow.
+
+**H2:** Six mistakes we see in electrician marketing
+
+1. **Only bidding on "electrician near me".** The most general search is the most expensive and the least specific.
+2. **No page for panels, chargers or generators.** Homeowners search for those jobs by name and land on a generic services page.
+3. **Paying for calls you do not want.** Tiny jobs, DIY questions and job seekers, because nobody set the exclusions.
+4. **Residential and commercial in one campaign.** Different buyers, different searches, one muddled budget.
+5. **No generator plan before a storm.** Demand spikes for a week and the campaign is not ready.
+6. **Counting calls instead of booked jobs.** Volume looks fine while the schedule fills with low-ticket work.
+
+**H2:** What the first 90 days look like
+
+1. **Audit and tracking (weeks 1 to 2).** We review your search visibility, ad accounts, website and Google Business Profile, and fix tracking first so every later number can be trusted.
+2. **Rebuild and launch (weeks 3 to 6).** Campaigns split by job type, pages for the one or two high-ticket jobs you most want, exclusions set for the calls you do not want.
+3. **Tune (weeks 7 to 12).** Budget moves toward the work you want more of. You get a plain report every month.
+
+**H2:** How to choose an electrician marketing agency
+
+Ask these of any agency, including us.
+
+1. **Will panels, chargers and generators get their own campaigns?** If everything runs under "electrician", they will not.
+2. **How do you keep out the calls we do not want?** Exclusions, service areas and the words on the page.
+3. **Are residential and commercial kept apart?** Different buyers, different numbers.
+4. **Who owns the ad accounts, the website and the tracking numbers?** You should.
+5. **Can I see results from an electrical contractor, with the client named?** Published numbers beat a slide of logos.
+6. **What will the monthly report show?** Booked jobs by type, or clicks.
+
+**H2:** Electrician marketing terms in plain English
+
+- **Cost per booked job.** Total spend on a channel divided by the jobs it put on the schedule.
+- **Booking rate.** Out of every ten calls, how many became an appointment.
+- **Conversion rate.** The share of people who clicked an ad and then called or filled out a form.
+- **Local Services Ads.** Google's pay per lead listings at the top of the page, shown with a verification badge.
+- **Google Business Profile.** Your listing on Google Maps. It drives the map results.
+- **Negative keywords.** Searches you tell Google not to show your ads for, like DIY wiring questions and electrician jobs.
+- **Call tracking.** A different phone number for each channel, so every call is tied to where it came from.
+- **Service area page.** A page about one service in one town, written so it can rank there.
+
 **H2:** Electrician marketing FAQs
 
 **How much should an electrical contractor spend on marketing?**
@@ -131,6 +221,18 @@ Yes.
 
 **Do you work outside Pennsylvania?**
 Yes. [confirm: Raynor Services location. The live HVAC page lists it as NJ]
+
+**Should electricians run Local Services Ads?**
+Usually yes, for repair and troubleshooting calls. Higher-ticket jobs like panels, chargers and generators do better with their own search campaigns and pages. We run both and report them separately.
+
+**How long does electrician SEO take?**
+Several months for steady gains. Pages for specific jobs like EV charger installation often move sooner than the general terms because fewer companies have built them.
+
+**Can you track which calls became jobs?**
+Yes. Call tracking records every call by channel, and where your field service software is connected we follow the lead to the booked job.
+
+**What do you need from us to get started?**
+Access to your Google Business Profile, ad accounts, website and call tracking, and a conversation about your service area and the job types you want more of.
 
 **H2:** Find out which electrical jobs your marketing is missing
 

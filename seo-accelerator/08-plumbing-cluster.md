@@ -123,6 +123,98 @@ Related: [connecting field service software to your campaigns](/maximize-plumbin
 - **A named account manager.**
 - **Reporting on booked jobs,** not impressions.
 
+**H2:** The plumbing jobs worth marketing, and how each one gets bought
+
+A clogged drain and a whole-house repipe are both "plumbing", and that is about all they have in common. Each one is searched for, priced and decided differently.
+
+| Job | How the homeowner shops | What we run for it |
+|---|---|---|
+| Emergency: burst pipe, no water, backed-up sewer | One search, one call, often at night. Whoever answers gets the job. | Local Services Ads, Google Maps, call-focused search ads that run when your phones are answered |
+| Drain cleaning | Price shopped. Low ticket, high volume. | Tight budgets and capped bids, used to win a customer you can serve again |
+| Water heaters | Urgent, but a real purchase. They compare tank against tankless and ask about same-day install. | Its own campaign and page, with pricing guidance and availability up front |
+| Sewer line and repipe | High ticket and slow. They want a camera inspection, options and financing. | Search campaigns on repair and replacement terms, detailed pages, reviews that mention the work |
+| Water treatment and fixtures | Researched over time, rarely an emergency. | Service pages, email to past customers, paid social |
+| Bath and kitchen plumbing | Part of a remodel. The homeowner or their contractor is choosing a partner. | Project pages with photos, and separate tracking so it does not blur the service numbers |
+
+Most plumbing accounts we review spend the largest share of their budget on the lowest-ticket job on this list.
+
+**H2:** A year of plumbing marketing, season by season
+
+Plumbing has less of a seasonal swing than HVAC, but it is not flat.
+
+| Season | What is happening | Where the budget goes |
+|---|---|---|
+| Winter | Frozen and burst pipes, water heater failures in the cold. | Emergency campaigns and Local Services Ads, water heater replacement |
+| Spring | Thaw, heavy rain, sump pump failures and basement water. | Sump pump and drainage campaigns, sewer inspections, outdoor plumbing |
+| Summer | Sewer and outdoor work, remodel plumbing, steadier call volume. | Sewer line and repipe campaigns, water treatment, project work |
+| Fall | Homeowners get ready for winter and for holiday guests. | Water heater flush and replacement offers, winterizing, drain cleaning ahead of the holidays |
+
+Because the swings are smaller, the bigger lever in plumbing is job mix, not timing.
+
+**H2:** The numbers a plumbing owner should see every month
+
+- **Cost per booked job, by service line.** A drain call and a repipe are never averaged together.
+- **Booking rate, including after hours.** Emergency calls that hit voicemail are the most expensive leads you will ever lose.
+- **Share of leads by job type.** How much of the month went to drains against water heaters, sewer and repipes.
+- **Average ticket by source.** Some channels send small jobs and some send large ones. The report should say which.
+- **Credited Local Services leads.** Wrong-service and out-of-area leads that Google credited back.
+- **Map visibility by town.** Where you show in the top three on Google Maps.
+- **Review count and rating.** Against the franchises in your area.
+
+**H2:** What plumbing marketing costs
+
+We publish our ranges. These are management fees for home service companies. Ad spend is separate and you control it.
+
+| Service | Typical range |
+|---|---|
+| Local SEO | $1,000 to $3,000 per month |
+| Google Ads management | $750 to $2,500 per month, ad spend not included |
+| Website design | $5,000 to $15,000+, one time |
+| Google Business Profile setup and optimization | $500 to $1,500, one time |
+| Content and reputation management | $400 to $1,500 per month |
+| Direct mail | $0.60 to $0.75 per piece, varies with volume, printing and postage |
+
+Most home service businesses invest between $1,500 and $10,000+ per month in total. See the full [pricing estimates](/how-we-help/pricing-estimates/).
+
+For plumbing, the budget question is mostly about which jobs you are buying. A plan built around water heaters and sewer work is sized differently from one built on drain calls. We build it back from the booked jobs you need.
+
+**H2:** Six mistakes we see in plumbing marketing
+
+1. **Paying emergency prices for drain calls.** The lowest-ticket job gets the highest bids because nobody split the campaigns.
+2. **Ads running when nobody answers.** After-hours clicks go to voicemail and the caller dials the next company.
+3. **No page for water heaters, sewer or repipes.** The jobs you want most have nowhere to land.
+4. **Leaning on bought leads.** Shared leads go to several plumbers at once. Calls from your own campaigns are only yours.
+5. **A Google Business Profile nobody touches.** Old photos, missing services and reviews with no replies.
+6. **Bad leads never flagged.** Rating each lead in Local Services Ads is how Google learns which ones to credit and which to stop sending.
+
+**H2:** What the first 90 days look like
+
+1. **Audit and tracking (weeks 1 to 2).** We review your search visibility, ad accounts, website and Google Business Profile, and fix tracking first so every later number can be trusted.
+2. **Rebuild and launch (weeks 3 to 6).** Campaigns split by job type, pages for water heaters, sewer and repipes, ad schedules matched to your phones, Local Services Ads profile tightened.
+3. **Tune (weeks 7 to 12).** Budget moves toward the jobs you want more of. You get a plain report every month.
+
+**H2:** How to choose a plumbing marketing agency
+
+Ask these of any agency, including us.
+
+1. **Will drain calls and high-ticket jobs be tracked separately?** One blended number hides where the money goes.
+2. **Will ads run when nobody is answering?** They should follow your phones.
+3. **Who owns the ad accounts, the website and the tracking numbers?** You should.
+4. **How do you handle bad Local Services leads?** Someone has to review and rate them every week.
+5. **Can I see results from a plumbing company, with the client named?** Published numbers beat a slide of logos.
+6. **What will the monthly report show?** Booked jobs by service line, or clicks.
+
+**H2:** Plumbing marketing terms in plain English
+
+- **Cost per booked job.** Total spend on a channel divided by the jobs it put on the schedule.
+- **Booking rate.** Out of every ten calls, how many became an appointment.
+- **Local Services Ads.** Google's pay per lead listings at the top of the page, shown with a verification badge.
+- **Google Business Profile.** Your listing on Google Maps. It drives the map results.
+- **Ad schedule.** The hours and days your ads are allowed to run.
+- **Negative keywords.** Searches you tell Google not to show your ads for, like DIY questions and job listings.
+- **Call tracking.** A different phone number for each channel, so every call is tied to where it came from.
+- **Shared lead.** A lead sold to several plumbers at once by a lead seller.
+
 **H2:** Plumbing marketing FAQs
 
 **How much should a plumbing company spend on marketing?**
@@ -142,6 +234,18 @@ Yes. Connor Plumbing is in Texas.
 
 **Do you also handle HVAC if we do both?**
 Yes. See [HVAC marketing](/who-we-help/home-services/markets/hvac/).
+
+**How do you handle after-hours calls?**
+Ad schedules follow the hours your phones are answered. If you take emergency calls overnight, campaigns run overnight and are tracked on their own, so you can see whether those calls pay.
+
+**Should we run Local Services Ads and Google Ads together?**
+Usually yes. Local Services Ads sit at the very top and charge per lead. Search ads let us target specific jobs like water heaters and sewer lines. We report them separately.
+
+**How long does plumbing SEO take?**
+Several months for steady gains, longer in a market crowded with franchises. Google Business Profile work tends to show first. Paid channels carry lead flow while it builds.
+
+**What do you need from us to get started?**
+Access to your Google Business Profile, ad accounts, website and call tracking, and a conversation about your service area, your hours and the jobs you want more of.
 
 **H2:** Find out where your plumbing leads are leaking
 

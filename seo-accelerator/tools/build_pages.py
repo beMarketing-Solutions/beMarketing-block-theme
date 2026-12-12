@@ -44,6 +44,13 @@ CSS = BASE_CSS + """
 #bem-spoke table.bs-table th{background:#161616;color:#fff;text-align:left;padding:12px 14px;font-weight:700}
 #bem-spoke table.bs-table td{padding:12px 14px;border-bottom:1px solid #e5e7eb}
 #bem-spoke table.bs-table td:first-child{font-weight:600}
+@media(max-width:700px){#bem-spoke table.bs-stack thead{display:none}
+#bem-spoke table.bs-stack,#bem-spoke table.bs-stack tbody,#bem-spoke table.bs-stack tr,#bem-spoke table.bs-stack td{display:block;width:auto}
+#bem-spoke table.bs-stack{background:transparent}
+#bem-spoke table.bs-stack tr{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #febf3b;margin:0 0 14px;padding:6px 0}
+#bem-spoke table.bs-stack td{border:0;padding:8px 16px}
+#bem-spoke table.bs-stack td:first-child{font-size:18px;font-weight:700;color:#161616}
+#bem-spoke table.bs-stack td+td:before{content:attr(data-label);display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;margin-bottom:2px}}
 #bem-spoke .bs-hero .bs-wrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:start}
 #bem-spoke .bs-form{background:#fff;border-radius:10px;padding:26px 24px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);border-top:6px solid #febf3b;scroll-margin-top:120px}
 #bem-spoke .bs-formtitle{font-size:22px;font-weight:800;color:#161616;line-height:1.25;margin:0 0 4px}
@@ -558,9 +565,13 @@ def render_items(items, where):
             out.append('<p><a class="bs-btn" href="%s">%s</a></p>' % (CTA_URL, inline(it[1])))
         elif it[0] == "table" and it[1]:
             head, rows = it[1][0], it[1][1:]
-            out.append('<div class="bs-tablewrap"><table class="bs-table"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+            stack = len(head) > 2
+            out.append('<div class="bs-tablewrap"><table class="bs-table%s"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+                " bs-stack" if stack else "",
                 "".join("<th>%s</th>" % inline(c) for c in head),
-                "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(c) for c in r) for r in rows)))
+                "".join("<tr>%s</tr>" % "".join(
+                    "<td%s>%s</td>" % (' data-label="%s"' % html.escape(plain(head[i]), quote=True) if stack and i and i < len(head) else "", inline(c))
+                    for i, c in enumerate(r)) for r in rows)))
     return "".join(out)
 
 
@@ -659,10 +670,11 @@ def build(page, cfg):
             " bs-alt" if alt else "", "" if wide else " bs-narrow", inline(sec["h2"]), lead, inner))
         alt = not alt
         shown += 1
-        if shown % 2 == 0 and idx < len(sections) - 2:
+        step = 3 if len(sections) > 11 else 2
+        if shown % step == 0 and idx < len(sections) - 2:
             parts.append('<div class="bs-mid"><div class="bs-wrap"><p class="bs-midtext">%s</p><div class="bs-midact"><a class="bs-btn" href="%s">%s</a>'
                          '<a class="bs-call" href="tel:+14842468504">or call (484) 246-8504</a></div></div></div>'
-                         % (MID[(shown // 2 - 1) % len(MID)], CTA_URL, inline(hero_btn)))
+                         % (MID[(shown // step - 1) % len(MID)], CTA_URL, inline(hero_btn)))
 
     url = BASE + f["url"]
     graph = [{"@type": "Service", "name": f["title"].split(" | ")[0], "provider": {"@id": BASE + "/#organization"},

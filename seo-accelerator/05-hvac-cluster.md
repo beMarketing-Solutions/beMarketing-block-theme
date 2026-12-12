@@ -128,6 +128,93 @@ Related reading: [connecting field service software to your campaigns](/maximize
 2. **Plan and launch (weeks 3 to 6).** Campaigns rebuilt by service line, priority pages written, Local Services Ads profile tightened.
 3. **Tune (weeks 7 to 12).** Budget moves toward what books jobs. You get a plain report every month and a dashboard you can open any day.
 
+**H2:** The HVAC jobs worth marketing, and how each one gets bought
+
+An HVAC company sells at least five different things, and homeowners buy each one differently. One campaign and one landing page cannot cover them.
+
+| Job | How the homeowner shops | What we run for it |
+|---|---|---|
+| No-cool or no-heat repair | On a phone, in a hurry. They call the first company that looks open, close and trusted. | Local Services Ads, Google Maps, call-focused search ads with hours and same-day service up front |
+| System replacement | Two or three quotes over days or weeks. They read reviews and look for financing. | Search campaigns on replacement terms, replacement and financing pages, remarketing, review generation |
+| Maintenance agreements | Almost never searched for. Sold to people who already know you. | Email and text to past customers, tune-up offers in the shoulder months, paid social |
+| Indoor air quality | Researched slowly, often after a service visit. | Service pages that answer the question plainly, follow-up email after a repair |
+| Heat pumps and rebates | Starts with research on cost and incentives. | Pages that explain the options in your utility territory, search ads on rebate and heat pump terms |
+| Light commercial | A property manager is choosing a vendor, not fixing one problem. | Separate commercial pages and campaigns so residential budget is not spent on them |
+
+When we take over an HVAC account, splitting these apart is usually the first job. It is the only way to see what a replacement lead costs against what a repair call costs.
+
+**H2:** A year of HVAC marketing, season by season
+
+| Season | What is happening | Where the budget goes |
+|---|---|---|
+| Late winter | Heating calls taper off and the board opens up. | AC tune-up offers to past customers, replacement campaigns ahead of the rush, website and page work |
+| Spring | The first warm days bring the first failures. | Maintenance agreements, early replacement offers with financing, Local Services Ads budget raised before the first heat wave |
+| Summer | Demand runs past capacity. | Spend moves to the highest-margin calls. Tune-up offers pause. Bids come down on days you are booked out. |
+| Early fall | The slowest stretch of the year. | Furnace tune-ups, replacement offers, email and direct mail to your own list, SEO and content work |
+| Winter | No-heat emergencies. | Emergency heat campaigns, Local Services Ads, generator and indoor air quality offers to existing customers |
+
+The calendar moves with the climate. A Florida plan has a long cooling season and almost no heating peak, so it looks nothing like a Pennsylvania plan.
+
+**H2:** The numbers an HVAC owner should see every month
+
+- **Cost per booked job, by channel.** Not cost per lead. A lead that never made it onto the board cost you money and produced nothing.
+- **Booking rate.** The share of calls that became appointments. When it is low, the problem is usually on the phones, and call recordings show it.
+- **Repair leads against replacement leads.** They are worth very different amounts, so they are counted separately.
+- **Revenue by source.** Available once call tracking and your field service software are connected.
+- **Maintenance agreement sign-ups.** The number that smooths out next year.
+- **Map visibility by town.** Where you show in the top three on Google Maps and where you do not.
+- **Review count and rating.** Against the two or three companies you lose jobs to.
+
+A report that cannot show the first three is measuring activity, not results.
+
+**H2:** What HVAC marketing costs
+
+We publish our ranges. These are management fees for home service companies. Ad spend is separate and you control it.
+
+| Service | Typical range |
+|---|---|
+| Local SEO | $1,000 to $3,000 per month |
+| Google Ads management | $750 to $2,500 per month, ad spend not included |
+| Website design | $5,000 to $15,000+, one time |
+| Google Business Profile setup and optimization | $500 to $1,500, one time |
+| Content and reputation management | $400 to $1,500 per month |
+| Direct mail | $0.60 to $0.75 per piece, varies with volume, printing and postage |
+
+Most home service businesses invest between $1,500 and $10,000+ per month in total. See the full [pricing estimates](/how-we-help/pricing-estimates/).
+
+For HVAC, the two things that move the number most are how many towns you want to be visible in and whether replacements get their own campaigns. We build the budget back from the booked jobs you need and show you the math.
+
+**H2:** Six mistakes we see in HVAC marketing
+
+1. **One campaign for everything.** Repair, replacement and maintenance share a budget, so the cheapest clicks win and replacement leads starve.
+2. **The same spend every month.** Money goes out at the same rate in July, when you cannot take more calls, and in October, when you need them.
+3. **Counting leads instead of booked jobs.** The report looks good and the board is still half empty.
+4. **Local Services Ads left on autopilot.** Job types, hours, budget and lead feedback all need attention every week.
+5. **No page for each service or each town.** One "services" page cannot rank for furnace repair in six different places.
+6. **Ignoring the customer list.** The people most likely to buy a maintenance agreement or a new system are the ones you have already served.
+
+**H2:** How to choose an HVAC marketing agency
+
+Ask these of any agency, including us.
+
+1. **Will replacements and repairs be tracked separately?** If not, you will never know what an install lead costs.
+2. **What happens to my budget when we are booked out?** The answer should be a plan, not a shrug.
+3. **Who owns the ad accounts, the website and the tracking numbers?** You should.
+4. **Can you connect to my field service software?** That is how reporting gets from leads to revenue.
+5. **Can I see results from an HVAC company, with the client named?** Published numbers beat a slide of logos.
+6. **Who will I talk to each month?** A named person, and what they will bring to the conversation.
+
+**H2:** HVAC marketing terms in plain English
+
+- **Cost per booked job.** Total spend on a channel divided by the jobs it put on the board. The number that matters most.
+- **Booking rate.** Out of every ten calls, how many became an appointment.
+- **Local Services Ads.** Google's pay per lead listings at the top of the page, shown with a verification badge.
+- **Google Business Profile.** Your listing on Google Maps. It drives the map results.
+- **Shoulder season.** Spring and fall, when demand drops and maintenance and replacement offers do the work.
+- **Call tracking.** A different phone number for each channel, so every call is tied to where it came from.
+- **Remarketing.** Ads shown to people who already visited your site, useful while a homeowner compares replacement quotes.
+- **Service area page.** A page about one service in one town, written so it can rank there.
+
 **H2:** HVAC marketing FAQs
 
 **How much should an HVAC company spend on marketing?**
@@ -147,6 +234,18 @@ Yes, when your call tracking and field service software are connected. Setting t
 
 **Do you work with Nexstar members?**
 Yes. beMarketing is a Nexstar Network Strategic Partner. [Nexstar members can start here](/lp/nexstar/).
+
+**How do you handle the slow season?**
+We plan for it before it arrives. Tune-up and replacement offers go to your existing customers by email, text and mail, paid campaigns shift toward planned work, and the slow weeks are when page and SEO work gets done.
+
+**Should we run Local Services Ads and Google Ads at the same time?**
+Usually yes. They appear in different places on the same results page and reach people at slightly different moments. We track them separately so you can see what each one costs per booked job.
+
+**How long does HVAC SEO take to show results?**
+Expect several months before steady gains, and longer in a crowded market. Google Business Profile work tends to show sooner than website rankings. Paid channels carry the load while SEO builds.
+
+**What do you need from us to get started?**
+Access to your Google Business Profile, ad accounts, website and call tracking, and a conversation about your service area, your capacity and the jobs you want more of.
 
 **H2:** See where your HVAC marketing is losing jobs
 
