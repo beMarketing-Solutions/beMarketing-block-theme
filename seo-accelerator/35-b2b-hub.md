@@ -4,7 +4,7 @@ Status: STAGED as a locked review copy. Not live.
 
 Brandon, 2026-12-12: go deep on B2B. The clients he named (facilities management, industrial distribution, contract packaging) point at industrial and commercial service companies, not "B2B" in general. The existing silo is /who-we-help/business-services/ (23 pages, generic title, H1 "Digital Marketing Solutions"). URL is kept.
 
-Published proof with numbers: Med-Tex Services (industrial safety training, SEO), CCI Consulting (HR consulting, SEO). None of the five clients Brandon named has a published case study, so none is named here.
+Published proof with numbers: Med-Tex Services (industrial safety training, SEO), CCI Consulting (HR consulting, SEO). Brandon, 2026-12-12: all five clients he named can be named. None has a published case study or result, so they are named without numbers.
 
 Next after approval: three market pages (facilities management, industrial distributors, logistics and packaging) and rewrites of the service pages under this hub.
 
@@ -94,7 +94,7 @@ Calls and forms tracked by channel, and leads followed into your CRM so reportin
 
 [Results section]
 
-We also work with facilities management, industrial distribution and contract packaging companies. [confirm: which of these clients have agreed to be named, and what result can be published for each]
+Our B2B clients also include Shields Facilities Management, Cummins-Wagner (industrial pump and compressor distribution), BMS Logistics (contract packaging and order fulfillment), Addilan Group and Goldstein Financial.
 
 **H2:** The numbers a B2B owner should see every month
 

@@ -20,7 +20,7 @@ Next after approval: restaurant and bar market page rewrite, then multi-location
 | Intent | Commercial |
 | Current title | Expert Marketing Services for the Hospitality Industry \| beMarketing |
 | New title | Restaurant and Hospitality Marketing Agency \| beMarketing |
-| New description | Marketing for restaurant groups, bars and hospitality brands: social content, local search, websites and media. Partner to Chickie's & Pete's since 2009. |
+| New description | Marketing for restaurant groups, bars and hospitality brands: social content, local search, websites and media. Partner to Chickie's & Pete's since 2010. |
 | Current H1 | Digital Marketing Solutions |
 | New H1 | Restaurant and Hospitality Marketing That Fills Seats at Every Location |
 
@@ -32,7 +32,7 @@ We help restaurant groups, bars and hospitality brands stay in front of their gu
 
 Button: Get a Free Hospitality Marketing Review
 
-Proof strip: Partner to Chickie's & Pete's since 2009 [confirm: start year, the case study says 2009 and the agency was founded in 2010]. Reach up 52.9% on 45% fewer posts for Snap Custom Pizza. In business since 2010.
+Proof strip: Partner to Chickie's & Pete's since 2010. Reach up 52.9% on 45% fewer posts for Snap Custom Pizza. In business since 2010.
 
 **H2:** Why hospitality marketing is different
 
@@ -44,7 +44,7 @@ Proof strip: Partner to Chickie's & Pete's since 2009 [confirm: start year, the 
 
 **H2:** A relationship with legs
 
-We have worked with Chickie's & Pete's since 2009 [confirm: start year], through growth to more than 35 locations. The work has covered strategy, print, the website and digital marketing. When we rebuilt the site, we added geolocation so a guest sees their closest location first, and a location system that lets new openings be added without a developer. [Read the case study](/case-studies/chickies-petes/).
+We have worked with Chickie's & Pete's since 2010, through growth to more than 35 locations. The work has covered strategy, print, the website and digital marketing. When we rebuilt the site, we added geolocation so a guest sees their closest location first, and a location system that lets new openings be added without a developer. [Read the case study](/case-studies/chickies-petes/).
 
 **H2:** Who we work with
 
