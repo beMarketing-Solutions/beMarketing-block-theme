@@ -40,6 +40,10 @@ CSS = BASE_CSS + """
 #bem-spoke .bs-jump{display:none}@media(max-width:900px){#bem-spoke .bs-jump{display:block;text-align:center;margin:18px 0 6px}}
 #bem-spoke .bs-strip div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:8px 14px;font-size:14px;font-weight:600;color:#fff}
 #bem-spoke .bs-tablewrap{overflow-x:auto;margin:8px 0 20px}
+#bem-spoke .bs-badges{background:#161616;border-top:1px solid #2c2c2c;padding:24px 20px}
+#bem-spoke .bs-badges .bs-wrap{display:flex;gap:18px 44px;align-items:center;justify-content:center;flex-wrap:wrap}
+#bem-spoke .bs-badges img{height:40px;width:auto;max-width:none;filter:brightness(0) invert(1);opacity:.9;border-radius:0;box-shadow:none}
+@media(max-width:700px){#bem-spoke .bs-badges{padding:18px 16px}#bem-spoke .bs-badges .bs-wrap{gap:14px 26px}#bem-spoke .bs-badges img{height:28px}}
 #bem-spoke table.bs-table{width:100%;border-collapse:collapse;font-size:16px;background:#fff}
 #bem-spoke table.bs-table th{background:#161616;color:#fff;text-align:left;padding:12px 14px;font-weight:700}
 #bem-spoke table.bs-table td{padding:12px 14px;border-bottom:1px solid #e5e7eb}
@@ -429,6 +433,13 @@ SHOTS = {
     ],
 }
 
+UP = "https://bemarketing.com/wp-content/uploads/2026/12/bem-v15-"
+BADGES = [("Nexstar Network Strategic Partner", "nexstar-network-strategic-partner-e0db212d39", 129, 70), ("ServiceTitan", "servicetitan-0c5ccbeb54", 210, 37),
+          ("Google Partner", "google-google-partner-9f77bd3ed9", 160, 60), ("Meta Business Partner", "meta-business-partner-ebf28d7eb5", 124, 70),
+          ("CallRail Agency Partner", "callrail-agency-partner-39606f4de4", 160, 60), ("US Search Awards", "us-search-awards-ebf54f1815", 274, 82),
+          ("Inc. 5000", "inc-5000-471eab77fb", 154, 102)]
+BADGE_KEYS = ("hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
+
 DRAFT = False
 DROPPED = []
 
@@ -601,6 +612,9 @@ def build(page, cfg):
            '<a class="bs-btn bs-jump" href="#bs-form">Get My Free Audit</a><div class="bs-strip">%s</div>' % "".join("<div>%s</div>" % inline(s) for s in strip) if strip else "",
            inline(hero_btn), FORM % svc))
 
+    if where.startswith(BADGE_KEYS):
+        parts.append('<div class="bs-badges"><div class="bs-wrap">%s</div></div>' % "".join(
+            '<img src="%s%s.webp" alt="%s" width="%d" height="%d" loading="lazy">' % (UP, f_, html.escape(n_), w_, h_) for n_, f_, w_, h_ in BADGES))
     if nav:
         links = ["<span>%s</span>" % n if s == slug else '<a href="%s">%s</a>' % (cfg["base"] + (s + "/" if s else ""), n) for s, n in nav]
         parts.append('<div class="bs-nav"><div class="bs-wrap">%s</div></div>' % "".join(links))
