@@ -438,7 +438,7 @@ BADGES = [("Nexstar Network Strategic Partner", "nexstar-network-strategic-partn
           ("Google Partner", "google-google-partner-9f77bd3ed9", 160, 60), ("Meta Business Partner", "meta-business-partner-ebf28d7eb5", 124, 70),
           ("CallRail Agency Partner", "callrail-agency-partner-39606f4de4", 160, 60), ("US Search Awards", "us-search-awards-ebf54f1815", 274, 82),
           ("Inc. 5000", "inc-5000-471eab77fb", 154, 102)]
-BADGE_KEYS = ("hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
+BADGE_KEYS = ("hub-pillar", "hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
 
 DRAFT = False
 DROPPED = []
