@@ -1,0 +1,963 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>bemarketing.com redesign preview</title>
+<meta name="claude:search" content="A clickable preview of a redesigned marketing agency website for home services contractors, with homepage, healthcare, pricing, HVAC and other industries pages. Black and yellow brand bands, program ladder with prices, case study cards, awards and a lead form. Like a staging site or website mockup.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#000;font:16px/1.55 "Work Sans",Calibri,Arial,sans-serif;overflow-x:clip}
+/* beMarketing.com Section 1: hero, healthcare path, built-for block, other industries.
+   Mobile first. Add to Appearance > Customize > Additional CSS or the child theme stylesheet. */
+:root{
+  --be-yellow:#febf3b; --be-black:#000; --be-blue:#007cc4; --be-navy:#00497c;
+  --be-white:#fff; --be-grey:#f2f2f2; --be-grey-dk:#5c5c5c;
+  --be-head:"Casper","Calibri",Arial,sans-serif;
+  --be-body:"Work Sans","Calibri",Arial,sans-serif;
+}
+.be-s1,.be-s1 *{box-sizing:border-box}
+.be-s1 h1,.be-s1 h2,.be-s1 h3{font-family:var(--be-head);line-height:1.08;margin:0 0 .5em}
+.be-s1 p,.be-s1 li{font-family:var(--be-body);line-height:1.55}
+
+/* Hero */
+.be-hero{background:var(--be-black);color:var(--be-white);padding:56px 20px 48px}
+.be-hero__inner{max-width:1120px;margin:0 auto}
+.be-eyebrow{font-family:var(--be-body);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--be-yellow);margin:0 0 14px}
+.be-hero h1{font-size:clamp(2.25rem,9vw,4.5rem);color:var(--be-white);max-width:14ch}
+.be-hero h1 em{font-style:normal;color:var(--be-yellow)}
+.be-hero__sub{font-size:1.1rem;color:#d9d9d9;max-width:38rem;margin:0 0 28px}
+.be-btns{display:flex;flex-direction:column;gap:12px;margin:0 0 20px}
+.be-btn{display:block;text-align:center;font-family:var(--be-body);font-weight:600;font-size:1rem;padding:16px 22px;border-radius:6px;text-decoration:none;min-height:48px}
+.be-btn--primary{background:var(--be-yellow);color:var(--be-black)}
+.be-btn--primary:hover,.be-btn--primary:focus-visible{background:#ffd36e}
+.be-btn--ghost{border:2px solid var(--be-white);color:var(--be-white)}
+.be-btn--ghost:hover,.be-btn--ghost:focus-visible{border-color:var(--be-yellow);color:var(--be-yellow)}
+.be-indep{font-size:.9rem;color:#bdbdbd;margin:0}
+.be-indep strong{color:var(--be-white)}
+@media (min-width:700px){
+  .be-hero{padding:96px 32px 80px}
+  .be-btns{flex-direction:row}
+}
+
+/* Healthcare hero variant: navy lead so the path reads as its own room */
+.be-hero--hc{background:var(--be-navy)}
+.be-hero--hc .be-eyebrow{color:var(--be-yellow)}
+.be-proof{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr;gap:12px}
+.be-proof li{border-left:4px solid var(--be-yellow);padding:6px 0 6px 14px;color:#e6eef5;font-size:.95rem}
+.be-proof b{display:block;font-family:var(--be-head);font-size:1.75rem;color:var(--be-white)}
+@media (min-width:700px){.be-proof{grid-template-columns:repeat(3,1fr)}}
+
+/* Built for */
+.be-fit{background:var(--be-white);color:var(--be-black);padding:56px 20px}
+.be-fit__inner{max-width:1120px;margin:0 auto}
+.be-fit h2{font-size:clamp(1.75rem,6vw,2.75rem)}
+.be-fit__grid{display:grid;grid-template-columns:1fr;gap:14px;margin:24px 0}
+.be-fit__card{background:var(--be-grey);border-top:4px solid var(--be-yellow);padding:20px;border-radius:4px}
+.be-fit__card h3{font-size:1.25rem}
+.be-fit__card p{margin:0;color:var(--be-grey-dk)}
+.be-fit__not{font-size:.95rem;color:var(--be-grey-dk);margin:0 0 18px}
+.be-fit__links{display:flex;flex-wrap:wrap;gap:10px 24px}
+.be-fit__links a{color:var(--be-blue);font-family:var(--be-body);font-weight:600;text-decoration:none;padding:10px 0}
+.be-fit__links a:hover{color:var(--be-navy);text-decoration:underline}
+@media (min-width:700px){.be-fit{padding:88px 32px}.be-fit__grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Other industries list */
+.be-ind{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.be-ind a{display:block;padding:16px 18px;background:var(--be-grey);border-radius:4px;color:var(--be-black);text-decoration:none;font-family:var(--be-body);font-weight:600}
+.be-ind a:hover{background:var(--be-yellow)}
+@media (min-width:700px){.be-ind{grid-template-columns:repeat(3,1fr)}}
+
+/* Core block button mapping (block markup files use wp:button) */
+.be-btns.wp-block-buttons{display:flex;flex-direction:column;gap:12px}
+.be-btns .wp-block-button,.be-btns .wp-block-button__link{width:100%}
+.be-btn--primary .wp-block-button__link,.be-btn--ghost .wp-block-button__link{text-decoration:none;display:block;text-align:center;font-family:var(--be-body);font-weight:600;padding:16px 22px;border-radius:6px;min-height:48px}
+.be-btn--primary .wp-block-button__link{background:var(--be-yellow);color:var(--be-black)}
+.be-btn--ghost .wp-block-button__link{background:transparent;border:2px solid var(--be-white);color:var(--be-white)}
+@media (min-width:700px){.be-btns.wp-block-buttons{flex-direction:row}.be-btns .wp-block-button,.be-btns .wp-block-button__link{width:auto}}
+/* beMarketing.com Section 2: Blueprint program ladder. Requires section-1.css (tokens, buttons). Mobile first. */
+.be-bp{background:var(--be-black);color:var(--be-white);padding:56px 20px}
+.be-bp__inner{max-width:1120px;margin:0 auto}
+.be-bp h2{font-size:clamp(1.75rem,6vw,2.75rem);color:var(--be-white)}
+.be-bp__lead{color:#d9d9d9;max-width:40rem;margin:0 0 28px}
+.be-bp__tiers{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 24px}
+.be-tier{background:#141414;border:1px solid #2b2b2b;border-top:4px solid var(--be-yellow);border-radius:6px;padding:24px 20px;display:flex;flex-direction:column}
+.be-tier h3{font-size:1.5rem;color:var(--be-yellow);margin:0 0 4px}
+.be-tier__for{color:#bdbdbd;font-size:.95rem;margin:0 0 14px}
+.be-tier__price{font-family:var(--be-head);font-size:1.25rem;color:var(--be-white);margin:0 0 16px}
+.be-tier__price small{display:block;font-family:var(--be-body);font-size:.8rem;color:#9a9a9a}
+.be-tier ul{list-style:none;padding:0;margin:0 0 20px;flex:1}
+.be-tier li{position:relative;padding:7px 0 7px 22px;border-bottom:1px solid #242424;font-size:.95rem;color:#e6e6e6}
+.be-tier li:before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;background:var(--be-yellow);border-radius:2px}
+.be-tier li.be-tier__plus{color:var(--be-yellow);font-weight:600;border-bottom:none;padding-left:0}
+.be-tier li.be-tier__plus:before{display:none}
+.be-tier .be-btn{margin-top:auto}
+.be-bp__every{background:var(--be-navy);border-radius:6px;padding:20px;margin:0 0 16px}
+.be-bp__every h3{font-size:1.15rem;color:var(--be-white);margin:0 0 10px}
+.be-bp__every ul{margin:0;padding-left:20px;color:#e6eef5}
+.be-bp__every li{padding:3px 0}
+.be-bp__ppc{border-left:4px solid var(--be-blue);padding:6px 0 6px 16px;margin:0 0 20px;color:#d9d9d9}
+.be-bp__ppc strong{color:var(--be-white)}
+.be-bp__links a{color:var(--be-yellow);font-family:var(--be-body);font-weight:600;text-decoration:none;display:inline-block;padding:10px 0}
+@media (min-width:900px){
+  .be-bp{padding:88px 32px}
+  .be-bp__tiers{grid-template-columns:repeat(3,1fr)}
+}
+/* beMarketing.com Section 3: proof. Requires section-1.css tokens. Mobile first. */
+/* Partner badges inside the hero (above the fold) */
+.be-badges{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.be-badges li{display:flex;align-items:center;gap:8px;border:1px solid #3a3a3a;border-radius:4px;padding:8px 12px;font-family:var(--be-body);font-size:.8rem;font-weight:600;color:var(--be-white);background:#111}
+.be-badges img{height:28px;width:auto;display:block}
+
+/* Stat strip directly under hero */
+.be-stats{background:#111;color:var(--be-white);padding:28px 20px;border-top:1px solid #262626}
+.be-stats ul{max-width:1120px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.be-stats b{display:block;font-family:var(--be-head);font-size:clamp(1.5rem,6vw,2.5rem);color:var(--be-yellow);line-height:1.1}
+.be-stats span{font-family:var(--be-body);font-size:.85rem;color:#bdbdbd}
+@media (min-width:800px){.be-stats ul{grid-template-columns:repeat(4,1fr)}.be-stats{padding:36px 32px}}
+
+/* Section shell */
+.be-sec{padding:56px 20px;background:var(--be-white);color:var(--be-black)}
+.be-sec--grey{background:var(--be-grey)}
+.be-sec--dark{background:var(--be-black);color:var(--be-white)}
+.be-sec__inner{max-width:1120px;margin:0 auto}
+.be-sec h2{font-size:clamp(1.75rem,6vw,2.75rem)}
+.be-sec--dark h2{color:var(--be-white)}
+@media (min-width:800px){.be-sec{padding:88px 32px}}
+
+/* Case studies */
+.be-flag{background:var(--be-black);color:var(--be-white);border-radius:6px;padding:28px 22px;margin:24px 0 16px;border-left:6px solid var(--be-yellow)}
+.be-flag__stat{font-family:var(--be-head);font-size:clamp(2.25rem,10vw,4rem);color:var(--be-yellow);line-height:1;margin:8px 0}
+.be-flag h3{color:var(--be-white);font-size:1.5rem}
+.be-flag p{color:#d9d9d9;margin:0 0 16px}
+.be-cases{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 20px}
+.be-case{background:var(--be-grey);border-radius:6px;padding:22px 20px;display:flex;flex-direction:column}
+.be-tag{display:inline-block;align-self:flex-start;font-family:var(--be-body);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--be-navy);color:var(--be-white);padding:4px 8px;border-radius:3px;margin:0 0 10px}
+.be-case p.be-case__stat{font-family:var(--be-head);font-size:2rem;color:var(--be-black);line-height:1.1;margin:0 0 4px}
+.be-case p{color:var(--be-grey-dk);margin:0 0 12px;font-size:.95rem}
+.be-case a,.be-flag a{margin-top:auto;color:var(--be-blue);font-family:var(--be-body);font-weight:600;text-decoration:none;padding:8px 0}
+.be-flag a{color:var(--be-yellow)}
+.be-policy{border-left:4px solid var(--be-yellow);padding:4px 0 4px 16px;margin:8px 0 0;font-size:1rem;color:var(--be-black)}
+@media (min-width:800px){.be-cases{grid-template-columns:repeat(3,1fr)}.be-flag{padding:40px}}
+
+/* Video testimonials: lite embeds (thumbnail first, iframe on tap) */
+.be-vids{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 12px;margin:24px 0}
+.be-vid{scroll-snap-align:start;margin:0}
+.be-vid__frame{position:relative;aspect-ratio:9/16;max-height:520px;background:#222 center/cover no-repeat;border-radius:6px;overflow:hidden;border:0;width:100%;cursor:pointer;display:block;padding:0}
+.be-vid__frame:after{content:"▶";position:absolute;inset:auto auto 14px 14px;width:48px;height:48px;border-radius:50%;background:var(--be-yellow);color:var(--be-black);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.be-vid__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.be-vid figcaption{font-family:var(--be-body);font-size:.9rem;padding:10px 2px 0;color:#d9d9d9}
+.be-vid figcaption b{display:block;color:var(--be-white)}
+.be-retain{display:flex;flex-direction:column;gap:4px;border-top:1px solid #2b2b2b;padding-top:20px}
+.be-retain b{font-family:var(--be-head);font-size:2.25rem;color:var(--be-yellow)}
+.be-retain span{color:#d9d9d9}
+@media (min-width:800px){.be-vids{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible}}
+
+/* Awards */
+.be-awards{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.be-awards li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:baseline;background:var(--be-white);border-radius:4px;padding:16px 18px}
+.be-awards b{font-family:var(--be-head);font-size:1.1rem}
+.be-awards em{font-style:normal;font-family:var(--be-body);font-weight:700;color:var(--be-navy);text-align:right}
+.be-awards span{grid-column:1/-1;font-size:.9rem;color:var(--be-grey-dk)}
+@media (min-width:800px){.be-awards{grid-template-columns:repeat(3,1fr)}}
+/* beMarketing.com Section 4: conversion path. Requires section-1.css and section-3.css. Mobile first. */
+/* Header phone */
+.be-hdr-phone{display:inline-flex;align-items:center;gap:8px;font-family:var(--be-body);font-weight:700;color:var(--be-yellow);text-decoration:none;padding:12px 8px;min-height:44px}
+.be-hdr-phone:hover{color:var(--be-white)}
+@media (max-width:799px){.be-hdr-phone span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+/* Mobile call bar */
+.be-callbar{position:fixed;left:0;right:0;bottom:0;z-index:999;display:grid;grid-template-columns:1fr 1fr;background:var(--be-black);border-top:1px solid #333;padding-bottom:env(safe-area-inset-bottom)}
+.be-callbar a{display:flex;align-items:center;justify-content:center;min-height:52px;font-family:var(--be-body);font-weight:700;color:var(--be-white);text-decoration:none}
+.be-callbar__cta{background:var(--be-yellow);color:var(--be-black)!important}
+body{padding-bottom:52px}
+@media (min-width:800px){.be-callbar{display:none}body{padding-bottom:0}}
+
+/* Form + booking */
+.be-conv__lead{color:#d9d9d9;max-width:40rem;margin:0 0 24px}
+.be-conv__grid{display:grid;grid-template-columns:1fr;gap:16px}
+.be-conv__card{background:#141414;border:1px solid #2b2b2b;border-radius:6px;padding:22px 20px}
+.be-conv__card h3{color:var(--be-white);font-size:1.25rem}
+.be-conv__card p{color:#bdbdbd}
+.be-conv__card--book{border-top:4px solid var(--be-blue)}
+.be-form{display:grid;gap:14px}
+.be-form label{display:grid;gap:6px;font-family:var(--be-body);font-size:.9rem;font-weight:600;color:var(--be-white)}
+.be-form input,.be-form select,.be-form textarea,.be-conv .gform_wrapper input,.be-conv .gform_wrapper select{font:16px var(--be-body);padding:14px 12px;border-radius:4px;border:1px solid #444;background:#fff;color:#000;min-height:48px;width:100%}
+.be-form__step{font-size:.8rem;margin:0}
+.be-book{width:100%;cursor:pointer;background:transparent}
+.be-book__frame iframe{width:100%;height:640px;border:0;border-radius:4px;background:#fff}
+.be-conv__call{margin:16px 0 0}
+.be-conv__call a{color:var(--be-yellow);font-weight:700}
+@media (min-width:900px){.be-conv__grid{grid-template-columns:3fr 2fr}}
+button.be-btn--primary{border:0;cursor:pointer;width:100%}
+/* beMarketing.com Section 5: guide, founder, GEO strip, trade pages. Requires section-1.css and section-3.css. Mobile first. */
+/* GEO strip near the top of the homepage */
+.be-geo{background:var(--be-blue);color:var(--be-white);padding:18px 20px}
+.be-geo__inner{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.be-geo p{margin:0;font-family:var(--be-body)}
+.be-geo b{font-family:var(--be-head)}
+.be-geo a{color:var(--be-white);font-weight:700;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+@media (min-width:800px){.be-geo__inner{flex-direction:row;align-items:center;justify-content:space-between}}
+
+/* Guide lead magnet */
+.be-guide{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.be-guide__cover{background:var(--be-yellow);color:var(--be-black);border-radius:6px;aspect-ratio:3/4;max-width:220px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--be-head);font-size:1.4rem;line-height:1.1;box-shadow:10px 10px 0 var(--be-navy)}
+.be-guide ul{padding-left:20px;margin:0 0 18px}
+.be-guide li{padding:3px 0}
+.be-guide__form{display:grid;gap:12px}
+.be-guide__form input,.be-guide__form select{font:16px var(--be-body);padding:14px 12px;border:1px solid #bbb;border-radius:4px;min-height:48px;width:100%;background:#fff}
+.be-guide__form button{border:0;cursor:pointer;width:100%}
+.be-guide__fine{font-size:.8rem;color:var(--be-grey-dk);margin:0}
+@media (min-width:800px){.be-guide{grid-template-columns:240px 1fr}.be-guide__form{grid-template-columns:1fr 1fr}.be-guide__form button,.be-guide__fine{grid-column:1/-1}}
+
+/* Founder */
+.be-founder{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.be-founder img{width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:6px;border-bottom:6px solid var(--be-yellow);background:#222}
+.be-founder blockquote{margin:16px 0;padding-left:16px;border-left:4px solid var(--be-yellow);font-size:1.1rem}
+.be-founder__facts{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.be-founder__facts li{background:var(--be-grey);border-radius:3px;padding:6px 10px;font-size:.85rem;font-weight:600}
+@media (min-width:800px){.be-founder{grid-template-columns:320px 1fr;gap:48px}}
+
+:root{--be-head:"Work Sans","Calibri",Arial,sans-serif}
+.be-s1 h1,.be-s1 h2,.be-s1 h3{font-weight:700;letter-spacing:-.01em}
+.pv{margin:0;background:#febf3b;color:#000;font-size:13px;padding:8px 16px;text-align:center}
+.pv b{font-weight:700}
+.hd{position:sticky;top:0;z-index:50;background:#000;color:#fff;border-bottom:1px solid #222}
+.hd__in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:6px 16px;min-height:60px}
+.logo{font-size:1.35rem;font-weight:700;color:#fff;text-decoration:none;margin-right:auto}.logo span{color:#febf3b}
+.nav{display:none;gap:4px}.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:10px}.nav a:hover,.nav a[aria-current]{color:#febf3b}
+.hd__cta{display:none;background:#febf3b;color:#000;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:6px}
+.burger{background:none;border:1px solid #444;color:#fff;border-radius:6px;min-width:44px;min-height:44px;font-size:1.2rem;cursor:pointer}
+.drawer{display:grid;background:#000;border-top:1px solid #222;padding:8px 16px 16px}.drawer a{color:#fff;text-decoration:none;font-weight:600;padding:12px 0;border-bottom:1px solid #1d1d1d}
+.drawer[hidden]{display:none}
+@media(min-width:1000px){.nav,.hd__cta{display:flex}.burger,.drawer{display:none!important}}
+mark.todo{background:#fff3c4;color:#7a4b00;border:1px dashed #c98a00;border-radius:3px;padding:0 4px;font-size:.85em;font-weight:600;font-family:"Work Sans",sans-serif;line-height:1.4}
+.series__head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
+.series__head h2{margin:0}.series__tag{margin:6px 0 0;color:inherit;opacity:.8}
+.series__btn{font-weight:700;color:#007cc4;text-decoration:none;padding:10px 0}.be-sec--dark .series__btn{color:#febf3b}
+.eps{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.ep{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+.ep__thumb{position:relative;aspect-ratio:16/9;border-radius:6px;background:linear-gradient(135deg,#00497c,#007cc4)}.be-sec--dark .ep__thumb{background:linear-gradient(135deg,#3a2a00,#febf3b)}
+.ep__thumb:after{content:"▶";position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:#febf3b;color:#000;display:flex;align-items:center;justify-content:center}
+.ep__len{position:absolute;right:8px;bottom:8px;background:#000;color:#fff;font-size:.75rem;padding:2px 6px;border-radius:3px}
+.ep b{font-size:1rem;line-height:1.3}.ep__go{font-size:.85rem;font-weight:600;color:#007cc4}.be-sec--dark .ep__go{color:#febf3b}
+.series__more{display:flex;flex-wrap:wrap;gap:6px 20px;margin:16px 0 0}.series__more a{color:#007cc4;font-weight:600;text-decoration:none;padding:6px 0}
+@media(min-width:800px){.eps{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}}
+.be-vid__frame{background:linear-gradient(160deg,#1a1a1a,#00497c)}
+.plist{list-style:none;padding:0;margin:20px 0;display:grid;gap:8px}.plist li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;background:#fff;border-radius:4px;padding:14px 16px}.plist b{color:#00497c}
+.ft{background:#000;color:#bdbdbd;padding:40px 16px 96px}.ft__in{max-width:1240px;margin:0 auto;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.ft h4{color:#fff;margin:0 0 8px}.ft a{display:block;color:#fff;text-decoration:none;padding:6px 0}.ft p{margin:8px 0}
+.toast{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);background:#00497c;color:#fff;padding:12px 16px;border-radius:6px;font-weight:600;z-index:1000;max-width:90vw}
+.be-hdr-phone span{position:static;width:auto;height:auto;clip:auto}
+@media(max-width:999px){.be-hdr-phone span{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.headshot{width:100%;max-width:320px;aspect-ratio:1;border-radius:6px;border-bottom:6px solid #febf3b;background:#1a1a1a;color:#bdbdbd;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:600}.headshot small{font-weight:400;color:#8a8a8a}</style></head><body>
+<p class="pv"><b>Preview.</b> Not the live site. Dashed yellow tags are the items still open.</p>
+<header class="hd"><div class="hd__in"><a class="logo" href="#home">be<span>Marketing</span></a><nav class="nav" aria-label="Main"><a href="#hvac">Home Services</a><a href="#healthcare">Healthcare</a><a href="#pricing">Pricing</a><a href="https://bemarketing.com/case-studies/">Our Work</a><a href="#about">About</a><a href="#other-industries">Other industries</a></nav>
+<a class="be-hdr-phone" href="tel:+14846144066" aria-label="Call 484-614-4066"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>484-614-4066</span></a>
+<a class="hd__cta" href="#get-started">Get my plan</a><button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu">☰</button></div>
+<nav class="drawer" id="drawer" hidden aria-label="Mobile"><a href="#hvac">Home Services</a><a href="#healthcare">Healthcare</a><a href="#pricing">Pricing</a><a href="https://bemarketing.com/case-studies/">Our Work</a><a href="#about">About</a><a href="#other-industries">Other industries</a><a href="https://bemarketing.com/web-tickets/">Clients: Submit a Web Ticket</a></nav></header>
+<main class="view" id="v-home" data-view="home" hidden>
+
+<div class="wp-block-group be-s1 be-hero">
+<div class="wp-block-group be-hero__inner">
+<p class="be-eyebrow">Home services marketing · Since 2010</p>
+
+
+
+<h1 class="wp-block-heading">More booked jobs. <em>Tracked to the dollar.</em></h1>
+
+
+
+<p class="be-hero__sub">For independent HVAC, plumbing, roofing, electrical and garage door companies. We track every call and form, connect it to your CRM and report cost per booked job. Not clicks.</p>
+
+
+
+<div class="wp-block-buttons be-btns">
+<div class="wp-block-button be-btn--primary"><a class="wp-block-button__link wp-element-button" href="#get-started">Get my fix-first plan</a></div>
+
+
+
+<div class="wp-block-button be-btn--ghost"><a class="wp-block-button__link wp-element-button" href="#healthcare">Healthcare practices</a></div>
+</div>
+
+
+
+<ul class="be-badges" aria-label="Partner credentials">
+  <li>Nexstar Network Strategic Partner</li>
+  <li>ServiceTitan Marketing Partner</li>
+</ul>
+
+
+
+<p class="be-indep"><strong>Owner-led since 2010.</strong> Not private equity backed.</p>
+</div>
+</div>
+
+
+
+
+
+
+
+<section class="be-s1 be-stats" aria-label="beMarketing by the numbers">
+  <ul>
+    <li><b>16</b><span>years in business, since 2010</span></li>
+    <li><b>100+</b><span>active clients</span></li>
+    <li><b>69,000+</b><span>tracked conversions for one roofing client, 2015 to 2025</span></li>
+    <li><b><mark class="todo" title="Still open">Needs: Google rating</mark>★</b><span>on Google, <mark class="todo" title="Still open">Needs: review count</mark> reviews</span></li>
+  </ul>
+</section>
+
+
+
+<section class="be-s1 be-geo" aria-label="AI search">
+  <div class="be-geo__inner">
+    <p><b>Homeowners are asking ChatGPT who to call.</b> AI search optimization is built into every Blueprint program.</p>
+    <a href="https://bemarketing.com/who-we-help/home-services/services/ai-search/" data-ext>See what AI says about you →</a>
+  </div>
+</section>
+<div class="wp-block-group be-s1 be-fit">
+<div class="wp-block-group be-fit__inner">
+<p class="be-eyebrow">Who we're built for</p>
+
+
+
+<h2 class="wp-block-heading">Built for the independent contractor.</h2>
+
+
+
+<div class="wp-block-group be-fit__grid">
+<div class="wp-block-group be-fit__card">
+<h3 class="wp-block-heading">Independent and owner-run</h3>
+
+
+<p>You make the calls. We report to you, not a holding company.</p>
+</div>
+
+
+
+<div class="wp-block-group be-fit__card">
+<h3 class="wp-block-heading">$2M to $30M in revenue</h3>
+
+
+<p>Enough trucks that idle time costs real money. Small enough that the owner still reads the report.</p>
+</div>
+
+
+
+<div class="wp-block-group be-fit__card">
+<h3 class="wp-block-heading">Residential focus</h3>
+
+
+<p>Homeowners calling for service, repair and replacement. That's the call we know how to fill.</p>
+</div>
+</div>
+
+
+
+<p class="be-fit__not">Not a fit if you want the cheapest clicks, or you don't want to know which jobs your marketing actually booked.</p>
+
+
+
+<p class="be-fit__links"><a href="#healthcare">Run a healthcare practice? Start here →</a> <a href="#other-industries">Other industries →</a></p>
+</div>
+</div>
+
+
+
+<div data-anchor="blueprint" class="wp-block-group be-s1 be-bp">
+<div class="wp-block-group be-bp__inner">
+<p class="be-eyebrow">The Blueprint program</p>
+
+
+
+<h2 class="wp-block-heading">Three programs. Pick where you start.</h2>
+
+
+
+<p class="be-bp__lead">Every Blueprint program gets you found on Google, keeps your site and profiles working, and shows you what it booked. You move up when you're ready to grow faster.</p>
+
+
+
+<div class="be-bp__tiers">
+  <div class="be-tier">
+    <h3>Essential</h3>
+    <p class="be-tier__for">Get found locally and stop missing calls.</p>
+    <p class="be-tier__price">Starting at $2,750/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li>Regular strategy calls</li>
+      <li>Local SEO: keyword plan, 5 content pieces a month, site fixes, directory listings</li>
+      <li>Website management: monthly edits and updates</li>
+      <li>Google Local Services Ads managed, every lead rated</li>
+      <li>Google Business Profile: weekly posts, review replies, Q&amp;A</li>
+      <li>Reporting and analysis</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Essential</a>
+  </div>
+  <div class="be-tier">
+    <h3>Deluxe</h3>
+    <p class="be-tier__for">Own your market and stay in front of past customers.</p>
+    <p class="be-tier__price">Starting at $4,000/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Essential, plus:</li>
+      <li>Weekly strategy calls</li>
+      <li>Local+ SEO: link building, 10 posts a month, wider keyword plan</li>
+      <li>Social media posting on your channels</li>
+      <li>Email to your customer list, 2 a month</li>
+      <li>A dedicated team on your account</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Deluxe</a>
+  </div>
+  <div class="be-tier">
+    <h3>Premium</h3>
+    <p class="be-tier__for">Become the name homeowners know before they need you.</p>
+    <p class="be-tier__price">Starting at $6,500/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Deluxe, plus:</li>
+      <li>Bigger email program, 4 a month</li>
+      <li>A larger team led by a director</li>
+      <li>Branding and printed sales collateral</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Premium</a>
+  </div>
+</div>
+<div class="be-bp__every">
+  <h3>Comes with every program</h3>
+  <ul>
+    <li>Call tracking on every number, so you know which calls marketing drove</li>
+    <li>A live reporting dashboard you can check any time</li>
+    <li>A 3-month start, then month to month with 30 days' notice</li>
+  </ul>
+</div>
+<p class="be-bp__ppc"><strong>Add paid search to any program.</strong> Google Ads and Microsoft Ads for one flat monthly fee, $1,500/mo. Not a percentage of your ad spend. We don't earn more when you spend more.</p>
+<p class="be-bp__links"><a href="#pricing">See all pricing →</a></p>
+</div>
+</div>
+
+
+
+<section class="be-s1 be-sec" aria-labelledby="be-results-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow" style="color:#00497c">Results</p>
+    <h2 id="be-results-h">Real contractors. Real numbers.</h2>
+
+    <article class="be-flag">
+      <span class="be-tag" style="background:#febf3b;color:#000">Tracked calls</span>
+      <p class="be-flag__stat">6,129</p>
+      <h3>Bachman's Roofing. Tracked calls, January to July 2025.</h3>
+      <p>A client for 14+ years. Ten years of SEO and paid search took them to 900+ ranked non-branded keywords, 127 on page one, and 69,000+ tracked conversions from 2015 to 2025. Tracked calls went from 4,684 in all of 2024 to 6,129 in the first seven months of 2025.</p>
+      <a href="https://bemarketing.com/case-studies/bachmans-roofing-digital-growth/" data-ext>Read the full story →</a>
+    </article>
+
+    <div class="be-cases">
+      <article class="be-case">
+        <span class="be-tag">Attributed revenue</span>
+        <p class="be-case__stat">$56,292</p>
+        <p>Frank's AC, HVAC. Revenue attributed to managed Local Services Ads on $1,787 in ad spend, April to June 2026.</p>
+        <a href="https://bemarketing.com/case-studies/franks-ac-case-study/" data-ext>Inside the Frank's AC story →</a>
+      </article>
+      <article class="be-case">
+        <span class="be-tag">Cost per lead</span>
+        <p class="be-case__stat">$20.25</p>
+        <p>GasTec, propane. Cost per ad lead on a winter paid search campaign, <mark class="todo" title="Still open">Needs: GasTec campaign dates</mark>.</p>
+        <a href="https://bemarketing.com/case-studies/gastec-case-study/" data-ext>See the GasTec case study →</a>
+      </article>
+      <article class="be-case">
+        <span class="be-tag">Analytics goals</span>
+        <p class="be-case__stat">3 → 30</p>
+        <p>Hello Pediatrics, telehealth. Analytics goal completions after rewriting care pages, July 2023 vs the prior period.</p>
+        <a href="https://bemarketing.com/case-studies/hello-pediatrics/" data-ext>Inside the Hello Pediatrics story →</a>
+      </article>
+    </div>
+
+    <p class="be-policy"><strong>How we report results:</strong> we report what your marketing booked, not just what it clicked. When your CRM shows booked jobs and revenue, that's the number you get. When a result is leads or calls, we label it that way. Every result here names the client, the channel and the dates.</p>
+    <p class="be-fit__links"><a href="https://bemarketing.com/case-studies/" data-ext>Explore all case studies →</a></p>
+  </div>
+</section>
+
+
+
+
+<section class="be-s1 be-sec be-sec--dark" aria-labelledby="be-vids-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">From the owners</p>
+    <h2 id="be-vids-h">Hear it from the people who sign the checks.</h2>
+    <div class="be-vids">
+      <figure class="be-vid"><span class="be-vid__frame" role="img" aria-label="Pullman Plumbing video, link still needed"></span><figcaption><b>Pullman Plumbing</b>Plumbing</figcaption></figure>
+      <figure class="be-vid"><a class="be-vid__frame" href="https://www.youtube.com/watch?v=iQBdQ5L77W8" aria-label="Play Rutter Roofing on the beLine"></a><figcaption><b>Rutter Roofing</b>Roofing, on the beLine</figcaption></figure>
+      <figure class="be-vid"><a class="be-vid__frame" href="https://www.youtube.com/watch?v=hfii-yfjV6s" aria-label="Play KJ Doors on the beLine"></a><figcaption><b>KJ Doors</b>Garage doors, on the beLine</figcaption></figure>
+      <figure class="be-vid"><a class="be-vid__frame" href="https://www.youtube.com/watch?v=MmDUCgiADqo" aria-label="Play Porter Family Exteriors on the beLine"></a><figcaption><b>Porter Family Exteriors</b>Exteriors, on the beLine</figcaption></figure>
+    </div>
+    <p class="be-retain"><b>14+ years</b><span>Bachman's Roofing has been a client for 14+ years. Good work keeps people.</span></p>
+  </div>
+</section>
+
+
+
+
+
+<section class="be-s1 be-sec be-sec--grey" aria-labelledby="be-awards-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow" style="color:#00497c">Recognition</p>
+    <h2 id="be-awards-h">Work that wins. Growth that gets noticed.</h2>
+    <ul class="be-awards">
+      <li><b>US Search Awards</b><em>2× winner</em><span>Best Integrated Campaign with Connor Plumbing, 2026. Best Use of Search, Gaming, 2024.</span></li>
+      <li><b>Inc. 5000</b><em>3× honoree</em><span>2019, 2020, 2022</span></li>
+      <li><b>Philadelphia 100</b><em>10× honoree</em><span>2016 to 2025</span></li>
+      <li><b>Philly Fast 50</b><em>5× honoree</em><span>Four times by 2024, again in 2025</span></li>
+      <li><b>Web Excellence Awards</b><em>3× winner</em><span>2023: Essig, AvantBio, GasTec</span></li>
+      <li><b>MUSE Creative Awards</b><em>Gold + Silver</em><span>Silver in 2024 for the Bachman's Roofing website. Gold and Silver in 2025.</span></li>
+    </ul>
+    <p class="be-fit__links"><a href="https://bemarketing.com/awards/" data-ext>See every award →</a></p>
+  </div>
+</section>
+
+
+<section class="be-s1 be-sec" aria-labelledby="be-founder-h">
+  <div class="be-sec__inner be-founder">
+    <div class="headshot" role="img" aria-label="Brandon Rost, founder of beMarketing">Brandon headshot<br><small>brandon-new.png on the live site</small></div>
+    <div>
+      <p class="be-eyebrow" style="color:#00497c">Founder-led since 2010</p>
+      <h2 id="be-founder-h">Built by an owner, for owners.</h2>
+      <p>Brandon Rost started beMarketing in 2010 in Plymouth Meeting, PA. He still runs it. Not private equity backed, no exit clock. He speaks to contractor groups about what's actually working in home services marketing.</p>
+      <p class="be-fit__links"><a href="#about">Meet Brandon →</a></p>
+    </div>
+  </div>
+</section>
+<section class="be-s1 be-sec  series"><div class="be-sec__inner">
+<div class="series__head"><div><p class="be-eyebrow" style="color:#00497c">The beLine Podcast</p><h2>The beLine</h2><p class="series__tag">Owners on what actually grew the business.</p></div><a class="series__btn" href="https://bemarketing.com/beline-podcast/">All episodes</a></div>
+<div class="eps"><a class="ep" href="https://www.youtube.com/watch?v=iQBdQ5L77W8"><span class="ep__thumb"><span class="ep__len">Full episode</span></span><b>The 1% Mindset (ft. Rutter Roofing)</b><span class="ep__go">Watch on YouTube ↗</span></a><a class="ep" href="https://www.youtube.com/watch?v=hfii-yfjV6s"><span class="ep__thumb"><span class="ep__len">29:45</span></span><b>Rebranding and Scaling a 40-Year Trades Business (ft. KJ Doors)</b><span class="ep__go">Watch on YouTube ↗</span></a><a class="ep" href="https://www.youtube.com/watch?v=MmDUCgiADqo"><span class="ep__thumb"><span class="ep__len">32:04</span></span><b>The Truth About Customer Lifetime Value (ft. Porter Family Exteriors)</b><span class="ep__go">Watch on YouTube ↗</span></a></div><p class="series__more"><a href="https://www.youtube.com/watch?v=131xGpaIVYA">Turn Dormant Leads Into Booked Appointments With AI (ft. Hatch)</a><a href="https://www.youtube.com/watch?v=OZ6RQkf1TjM">The Secret to Trust in Healthcare Marketing (ft. Sobriety Solutions)</a><a href="https://www.youtube.com/playlist?list=PLBPTbPgkVGD_Kxu6liPPG7Sn6x1KgxxEs">All episodes on YouTube ↗</a></p></div></section><section class="be-s1 be-sec be-sec--dark series"><div class="be-sec__inner">
+<div class="series__head"><div><p class="be-eyebrow">Fresh from the Hive</p><h2>Hot Honey</h2><p class="series__tag">Big marketing conversations. A little extra heat.</p></div><a class="series__btn" href="https://www.youtube.com/channel/UCuW-PoxSLBwv8GovcJkfacw/videos">Visit our YouTube channel</a></div>
+<div class="eps"><a class="ep" href="https://www.youtube.com/watch?v=siwm-Ew2vIw"><span class="ep__thumb"><span class="ep__len">36:10</span></span><b>Surviving The Spiciest Sauce Ever | Hot Honey Ep. 6</b><span class="ep__go">Watch on YouTube ↗</span></a><a class="ep" href="https://www.youtube.com/watch?v=SyuCIj680OY"><span class="ep__thumb"><span class="ep__len">23:01</span></span><b>Can Sales Survive Without Marketing? | Hot Honey Ep. 5</b><span class="ep__go">Watch on YouTube ↗</span></a><a class="ep" href="https://www.youtube.com/watch?v=EzXIwuPOgQk"><span class="ep__thumb"><span class="ep__len">21:27</span></span><b>How to Reach Your Marketing Audience While Eating Spicy Tenders</b><span class="ep__go">Watch on YouTube ↗</span></a></div></div></section>
+<section class="be-s1 be-sec be-sec--grey" data-anchor="guide" aria-labelledby="be-guide-h">
+  <div class="be-sec__inner be-guide">
+    <div class="be-guide__cover" aria-hidden="true">AI Search Cheat Sheet for Home Services</div>
+    <div>
+      <p class="be-eyebrow" style="color:#00497c">Free cheat sheet</p>
+      <h2 id="be-guide-h">Get named when homeowners ask AI who to call.</h2>
+      <p>Our AI Search Cheat Sheet for Home Services. For HVAC, plumbing, roofing, electrical and garage door owners who want to show up in ChatGPT, Gemini and Google AI Overviews.</p>
+      <form class="be-guide__form" onsubmit="return false" aria-label="Layout reference">
+        <label class="screen-reader-text" for="g-name">First name</label><input id="g-name" type="text" placeholder="First name" autocomplete="given-name" required>
+        <label class="screen-reader-text" for="g-email">Work email</label><input id="g-email" type="email" placeholder="Work email" autocomplete="email" required>
+        <label class="screen-reader-text" for="g-trade">Your trade</label>
+        <select id="g-trade" required><option value="">Your trade</option><option>HVAC</option><option>Plumbing</option><option>Roofing</option><option>Electrical</option><option>Garage doors</option><option>Other home services</option></select>
+        <button class="be-btn be-btn--primary" type="submit">Send me the cheat sheet</button>
+        <p class="be-guide__fine">We'll email it right away. No spam.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="be-s1 be-sec be-sec--dark be-conv" data-anchor="get-started" aria-labelledby="be-conv-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">Your fix-first plan</p>
+    <h2 id="be-conv-h">Find out what to fix first.</h2>
+    <p class="be-conv__lead">We look at how homeowners find you, where calls drop off, and what to fix first. You get a short plan with the evidence behind it. No obligation.</p>
+    <div class="be-conv__grid">
+      <div class="be-conv__card">
+        <h3>Send us the details</h3>
+        
+        <form class="be-form" onsubmit="return false" aria-label="Layout reference">
+          <label>Name<input type="text" autocomplete="name" required></label>
+          <label>Company name<input type="text" autocomplete="organization" required></label>
+          <label>Phone<input type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Email<input type="email" autocomplete="email" required></label>
+          <button class="be-btn be-btn--primary" type="submit">Next: 5 quick questions</button>
+          <p class="be-form__step">Step 1 of 2. Next: trade, revenue, trucks, CRM and ad spend.</p>
+        </form>
+      </div>
+      <div class="be-conv__card be-conv__card--book">
+        <h3>Or book a call now</h3>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
+        <div class="be-book__frame" hidden></div>
+        <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main><main class="view" id="v-healthcare" data-view="healthcare" hidden>
+
+<div class="wp-block-group be-s1 be-hero be-hero--hc">
+<div class="wp-block-group be-hero__inner">
+<p class="be-eyebrow">Healthcare marketing · Since 2010</p>
+
+
+
+<h1 class="wp-block-heading">More new patients. <em>Reported by location.</em></h1>
+
+
+
+<p class="be-hero__sub">For medical, dental and behavioral health practices. Search, ads, websites and creative planned together, tracked call by call, and reported by office and service line.</p>
+
+
+
+<div class="wp-block-buttons be-btns">
+<div class="wp-block-button be-btn--primary"><a class="wp-block-button__link wp-element-button" href="#get-started">Get my free practice review</a></div>
+
+
+
+<div class="wp-block-button be-btn--ghost"><a class="wp-block-button__link wp-element-button" href="#results">See healthcare results</a></div>
+</div>
+
+
+
+<ul class="be-proof">
+  <li><b>4,078</b>patient conversions for Z Urology across five clinics in 11 months</li>
+  <li><b>$7.36</b>cost per lead on that same program</li>
+  <li><b>10 → 19 to 25</b>weekly referrals for Guide to Wellness, about $53 per lead</li>
+</ul>
+</div>
+</div>
+
+
+<section class="be-s1 be-sec be-sec--grey" data-anchor="results"><div class="be-sec__inner"><p class="be-eyebrow" style="color:#00497c">Results</p><h2>Healthcare marketing results</h2><div class="be-cases">
+<article class="be-case"><span class="be-tag">Patient conversions</span><p class="be-case__stat">4,078</p><p>Z Urology. Five clinics, about 50 condition-specific ad groups, 11 months, $7.36 cost per lead.</p><a href="https://bemarketing.com/case-studies/z-urology-scaling-paid-search-for-multi-location-urology-clinics/" data-ext>Read the case study →</a></article>
+<article class="be-case"><span class="be-tag">Weekly referrals</span><p class="be-case__stat">10 → 19 to 25</p><p>Guide to Wellness. Behavioral health referrals at about $53 per lead.</p><a href="https://bemarketing.com/case-studies/guide-to-wellness-casestudy-2/" data-ext>Read the case study →</a></article>
+<article class="be-case"><span class="be-tag">Leads</span><p class="be-case__stat">1,096</p><p>A multi-location orthodontic practice. Meta ads built for calls and forms, about $51.33 per lead.</p><a href="https://bemarketing.com/case-studies/scaling-patient-volume-for-a-premier-orthodontic-practice/" data-ext>Read the case study →</a></article>
+</div><p class="be-policy"><strong>How we report results:</strong> we report what your marketing booked, not just what it clicked. When a result is leads or calls, we label it that way.</p></div></section>
+
+<section class="be-s1 be-sec be-sec--dark be-conv" data-anchor="get-started" aria-labelledby="be-conv-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">Your fix-first plan</p>
+    <h2 id="be-conv-h">Find out what to fix first.</h2>
+    <p class="be-conv__lead">We look at how homeowners find you, where calls drop off, and what to fix first. You get a short plan with the evidence behind it. No obligation.</p>
+    <div class="be-conv__grid">
+      <div class="be-conv__card">
+        <h3>Send us the details</h3>
+        
+        <form class="be-form" onsubmit="return false" aria-label="Layout reference">
+          <label>Name<input type="text" autocomplete="name" required></label>
+          <label>Company name<input type="text" autocomplete="organization" required></label>
+          <label>Phone<input type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Email<input type="email" autocomplete="email" required></label>
+          <button class="be-btn be-btn--primary" type="submit">Next: 5 quick questions</button>
+          <p class="be-form__step">Step 1 of 2. Next: trade, revenue, trucks, CRM and ad spend.</p>
+        </form>
+      </div>
+      <div class="be-conv__card be-conv__card--book">
+        <h3>Or book a call now</h3>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
+        <div class="be-book__frame" hidden></div>
+        <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main><main class="view" id="v-pricing" data-view="pricing" hidden>
+
+<div data-anchor="blueprint" class="wp-block-group be-s1 be-bp">
+<div class="wp-block-group be-bp__inner">
+<p class="be-eyebrow">The Blueprint program</p>
+
+
+
+<h2 class="wp-block-heading">Three programs. Pick where you start.</h2>
+
+
+
+<p class="be-bp__lead">Every Blueprint program gets you found on Google, keeps your site and profiles working, and shows you what it booked. You move up when you're ready to grow faster.</p>
+
+
+
+<div class="be-bp__tiers">
+  <div class="be-tier">
+    <h3>Essential</h3>
+    <p class="be-tier__for">Get found locally and stop missing calls.</p>
+    <p class="be-tier__price">Starting at $2,750/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li>Regular strategy calls</li>
+      <li>Local SEO: keyword plan, 5 content pieces a month, site fixes, directory listings</li>
+      <li>Website management: monthly edits and updates</li>
+      <li>Google Local Services Ads managed, every lead rated</li>
+      <li>Google Business Profile: weekly posts, review replies, Q&amp;A</li>
+      <li>Reporting and analysis</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Essential</a>
+  </div>
+  <div class="be-tier">
+    <h3>Deluxe</h3>
+    <p class="be-tier__for">Own your market and stay in front of past customers.</p>
+    <p class="be-tier__price">Starting at $4,000/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Essential, plus:</li>
+      <li>Weekly strategy calls</li>
+      <li>Local+ SEO: link building, 10 posts a month, wider keyword plan</li>
+      <li>Social media posting on your channels</li>
+      <li>Email to your customer list, 2 a month</li>
+      <li>A dedicated team on your account</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Deluxe</a>
+  </div>
+  <div class="be-tier">
+    <h3>Premium</h3>
+    <p class="be-tier__for">Become the name homeowners know before they need you.</p>
+    <p class="be-tier__price">Starting at $6,500/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Deluxe, plus:</li>
+      <li>Bigger email program, 4 a month</li>
+      <li>A larger team led by a director</li>
+      <li>Branding and printed sales collateral</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Premium</a>
+  </div>
+</div>
+<div class="be-bp__every">
+  <h3>Comes with every program</h3>
+  <ul>
+    <li>Call tracking on every number, so you know which calls marketing drove</li>
+    <li>A live reporting dashboard you can check any time</li>
+    <li>A 3-month start, then month to month with 30 days' notice</li>
+  </ul>
+</div>
+<p class="be-bp__ppc"><strong>Add paid search to any program.</strong> Google Ads and Microsoft Ads for one flat monthly fee, $1,500/mo. Not a percentage of your ad spend. We don't earn more when you spend more.</p>
+<p class="be-bp__links"><a href="#pricing">See all pricing →</a></p>
+</div>
+</div>
+
+<section class="be-s1 be-sec be-sec--grey"><div class="be-sec__inner"><p class="be-eyebrow" style="color:#00497c">Pricing</p><h2>What home services marketing costs.</h2><ul class="plist"><li><span>Blueprint Essential</span><b>$2,750/mo</b></li><li><span>Blueprint Deluxe</span><b>$4,000/mo</b></li><li><span>Blueprint Premium</span><b>$6,500/mo</b></li><li><span>Paid Search (Google Ads + Microsoft Ads)</span><b>$1,500/mo flat, ad spend separate</b></li><li><span>Local SEO</span><b>$1,000 to $3,000/mo</b></li><li><span>Google Business Profile</span><b>$500 setup, then $500/mo</b></li><li><span>Website design</span><b>$5,000 to $15,000+, one time</b></li><li><span>Direct mail</span><b>$0.60 to $0.75 per piece</b></li></ul><p style="font-size:.9rem;color:#5c5c5c">Ad spend is never included. You control it.</p></div></section>
+
+<section class="be-s1 be-sec be-sec--dark be-conv" data-anchor="get-started" aria-labelledby="be-conv-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">Your fix-first plan</p>
+    <h2 id="be-conv-h">Find out what to fix first.</h2>
+    <p class="be-conv__lead">We look at how homeowners find you, where calls drop off, and what to fix first. You get a short plan with the evidence behind it. No obligation.</p>
+    <div class="be-conv__grid">
+      <div class="be-conv__card">
+        <h3>Send us the details</h3>
+        
+        <form class="be-form" onsubmit="return false" aria-label="Layout reference">
+          <label>Name<input type="text" autocomplete="name" required></label>
+          <label>Company name<input type="text" autocomplete="organization" required></label>
+          <label>Phone<input type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Email<input type="email" autocomplete="email" required></label>
+          <button class="be-btn be-btn--primary" type="submit">Next: 5 quick questions</button>
+          <p class="be-form__step">Step 1 of 2. Next: trade, revenue, trucks, CRM and ad spend.</p>
+        </form>
+      </div>
+      <div class="be-conv__card be-conv__card--book">
+        <h3>Or book a call now</h3>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
+        <div class="be-book__frame" hidden></div>
+        <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main><main class="view" id="v-hvac" data-view="hvac" hidden>
+<section class="be-s1 be-hero">
+  <div class="be-hero__inner">
+    <p class="be-eyebrow">HVAC marketing</p>
+    <h1>Fill the schedule. <em>Not just the inbox.</em></h1>
+    <p class="be-hero__sub">Marketing for independent HVAC companies that keeps techs busy past the heat wave and the first cold snap, with every replacement lead tracked to the job.</p>
+    <div class="be-btns">
+      <a class="be-btn be-btn--primary" href="#get-started">Get my fix-first plan</a>
+      <a class="be-btn be-btn--ghost" href="#blueprint">See the programs</a>
+    </div>
+    <ul class="be-badges" aria-label="Partner credentials">
+      <li>Nexstar Network Strategic Partner</li>
+      <li>ServiceTitan Marketing Partner</li>
+    </ul>
+  </div>
+</section>
+<section class="be-s1 be-sec be-sec--grey" aria-label="HVAC result">
+  <div class="be-sec__inner">
+    <article class="be-flag" style="margin:0">
+      <span class="be-tag" style="background:#febf3b;color:#000">Attributed revenue</span>
+      <p class="be-flag__stat">$56,292</p>
+      <h3>Frank's AC, April to June 2026</h3>
+      <p>Revenue attributed to managed Local Services Ads on $1,787 in ad spend.</p>
+      <a href="https://bemarketing.com/case-studies/franks-ac-case-study/" data-ext>Read the full story →</a>
+    </article>
+  </div>
+</section>
+
+
+
+<div data-anchor="blueprint" class="wp-block-group be-s1 be-bp">
+<div class="wp-block-group be-bp__inner">
+<p class="be-eyebrow">The Blueprint program</p>
+
+
+
+<h2 class="wp-block-heading">Three programs. Pick where you start.</h2>
+
+
+
+<p class="be-bp__lead">Every Blueprint program gets you found on Google, keeps your site and profiles working, and shows you what it booked. You move up when you're ready to grow faster.</p>
+
+
+
+<div class="be-bp__tiers">
+  <div class="be-tier">
+    <h3>Essential</h3>
+    <p class="be-tier__for">Get found locally and stop missing calls.</p>
+    <p class="be-tier__price">Starting at $2,750/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li>Regular strategy calls</li>
+      <li>Local SEO: keyword plan, 5 content pieces a month, site fixes, directory listings</li>
+      <li>Website management: monthly edits and updates</li>
+      <li>Google Local Services Ads managed, every lead rated</li>
+      <li>Google Business Profile: weekly posts, review replies, Q&amp;A</li>
+      <li>Reporting and analysis</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Essential</a>
+  </div>
+  <div class="be-tier">
+    <h3>Deluxe</h3>
+    <p class="be-tier__for">Own your market and stay in front of past customers.</p>
+    <p class="be-tier__price">Starting at $4,000/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Essential, plus:</li>
+      <li>Weekly strategy calls</li>
+      <li>Local+ SEO: link building, 10 posts a month, wider keyword plan</li>
+      <li>Social media posting on your channels</li>
+      <li>Email to your customer list, 2 a month</li>
+      <li>A dedicated team on your account</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Deluxe</a>
+  </div>
+  <div class="be-tier">
+    <h3>Premium</h3>
+    <p class="be-tier__for">Become the name homeowners know before they need you.</p>
+    <p class="be-tier__price">Starting at $6,500/mo<small>Ad spend separate. You control it.</small></p>
+    <ul>
+      <li class="be-tier__plus">Everything in Deluxe, plus:</li>
+      <li>Bigger email program, 4 a month</li>
+      <li>A larger team led by a director</li>
+      <li>Branding and printed sales collateral</li>
+    </ul>
+    <a class="be-btn be-btn--primary" href="#get-started">Start with Premium</a>
+  </div>
+</div>
+<div class="be-bp__every">
+  <h3>Comes with every program</h3>
+  <ul>
+    <li>Call tracking on every number, so you know which calls marketing drove</li>
+    <li>A live reporting dashboard you can check any time</li>
+    <li>A 3-month start, then month to month with 30 days' notice</li>
+  </ul>
+</div>
+<p class="be-bp__ppc"><strong>Add paid search to any program.</strong> Google Ads and Microsoft Ads for one flat monthly fee, $1,500/mo. Not a percentage of your ad spend. We don't earn more when you spend more.</p>
+<p class="be-bp__links"><a href="#pricing">See all pricing →</a></p>
+</div>
+</div>
+
+<section class="be-s1 be-sec"><div class="be-sec__inner"><h2>HVAC marketing is a capacity problem as much as a lead problem.</h2>
+<p style="max-width:42rem">The rest of the live HVAC page stays as it is: what we manage, results with names and numbers, how we tie HVAC marketing to revenue, the first 90 days, and FAQs. More HVAC results already on that page:</p>
+<div class="be-cases"><article class="be-case"><span class="be-tag">Leads</span><p class="be-case__stat">512</p><p>Advanced Comfort Specialists. Leads from Google Ads and Local Services Ads.</p><a href="https://bemarketing.com/case-studies/advancedcomfortspecialists/" data-ext>Read the case study →</a></article>
+<article class="be-case"><span class="be-tag">Page conversions</span><p class="be-case__stat">14 → 140</p><p>Unique Indoor Comfort. Cooling service page conversions, July year over year.</p><a href="https://bemarketing.com/case-studies/unique-indoor-comfort/" data-ext>Read the case study →</a></article>
+<article class="be-case"><span class="be-tag">Organic lead actions</span><p class="be-case__stat">182</p><p>PCG Mechanical. Organic lead actions in 2025, Google Business Profile calls up 12% year over year.</p><a href="https://bemarketing.com/case-studies/pcg-mechanical/" data-ext>Read the case study →</a></article></div></div></section>
+
+<section class="be-s1 be-sec be-sec--dark be-conv" data-anchor="get-started" aria-labelledby="be-conv-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">Your fix-first plan</p>
+    <h2 id="be-conv-h">Find out what to fix first.</h2>
+    <p class="be-conv__lead">We look at how homeowners find you, where calls drop off, and what to fix first. You get a short plan with the evidence behind it. No obligation.</p>
+    <div class="be-conv__grid">
+      <div class="be-conv__card">
+        <h3>Send us the details</h3>
+        
+        <form class="be-form" onsubmit="return false" aria-label="Layout reference">
+          <label>Name<input type="text" autocomplete="name" required></label>
+          <label>Company name<input type="text" autocomplete="organization" required></label>
+          <label>Phone<input type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Email<input type="email" autocomplete="email" required></label>
+          <button class="be-btn be-btn--primary" type="submit">Next: 5 quick questions</button>
+          <p class="be-form__step">Step 1 of 2. Next: trade, revenue, trucks, CRM and ad spend.</p>
+        </form>
+      </div>
+      <div class="be-conv__card be-conv__card--book">
+        <h3>Or book a call now</h3>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
+        <div class="be-book__frame" hidden></div>
+        <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main><main class="view" id="v-other-industries" data-view="other-industries" hidden>
+
+<div class="wp-block-group be-s1 be-fit">
+<div class="wp-block-group be-fit__inner">
+<h1 class="wp-block-heading">Other industries we work with</h1>
+
+
+
+<p>Most of our work is home services and healthcare. We also run marketing for a few other industries, with the same team and the same reporting.</p>
+
+
+
+<ul class="be-ind">
+  <li><a href="https://bemarketing.com/who-we-help/business-services/" data-ext>Business services</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/hospitality/" data-ext>Hospitality</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/retail/" data-ext>Retail</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/auto/" data-ext>Automotive</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/education/" data-ext>Education</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/financial-institutions/" data-ext>Financial institutions</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/franchises/" data-ext>Franchises</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/legal/" data-ext>Legal</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/nonprofit/" data-ext>Nonprofit</a></li>
+  <li><a href="https://bemarketing.com/who-we-help/real-estate/" data-ext>Real estate</a></li>
+</ul>
+
+
+
+<p class="be-fit__links"><a href="https://bemarketing.com/who-we-help/home-services/" data-ext>Home services →</a> <a href="#healthcare">Healthcare →</a> <a href="https://bemarketing.com/contact/" data-ext>Talk to us about your business →</a></p>
+</div>
+</div>
+
+</main><main class="view" id="v-about" data-view="about" hidden>
+<section class="be-s1 be-sec" data-anchor="founder" aria-labelledby="be-fabout-h">
+  <div class="be-sec__inner be-founder">
+    <div class="headshot" role="img" aria-label="Brandon Rost, founder of beMarketing">Brandon headshot<br><small>brandon-new.png on the live site</small></div>
+    <div>
+      <p class="be-eyebrow" style="color:#00497c">Meet the founder</p>
+      <h2 id="be-fabout-h">Brandon Rost</h2>
+      <ul class="be-founder__facts">
+        <li>Founder, 2010</li>
+        <li>Plymouth Meeting, PA</li>
+        <li>Speaker</li>
+      </ul>
+      <p>Brandon started beMarketing in 2010 as a one-man social media shop. Websites came in 2011. Today the agency is a full team doing search, web, media and creative, and most of that work is for home services companies and healthcare practices.</p>
+      <p>He's kept it independent on purpose. beMarketing is owner-led and not private equity backed, so decisions get made for clients, not for a fund.</p>
+      <p>Brandon speaks to contractor and business groups about marketing that books jobs.</p>
+      <blockquote>"Every dollar you give us should be traceable to a call, a job or a lesson. If it isn't, that's on us to fix."</blockquote>
+      <p class="be-fit__links"><a href="https://bemarketing.com/beline-podcast/" data-ext>Listen to the beLine →</a> <a href="https://bemarketing.com/meet-our-team/" data-ext>Meet the team →</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="ft"><div class="ft__in"><div><b class="logo">be<span>Marketing</span></b><p>1000 Germantown Pike, Suite G-2<br>Plymouth Meeting, PA 19462</p><p>(484) 261-1149</p></div>
+<div><h4>Who we help</h4><a href="#hvac">Home services</a><a href="#healthcare">Healthcare</a><a href="#other-industries">Other industries</a></div>
+<div><h4>Company</h4><a href="#about">About</a><a href="#pricing">Pricing</a><a href="https://bemarketing.com/case-studies/">Case studies</a><a href="https://bemarketing.com/web-tickets/">Submit a Web Ticket</a></div></div></footer>
+<nav class="be-callbar" aria-label="Quick contact"><a href="tel:+14846144066">Call 484-614-4066</a><a href="#get-started" class="be-callbar__cta">Get my plan</a></nav>
+<script>{
+const views=[...document.querySelectorAll('.view')];const names=views.map(v=>v.dataset.view);
+const drawer=document.getElementById('drawer'),burger=document.getElementById('burger');
+const anchors={'get-started':'get-started',blueprint:'blueprint',guide:'guide',results:'results',founder:'founder'};
+let cur='home';
+function show(n){cur=n;views.forEach(v=>v.hidden=v.dataset.view!==n);document.querySelectorAll('.nav a,.drawer a').forEach(a=>{a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+n)});window.scrollTo(0,0);}
+function jump(a){const v=document.getElementById('v-'+cur);let el=v.querySelector('[data-anchor="'+a+'"]');if(!el&&a==='get-started'){show('home');el=document.querySelector('#v-home [data-anchor="get-started"]');}if(!el&&a==='blueprint'){show('pricing');el=document.querySelector('#v-pricing [data-anchor="blueprint"]');}if(el)el.scrollIntoView({behavior:'smooth'});}
+function route(){const h=location.hash.slice(1);if(names.includes(h))show(h);else if(!h)show('home');}
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+ if(h.startsWith('#')&&anchors[h.slice(1)]){e.preventDefault();jump(h.slice(1));drawer.hidden=true;return;}
+ if(h.startsWith('#')){drawer.hidden=true;burger.setAttribute('aria-expanded','false');}
+ if(h.startsWith('tel:')){e.preventDefault();toast('Calls 484-614-4066 on the live site.');}});
+burger.addEventListener('click',()=>{drawer.hidden=!drawer.hidden;burger.setAttribute('aria-expanded',String(!drawer.hidden));});
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600);}
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();toast('Preview only. On the live site this goes to step 2 of the form.');}));
+document.querySelectorAll('.be-book').forEach(b=>b.addEventListener('click',()=>toast('The HighLevel calendar loads here on the live site.')));
+window.addEventListener('hashchange',route);route();
+}</script></body></html>
