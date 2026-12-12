@@ -1,0 +1,45 @@
+hvac-pillar: build note: Three named testimonials
+hvac-pillar: **Nexstar Network Strategic Partner** and **ServiceTitan Marketing Partner**. [confirm wording]
+hvac-pillar FAQ 'Are we locked into a long contract?': [confirm actual terms and write the answer plainly]
+hvac-pillar: FAQ with no confirmed answer: Are we locked into a long contract?
+hvac-seo: flag removed, numbers are from the published case study: [confirm reporting period before publishing]
+hvac-google-ads: flag removed, numbers are from the published case study: [confirm reporting period]
+hvac-google-ads FAQ 'Who owns the ad account?': [confirm policy. Recommended answer: you do.]
+hvac-google-ads: FAQ with no confirmed answer: Who owns the ad account?
+hvac-website-design: [confirm platform and ownership terms]
+hvac-website-design: card with nothing left: Built on WordPress, yours to keep
+hvac-website-design: Call tracking, online scheduling, chat and your field service software. [confirm list of supported tools]
+hvac-website-design: card with nothing left: Integrations
+hvac-website-design: Redirects, metadata and tracking carried over and tested before the switch. One client told us: "They've continued to work with me to monitor our SEO after the 
+hvac-website-design: card with nothing left: Launch without losing rankings
+hvac-website-design: [Two or three HVAC site examples with screenshots, links and one line each on what changed.] Link to [website examples](/website-examples/).
+hvac-website-design FAQ 'How long does an HVAC website take?': [confirm typical timeline]
+hvac-website-design: FAQ with no confirmed answer: How long does an HVAC website take?
+build instruction: Schema: Service + FAQPage. VideoObject for the Pullman testimonial.
+plumbing-pillar proof strip: ServiceTitan Marketing Partner [confirm wording]
+plumbing-pillar: flag removed, numbers are from the published case study: [confirm period]
+plumbing-pillar: [confirm: one more named plumbing quote]
+plumbing-pillar: build note: Embed the Pullman Plumbing video testimonial from Diane, 24 seconds, already on /lp/nexstar/.
+plumbing-pillar: whole section empty: What plumbing clients say
+plumbing-google-ads FAQ 'Who owns the account?': [confirm policy]
+plumbing-google-ads: FAQ with no confirmed answer: Who owns the account?
+build instruction: Schema: Service + FAQPage.
+roofing-pillar: Neighborhood mailers around a finished job, billboards and radio that make your name familiar before the estimate. For Bachman's Roofing we design the billboard
+roofing-pillar: card with nothing left: Direct mail, outdoor and radio
+roofing-pillar FAQ 'Do you handle storm and insurance work?': We build the campaigns and pages. [confirm any limits on how insurance claims work is advertised]
+roofing-pillar: FAQ with no confirmed answer: Do you handle storm and insurance work?
+roofing-google-ads FAQ 'Who owns the account?': [confirm policy]
+roofing-google-ads: FAQ with no confirmed answer: Who owns the account?
+roofing-website-design: [Screenshots: Bachman's Roofing, Glick's Exteriors, Porter Family Exteriors, Rutter Roofing. confirm which are approved to show and that beMarketing built each]
+roofing-website-design FAQ 'How long does it take?': [confirm typical timeline]
+roofing-website-design: FAQ with no confirmed answer: How long does it take?
+roofing-website-design FAQ 'Do we own the site?': [confirm ownership terms]
+roofing-website-design: FAQ with no confirmed answer: Do we own the site?
+build instruction: Schema: Service + FAQPage.
+electrical-pillar: [confirm: one named electrical client quote]
+electrical-pillar FAQ 'Do you work outside Pennsylvania?': Yes. [confirm: Raynor Services location. The live HVAC page lists it as NJ]
+electrical-pillar: FAQ with no confirmed answer: Do you work outside Pennsylvania?
+electrical-google-ads FAQ 'Who owns the account?': [confirm policy]
+electrical-google-ads: FAQ with no confirmed answer: Who owns the account?
+build instruction: Schema: Service + FAQPage.
+build instruction: Schema: Service + FAQPage.
