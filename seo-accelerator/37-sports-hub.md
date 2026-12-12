@@ -1,6 +1,6 @@
 # 37. Sports hub
 
-Status: STAGED as a locked review copy on a NEW draft URL. Not live.
+Status: LIVE 2026-12-12 (Brandon approved).
 
 Brandon, 2026-12-12: build sports, drawing on his 76ers background and the youth organizations beMarketing works with. A larger sports account may sign soon; it is not mentioned anywhere here.
 

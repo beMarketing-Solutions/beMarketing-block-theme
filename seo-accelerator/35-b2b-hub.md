@@ -1,6 +1,6 @@
 # 35. B2B hub
 
-Status: STAGED as a locked review copy. Not live.
+Status: LIVE 2026-12-12 (Brandon approved).
 
 Brandon, 2026-12-12: go deep on B2B. The clients he named (facilities management, industrial distribution, contract packaging) point at industrial and commercial service companies, not "B2B" in general. The existing silo is /who-we-help/business-services/ (23 pages, generic title, H1 "Digital Marketing Solutions"). URL is kept.
 
@@ -94,7 +94,7 @@ Calls and forms tracked by channel, and leads followed into your CRM so reportin
 
 [Results section]
 
-Our B2B clients also include Shields Facilities Management, Cummins-Wagner (industrial pump and compressor distribution), BMS Logistics (contract packaging and order fulfillment), Addilan Group and Goldstein Financial.
+Our B2B clients include Shields Facilities Management, Cummins-Wagner (industrial pump and compressor distribution), BMS Logistics (contract packaging and order fulfillment), Addilan Group and Goldstein Financial.
 
 **H2:** The numbers a B2B owner should see every month
 
@@ -126,7 +126,7 @@ Our B2B clients also include Shields Facilities Management, Cummins-Wagner (indu
 Expect several months for steady gains. Low-volume, specific terms often move sooner than broad ones, because few competitors have written a page for them.
 
 **Do you work with our CRM?**
-Yes. We track calls and forms by channel and pass leads into your CRM, so reporting can follow a lead to an opportunity and a won job. [confirm: CRMs to name]
+Yes. We track calls and forms by channel and pass leads into your CRM, so reporting can follow a lead to an opportunity and a won job.
 
 **Should a B2B company advertise on LinkedIn or Google?**
 Usually both, for different jobs. Search ads reach someone looking right now. LinkedIn reaches the rest of the buying group by title and company. We report them separately.

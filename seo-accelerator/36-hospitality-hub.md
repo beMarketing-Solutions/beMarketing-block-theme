@@ -1,6 +1,6 @@
 # 36. Hospitality hub
 
-Status: STAGED as a locked review copy. Not live.
+Status: LIVE 2026-12-12 (Brandon approved).
 
 Brandon, 2026-12-12: go deep on hospitality, anchored by Chickie's and Pete's. Existing silo: /who-we-help/hospitality/ (27 pages, H1 "Digital Marketing Solutions"). URL is kept.
 
