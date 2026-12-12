@@ -1,0 +1,25 @@
+<!-- Lead magnet. LAUNCH VERSION: the existing AI Search Cheat Sheet for Home Services (already on /resources/ under /downloads/).
+     When the 2027 Home Service Marketing Guide is written, swap the cover, heading, body and PDF; the layout stays. Homepage: above the final call to action, below beLine / Hot Honey.
+     Also top of /resources/ (replacing the audit form there) and as a sidebar block on blog posts.
+     The <form> is a LAYOUT REFERENCE: build it in Gravity Forms (fields below) so delivery and list tagging run off the form. -->
+<section class="be-s1 be-sec be-sec--grey" id="guide" aria-labelledby="be-guide-h">
+  <div class="be-sec__inner be-guide">
+    <div class="be-guide__cover" aria-hidden="true">AI Search Cheat Sheet for Home Services</div>
+    <div>
+      <p class="be-eyebrow" style="color:#00497c">Free cheat sheet</p>
+      <h2 id="be-guide-h">Get named when homeowners ask AI who to call.</h2>
+      <p>Our AI Search Cheat Sheet for Home Services. For HVAC, plumbing, roofing, electrical and garage door owners who want to show up in ChatGPT, Gemini and Google AI Overviews.</p>
+      <form class="be-guide__form" onsubmit="return false" aria-label="Layout reference">
+        <label class="screen-reader-text" for="g-name">First name</label><input id="g-name" type="text" placeholder="First name" autocomplete="given-name" required>
+        <label class="screen-reader-text" for="g-email">Work email</label><input id="g-email" type="email" placeholder="Work email" autocomplete="email" required>
+        <label class="screen-reader-text" for="g-trade">Your trade</label>
+        <select id="g-trade" required><option value="">Your trade</option><option>HVAC</option><option>Plumbing</option><option>Roofing</option><option>Electrical</option><option>Garage doors</option><option>Other home services</option></select>
+        <button class="be-btn be-btn--primary" type="submit">Send me the cheat sheet</button>
+        <p class="be-guide__fine">We'll email it right away. No spam.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- Gravity Forms build: First name (req), Email (req), Trade (drop down, req), hidden source_page.
+     Notification to the submitter with the cheat sheet link (the existing /downloads/ file on /resources/). No list feed yet; entries stay in Gravity Forms with {Trade} so they can be exported later.
+     Confirmation: page with the download link and the Section 4 booking block ("Want us to apply it to your business? Book a call."). -->

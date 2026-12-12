@@ -1,0 +1,43 @@
+<!-- Homepage final CTA and /free-marketing-audit/ main block. Form on the left, booking on the right (stacked on a phone, form first).
+     The <form> below is a LAYOUT REFERENCE only: build the real form in Gravity Forms per form-spec.md and drop its block/shortcode where marked. -->
+<!-- wp:html -->
+<section class="be-s1 be-sec be-sec--dark be-conv" id="get-started" aria-labelledby="be-conv-h">
+  <div class="be-sec__inner">
+    <p class="be-eyebrow">Your fix-first plan</p>
+    <h2 id="be-conv-h">Find out what to fix first.</h2>
+    <p class="be-conv__lead">We look at how homeowners find you, where calls drop off, and what to fix first. You get a short plan with the evidence behind it. No obligation.</p>
+    <div class="be-conv__grid">
+      <div class="be-conv__card">
+        <h3>Send us the details</h3>
+        <!-- GRAVITY FORM GOES HERE: [gravityform id="{EXISTING_FORM_ID}" title="false" ajax="true"] (the builder uses the ID of the form already on /free-marketing-audit/) -->
+        <form class="be-form" onsubmit="return false" aria-label="Layout reference">
+          <label>Name<input type="text" autocomplete="name" required></label>
+          <label>Company name<input type="text" autocomplete="organization" required></label>
+          <label>Phone<input type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Email<input type="email" autocomplete="email" required></label>
+          <button class="be-btn be-btn--primary" type="submit">Next: 5 quick questions</button>
+          <p class="be-form__step">Step 1 of 2. Next: trade, revenue, trucks, CRM and ad spend.</p>
+        </form>
+      </div>
+      <div class="be-conv__card be-conv__card--book">
+        <h3>Or book a call now</h3>
+        <p>Pick a time that works. 20 minutes with our team.</p>
+        <button class="be-btn be-btn--ghost be-book" type="button" data-src="{HIGHLEVEL_CALENDAR_EMBED_URL}">Show open times</button>
+        <div class="be-book__frame" hidden></div>
+        <p class="be-conv__call">Rather talk now? <a href="tel:+14846144066">484-614-4066</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /wp:html -->
+<script>
+/* Booking calendar loads on tap so the page stays fast on a phone. */
+document.querySelectorAll('.be-book').forEach(function(b){
+  b.addEventListener('click',function(){
+    var src=b.getAttribute('data-src'), f=b.nextElementSibling;
+    if(!src||src.indexOf('{')===0){return;}
+    f.innerHTML='<iframe src="'+src+'" title="Book a call with beMarketing" loading="lazy"></iframe>';
+    f.hidden=false; b.hidden=true;
+  },{once:true});
+});
+</script>

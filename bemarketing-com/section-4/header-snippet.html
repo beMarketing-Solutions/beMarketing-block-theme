@@ -1,0 +1,21 @@
+<!-- HEADER CHANGES
+1. Menu (Appearance > Menus, primary menu), in this order:
+   Home Services (existing dropdown, trades) | Healthcare | Services (existing "How We Help" dropdown) | Pricing | Our Work | About | Clients
+   Clients dropdown:
+     - Submit a Web Ticket  -> /web-tickets/
+2. Remove the "Submit a Web Ticket" header button. The footer link stays.
+3. Header CTA button: rename "Let's Go" to "Get my plan" -> /free-marketing-audit/
+4. Add the phone link below to the header, left of the CTA button (theme header widget, or a Custom HTML block in the header template part).
+5. Add the mobile call bar (bottom of this file) to the footer template part. It only shows under 800px.
+Phone appears in 3 places in these files; to change it, search and replace 4846144066 and 484-614-4066. -->
+
+<a class="be-hdr-phone" href="tel:+14846144066" aria-label="Call beMarketing at 484-614-4066">
+  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+  <span>484-614-4066</span>
+</a>
+
+<!-- Mobile call bar -->
+<nav class="be-callbar" aria-label="Quick contact">
+  <a href="tel:+14846144066">Call 484-614-4066</a>
+  <a href="/free-marketing-audit/" class="be-callbar__cta">Get my plan</a>
+</nav>

@@ -1,0 +1,67 @@
+/* beMarketing.com Section 1: hero, healthcare path, built-for block, other industries.
+   Mobile first. Add to Appearance > Customize > Additional CSS or the child theme stylesheet. */
+:root{
+  --be-yellow:#febf3b; --be-black:#000; --be-blue:#007cc4; --be-navy:#00497c;
+  --be-white:#fff; --be-grey:#f2f2f2; --be-grey-dk:#5c5c5c;
+  --be-head:"Casper","Calibri",Arial,sans-serif;
+  --be-body:"Work Sans","Calibri",Arial,sans-serif;
+}
+.be-s1,.be-s1 *{box-sizing:border-box}
+.be-s1 h1,.be-s1 h2,.be-s1 h3{font-family:var(--be-head);line-height:1.08;margin:0 0 .5em}
+.be-s1 p,.be-s1 li{font-family:var(--be-body);line-height:1.55}
+
+/* Hero */
+.be-hero{background:var(--be-black);color:var(--be-white);padding:56px 20px 48px}
+.be-hero__inner{max-width:1120px;margin:0 auto}
+.be-eyebrow{font-family:var(--be-body);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--be-yellow);margin:0 0 14px}
+.be-hero h1{font-size:clamp(2.25rem,9vw,4.5rem);color:var(--be-white);max-width:14ch}
+.be-hero h1 em{font-style:normal;color:var(--be-yellow)}
+.be-hero__sub{font-size:1.1rem;color:#d9d9d9;max-width:38rem;margin:0 0 28px}
+.be-btns{display:flex;flex-direction:column;gap:12px;margin:0 0 20px}
+.be-btn{display:block;text-align:center;font-family:var(--be-body);font-weight:600;font-size:1rem;padding:16px 22px;border-radius:6px;text-decoration:none;min-height:48px}
+.be-btn--primary{background:var(--be-yellow);color:var(--be-black)}
+.be-btn--primary:hover,.be-btn--primary:focus-visible{background:#ffd36e}
+.be-btn--ghost{border:2px solid var(--be-white);color:var(--be-white)}
+.be-btn--ghost:hover,.be-btn--ghost:focus-visible{border-color:var(--be-yellow);color:var(--be-yellow)}
+.be-indep{font-size:.9rem;color:#bdbdbd;margin:0}
+.be-indep strong{color:var(--be-white)}
+@media (min-width:700px){
+  .be-hero{padding:96px 32px 80px}
+  .be-btns{flex-direction:row}
+}
+
+/* Healthcare hero variant: navy lead so the path reads as its own room */
+.be-hero--hc{background:var(--be-navy)}
+.be-hero--hc .be-eyebrow{color:var(--be-yellow)}
+.be-proof{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr;gap:12px}
+.be-proof li{border-left:4px solid var(--be-yellow);padding:6px 0 6px 14px;color:#e6eef5;font-size:.95rem}
+.be-proof b{display:block;font-family:var(--be-head);font-size:1.75rem;color:var(--be-white)}
+@media (min-width:700px){.be-proof{grid-template-columns:repeat(3,1fr)}}
+
+/* Built for */
+.be-fit{background:var(--be-white);color:var(--be-black);padding:56px 20px}
+.be-fit__inner{max-width:1120px;margin:0 auto}
+.be-fit h2{font-size:clamp(1.75rem,6vw,2.75rem)}
+.be-fit__grid{display:grid;grid-template-columns:1fr;gap:14px;margin:24px 0}
+.be-fit__card{background:var(--be-grey);border-top:4px solid var(--be-yellow);padding:20px;border-radius:4px}
+.be-fit__card h3{font-size:1.25rem}
+.be-fit__card p{margin:0;color:var(--be-grey-dk)}
+.be-fit__not{font-size:.95rem;color:var(--be-grey-dk);margin:0 0 18px}
+.be-fit__links{display:flex;flex-wrap:wrap;gap:10px 24px}
+.be-fit__links a{color:var(--be-blue);font-family:var(--be-body);font-weight:600;text-decoration:none;padding:10px 0}
+.be-fit__links a:hover{color:var(--be-navy);text-decoration:underline}
+@media (min-width:700px){.be-fit{padding:88px 32px}.be-fit__grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Other industries list */
+.be-ind{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.be-ind a{display:block;padding:16px 18px;background:var(--be-grey);border-radius:4px;color:var(--be-black);text-decoration:none;font-family:var(--be-body);font-weight:600}
+.be-ind a:hover{background:var(--be-yellow)}
+@media (min-width:700px){.be-ind{grid-template-columns:repeat(3,1fr)}}
+
+/* Core block button mapping (block markup files use wp:button) */
+.be-btns.wp-block-buttons{display:flex;flex-direction:column;gap:12px}
+.be-btns .wp-block-button,.be-btns .wp-block-button__link{width:100%}
+.be-btn--primary .wp-block-button__link,.be-btn--ghost .wp-block-button__link{text-decoration:none;display:block;text-align:center;font-family:var(--be-body);font-weight:600;padding:16px 22px;border-radius:6px;min-height:48px}
+.be-btn--primary .wp-block-button__link{background:var(--be-yellow);color:var(--be-black)}
+.be-btn--ghost .wp-block-button__link{background:transparent;border:2px solid var(--be-white);color:var(--be-white)}
+@media (min-width:700px){.be-btns.wp-block-buttons{flex-direction:row}.be-btns .wp-block-button,.be-btns .wp-block-button__link{width:auto}}

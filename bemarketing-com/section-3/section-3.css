@@ -1,0 +1,57 @@
+/* beMarketing.com Section 3: proof. Requires section-1.css tokens. Mobile first. */
+/* Partner badges inside the hero (above the fold) */
+.be-badges{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.be-badges li{display:flex;align-items:center;gap:8px;border:1px solid #3a3a3a;border-radius:4px;padding:8px 12px;font-family:var(--be-body);font-size:.8rem;font-weight:600;color:var(--be-white);background:#111}
+.be-badges img{height:28px;width:auto;display:block}
+
+/* Stat strip directly under hero */
+.be-stats{background:#111;color:var(--be-white);padding:28px 20px;border-top:1px solid #262626}
+.be-stats ul{max-width:1120px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.be-stats b{display:block;font-family:var(--be-head);font-size:clamp(1.5rem,6vw,2.5rem);color:var(--be-yellow);line-height:1.1}
+.be-stats span{font-family:var(--be-body);font-size:.85rem;color:#bdbdbd}
+@media (min-width:800px){.be-stats ul{grid-template-columns:repeat(4,1fr)}.be-stats{padding:36px 32px}}
+
+/* Section shell */
+.be-sec{padding:56px 20px;background:var(--be-white);color:var(--be-black)}
+.be-sec--grey{background:var(--be-grey)}
+.be-sec--dark{background:var(--be-black);color:var(--be-white)}
+.be-sec__inner{max-width:1120px;margin:0 auto}
+.be-sec h2{font-size:clamp(1.75rem,6vw,2.75rem)}
+.be-sec--dark h2{color:var(--be-white)}
+@media (min-width:800px){.be-sec{padding:88px 32px}}
+
+/* Case studies */
+.be-flag{background:var(--be-black);color:var(--be-white);border-radius:6px;padding:28px 22px;margin:24px 0 16px;border-left:6px solid var(--be-yellow)}
+.be-flag__stat{font-family:var(--be-head);font-size:clamp(2.25rem,10vw,4rem);color:var(--be-yellow);line-height:1;margin:8px 0}
+.be-flag h3{color:var(--be-white);font-size:1.5rem}
+.be-flag p{color:#d9d9d9;margin:0 0 16px}
+.be-cases{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 20px}
+.be-case{background:var(--be-grey);border-radius:6px;padding:22px 20px;display:flex;flex-direction:column}
+.be-tag{display:inline-block;align-self:flex-start;font-family:var(--be-body);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--be-navy);color:var(--be-white);padding:4px 8px;border-radius:3px;margin:0 0 10px}
+.be-case p.be-case__stat{font-family:var(--be-head);font-size:2rem;color:var(--be-black);line-height:1.1;margin:0 0 4px}
+.be-case p{color:var(--be-grey-dk);margin:0 0 12px;font-size:.95rem}
+.be-case a,.be-flag a{margin-top:auto;color:var(--be-blue);font-family:var(--be-body);font-weight:600;text-decoration:none;padding:8px 0}
+.be-flag a{color:var(--be-yellow)}
+.be-policy{border-left:4px solid var(--be-yellow);padding:4px 0 4px 16px;margin:8px 0 0;font-size:1rem;color:var(--be-black)}
+@media (min-width:800px){.be-cases{grid-template-columns:repeat(3,1fr)}.be-flag{padding:40px}}
+
+/* Video testimonials: lite embeds (thumbnail first, iframe on tap) */
+.be-vids{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 12px;margin:24px 0}
+.be-vid{scroll-snap-align:start;margin:0}
+.be-vid__frame{position:relative;aspect-ratio:9/16;max-height:520px;background:#222 center/cover no-repeat;border-radius:6px;overflow:hidden;border:0;width:100%;cursor:pointer;display:block;padding:0}
+.be-vid__frame:after{content:"▶";position:absolute;inset:auto auto 14px 14px;width:48px;height:48px;border-radius:50%;background:var(--be-yellow);color:var(--be-black);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.be-vid__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.be-vid figcaption{font-family:var(--be-body);font-size:.9rem;padding:10px 2px 0;color:#d9d9d9}
+.be-vid figcaption b{display:block;color:var(--be-white)}
+.be-retain{display:flex;flex-direction:column;gap:4px;border-top:1px solid #2b2b2b;padding-top:20px}
+.be-retain b{font-family:var(--be-head);font-size:2.25rem;color:var(--be-yellow)}
+.be-retain span{color:#d9d9d9}
+@media (min-width:800px){.be-vids{grid-auto-flow:row;grid-template-columns:repeat(5,1fr);overflow:visible}}
+
+/* Awards */
+.be-awards{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.be-awards li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:baseline;background:var(--be-white);border-radius:4px;padding:16px 18px}
+.be-awards b{font-family:var(--be-head);font-size:1.1rem}
+.be-awards em{font-style:normal;font-family:var(--be-body);font-weight:700;color:var(--be-navy);text-align:right}
+.be-awards span{grid-column:1/-1;font-size:.9rem;color:var(--be-grey-dk)}
+@media (min-width:800px){.be-awards{grid-template-columns:repeat(3,1fr)}}
