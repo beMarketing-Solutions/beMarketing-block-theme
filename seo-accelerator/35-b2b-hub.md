@@ -42,13 +42,13 @@ Proof strip: Organic search leads up 599% for Med-Tex Services. US Search Awards
 
 **H2:** Who we work with
 
-**H3:** Facilities management and maintenance
+**H3:** [Facilities management and maintenance](/who-we-help/business-services/markets/facilities-management/)
 Multi-site facility service companies selling to retailers, restaurant groups and property owners. Buyers want coverage maps, response times, technology and references in one place.
 
-**H3:** Industrial distributors and manufacturers' reps
+**H3:** [Industrial distributors and manufacturers' reps](/who-we-help/business-services/markets/industrial-distributors/)
 Companies that sell and service equipment by territory. Buyers search by product, brand and application, so every line you carry needs to be findable.
 
-**H3:** Logistics, packaging and fulfillment
+**H3:** [Logistics, packaging and fulfillment](/who-we-help/business-services/markets/logistics-packaging/)
 Contract packagers, fulfillment and third-party logistics providers. Buyers compare capabilities, certifications and capacity before they ever make contact.
 
 **H3:** Safety, training and compliance services

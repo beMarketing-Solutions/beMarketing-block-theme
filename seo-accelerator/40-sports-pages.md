@@ -1,6 +1,6 @@
 # 40. Sports pages
 
-Status: STAGED as locked review copies. Not live.
+Status: LIVE 2026-12-13 (Brandon approved).
 
 Brandon, 2026-12-13: build the pages under the new hubs. Two new pages directly under /who-we-help/sports/. There is no markets level in the sports silo, so no thin index page is created.
 

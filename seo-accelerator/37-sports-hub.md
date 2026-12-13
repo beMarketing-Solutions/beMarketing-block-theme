@@ -48,13 +48,13 @@ Today we work with organizations at both ends of the game, from a youth soccer c
 
 **H2:** Who we work with
 
-**H3:** Youth clubs and academies
+**H3:** [Youth clubs and academies](/who-we-help/sports/youth-sports-marketing/)
 Soccer, baseball, basketball, lacrosse and multi-sport clubs that need to fill tryouts, camps and teams, and show families what the club stands for.
 
 **H3:** Leagues and tournaments
 Organizations that need registrations, attendance and coverage across many teams and weekends.
 
-**H3:** Sports facilities and training centers
+**H3:** [Sports facilities and training centers](/who-we-help/sports/sports-facility-marketing/)
 Fieldhouses, complexes and training businesses selling rentals, memberships, camps and lessons to a local market.
 
 **H3:** Associations and nonprofits in sports

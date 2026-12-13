@@ -1,6 +1,6 @@
 # 38. B2B market pages
 
-Status: STAGED as locked review copies. Not live.
+Status: LIVE 2026-12-13 (Brandon approved).
 
 Brandon, 2026-12-13: build the pages under the new hubs. Three new market pages under /who-we-help/business-services/markets/, matching the three kinds of industrial client he named. Clients are named (approved 2026-12-12) without figures, because none has a published result.
 

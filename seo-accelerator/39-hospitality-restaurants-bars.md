@@ -1,6 +1,6 @@
 # 39. Restaurants and bars page
 
-Status: STAGED as a locked review copy. Not live.
+Status: LIVE 2026-12-13 (Brandon approved).
 
 Brandon, 2026-12-13: build the pages under the new hubs. This rewrites the existing restaurants and bars market page. URL is kept. Proof is the same published work as the hospitality hub.
 
