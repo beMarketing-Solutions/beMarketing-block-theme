@@ -237,11 +237,53 @@ CLUSTERS = {
             ("FC Delco", "90 posts audited across Instagram and Facebook. Top post: 670 engagements and about 8,850 views", "/case-studies/fc-delco-case-study/"),
         ],
     },
+    "38-b2b-market-pages.md": {
+        "trade": "B2B", "eyebrow": "B2B Marketing", "audience": "Industrial and commercial service companies", "base": "/who-we-help/business-services/markets/", "key": "b2bmkt",
+        "nav": [], "only_new": True, "crumb": ("B2B Marketing", "/who-we-help/business-services/"), "more": ("/who-we-help/business-services/", "all B2B marketing"),
+        "results": [
+            ("Med-Tex Services", "Organic search leads up 599% over 26 months of SEO", "/case-studies/med-tex-services-case-study/"),
+            ("CCI Consulting", "Organic users up 93.5%. Service page conversions from 10 to 24", "/case-studies/cci-consulting/"),
+        ],
+    },
+    "39-hospitality-restaurants-bars.md": {
+        "trade": "Hospitality", "eyebrow": "Hospitality Marketing", "audience": "Restaurants and bars", "base": "/who-we-help/hospitality/markets/", "key": "hospmkt",
+        "nav": [], "only_new": True, "crumb": ("Hospitality", "/who-we-help/hospitality/"), "more": ("/who-we-help/hospitality/", "all hospitality marketing"),
+        "results": [
+            ("Chickie's & Pete's", "Website rebuilt with geolocation and a location system for 35+ locations", "/case-studies/chickies-petes/"),
+            ("Snap Custom Pizza", "Reach and video views up 52.9% while posting 45% less. Engagement rate from 2% to 3.3%", "/case-studies/snap-custom-pizza/"),
+        ],
+    },
+    "40-sports-pages.md": {
+        "trade": "Sports", "eyebrow": "Sports Marketing", "audience": "Youth sports clubs, leagues and sports facilities", "base": "/who-we-help/sports/", "key": "sportsmkt",
+        "nav": [], "only_new": True, "crumb": ("Sports", "/who-we-help/sports/"), "more": ("/who-we-help/sports/", "all sports marketing"),
+        "results": [
+            ("FC Delco", "90 posts audited across Instagram and Facebook. Top post: 670 engagements and about 8,850 views", "/case-studies/fc-delco-case-study/"),
+            ("MLB Clubhouse Managers Association", "Instagram followers from 164 to 1,014, up 518%. Views up 886% to 225,000", "/case-studies/mlbcma/"),
+        ],
+    },
 }
 
 # Search wording per page: eyebrow, title override, H1 override, form service tag, About paragraph, agency FAQ (question, answer).
 # Title and H1 overrides replace the rows in the cluster files. About and FAQ copy is unique per page.
 KW = {
+    'b2bmkt-facilities-management': {"eyebrow": 'Facilities Management Marketing Agency', "title": None, "h1": None, "svc": 'B2B: Facilities management',
+        "about": 'beMarketing is a full-service B2B marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, search and LinkedIn advertising, websites, creative and media for companies that sell to multi-site operators, so coverage, services and proof are presented the way a facilities buyer checks them.',
+        "faq": ('What should a facilities management company ask a marketing agency?', 'Ask how they keep residential traffic out, how they separate customer, vendor and job inquiries in reporting, and whether they have built coverage and service pages for a multi-region company before.')},
+    'b2bmkt-industrial-distributors': {"eyebrow": 'Industrial Distributor Marketing Agency', "title": None, "h1": None, "svc": 'B2B: Industrial distributors',
+        "about": "beMarketing is a full-service B2B marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, search and LinkedIn advertising, websites, creative and media for distributors and manufacturers' reps, so every line, application and branch can be found by the buyers in your territory.",
+        "faq": ('What should a distributor ask a marketing agency?', 'Ask how they would build pages for your lines without copying manufacturer text, how they keep ads inside your territory, and how quote, parts and service requests are tracked separately.')},
+    'b2bmkt-logistics-packaging': {"eyebrow": 'Contract Packaging and Logistics Marketing Agency', "title": None, "h1": None, "svc": 'B2B: Logistics and packaging',
+        "about": 'beMarketing is a full-service B2B marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, search and LinkedIn advertising, websites, creative and media for contract packagers, fulfillment and logistics companies, so each capability and certification can be found by the brands looking for it.',
+        "faq": ('What should a contract packager ask a marketing agency?', 'Ask how they would turn your capability list into pages that rank, how they filter consumer and job-seeker traffic, and whether they can shoot your facility themselves.')},
+    'hospmkt-restaurants-bars': {"eyebrow": 'Restaurant and Bar Marketing Agency', "title": None, "h1": None, "svc": 'Hospitality: Restaurants and bars',
+        "about": 'beMarketing is a full-service restaurant marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled social content, local search, websites, creative and media for restaurants and bars, from single neighborhood locations to groups with dozens of addresses.',
+        "faq": ('What should a restaurant ask a marketing agency?', 'Ask whether they shoot content in your restaurant or use stock, how they decide what to post, who replies to reviews, and what they report each month besides likes.')},
+    'sportsmkt-youth-sports-marketing': {"eyebrow": 'Youth Sports Marketing Agency', "title": None, "h1": None, "svc": 'Sports: Youth sports',
+        "about": 'beMarketing is a full-service marketing agency based in Plymouth Meeting, Pennsylvania, founded in 2010 by a former Philadelphia 76ers marketer. One team handles social content, registration campaigns, websites, creative and video for youth clubs, academies and leagues.',
+        "faq": ('What should a youth sports club ask a marketing agency?', 'Ask how they decide what to post, how they handle media consent for minors, whether they can work with volunteers, and what a sponsor report looks like.')},
+    'sportsmkt-sports-facility-marketing': {"eyebrow": 'Sports Facility Marketing Agency', "title": None, "h1": None, "svc": 'Sports: Facilities',
+        "about": 'beMarketing is a full-service marketing agency based in Plymouth Meeting, Pennsylvania, founded in 2010 by a former Philadelphia 76ers marketer. One team handles local search, paid campaigns, websites, creative and video for sports complexes, fieldhouses and training centers.',
+        "faq": ('What should a sports facility ask a marketing agency?', 'Ask how they would market each revenue line separately, how campaigns connect to your booking software, and how they plan to fill off-peak hours.')},
     "b2b-pillar": {"eyebrow": "B2B Marketing Agency for Industrial and Commercial Companies", "title": None, "h1": None, "svc": "B2B: Full marketing review",
         "about": 'beMarketing is a full-service B2B marketing agency based in Plymouth Meeting, Pennsylvania. Since 2010 one team has handled strategy, SEO, search and LinkedIn advertising, websites, creative and media, so an industrial or commercial service company gets one plan and one report instead of a vendor for each channel.',
         "faq": ('What does a B2B marketing agency do?', 'It makes sure the people who buy from companies like yours can find you, trust you and reach you: search visibility for the terms buyers use, advertising aimed at the right titles and companies, a website built around proof, and tracking that follows a lead through to a quote and a won job.')},
