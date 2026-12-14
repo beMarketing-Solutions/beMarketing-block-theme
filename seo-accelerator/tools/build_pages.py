@@ -524,18 +524,43 @@ def _ep(slug, text):
     return '<a href="/beline-podcast/%s/">%s</a>' % (slug, text)
 
 
-_OWN = "Hear from the owners of %s on The beLine podcast: %s."
 _POD = "From The beLine podcast: %s."
 _BUDGET = _ep("audit-your-marketing-budget-2027", "How to Audit Your Marketing Budget to Scale in 2027")
 # The four trade Google Ads pages link the Google Ads update episode from their body copy (cluster files 05, 08, 09, 10).
 EPISODES = {
-    "hvac-pillar": _OWN % ("an HVAC, plumbing and electrical company", _ep("mechanical-one-wasted-marketing-budget", "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One")),
-    "plumbing-pillar": _OWN % ("a plumbing company", _ep("pullman-plumbing-family-owned-business", "Building a Family Owned Business, with Pullman Plumbing")),
-    "roofing-pillar": _OWN % ("a roofing and siding company", _ep("porter-family-exteriors-customer-lifetime-value", "The Truth About Customer Lifetime Value, with Porter Family Exteriors")),
     "hub-pillar": _POD % (_BUDGET + " and " + _ep("marketing-vs-sales", "Marketing vs. Sales: Why You Can't Have One Without the Other")),
     "services-reporting-analytics": _POD % _BUDGET,
     "services-video-marketing": _POD % (_ep("video-strategy-to-grow", "The Only Video Strategy You Need to Grow") + " and " + _ep("hot-honey-video-marketing-shooting-brake-productions", "Video Marketing for Contractors, with Shooting Brake Productions")),
 }
+# Podcast episode embedded on a trade pillar, placed before its "Why ... choose beMarketing" section:
+# key -> (YouTube id, episode slug, heading, intro sentence, episode title)
+VIDEOS = {
+    "hvac-pillar": ("yZUr-sD-7P0", "mechanical-one-wasted-marketing-budget", "Hear from Mechanical One on The beLine podcast",
+                    "Brittney Baker of Mechanical One, an HVAC, plumbing and electrical company, joined The beLine podcast to talk about where marketing budgets get wasted.",
+                    "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One"),
+    "plumbing-pillar": ("mvebMZooYik", "pullman-plumbing-family-owned-business", "Hear from Pullman Plumbing on The beLine podcast",
+                        "Steve Sr. and Steve Jr. of Pullman Plumbing joined The beLine podcast to talk about building a family owned plumbing business.",
+                        "Building a Family Owned Business, with Pullman Plumbing"),
+    "roofing-pillar": ("MmDUCgiADqo", "porter-family-exteriors-customer-lifetime-value", "Hear from Porter Family Exteriors on The beLine podcast",
+                       "Justin Porter of Porter Family Exteriors, a roofing and siding company, joined The beLine podcast to talk about customer lifetime value.",
+                       "The Truth About Customer Lifetime Value, with Porter Family Exteriors"),
+    "electrical-pillar": ("E6GTeUx4_8U", "kerri-raynor-scaling-trades-business", "Hear from Raynor Services on The beLine podcast",
+                          "Kerri Raynor of Raynor Services, which started as an electrical company, joined The beLine podcast to talk about scaling a trades business.",
+                          "The Hard Truth About Scaling a Trades Business, with Kerri Raynor"),
+}
+
+
+def video_block(where):
+    vid, slug, h2, intro, title = VIDEOS[where]
+    return ('<div class="bs-pod" style="background:#161616;color:#fff;padding:56px 0"><div class="bs-wrap bs-narrow">'
+            '<h2 style="color:#fff">%s</h2><p style="color:#e5e7eb">%s</p>'
+            '<div style="position:relative;width:100%%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:24px 0">'
+            '<iframe src="https://www.youtube.com/embed/%s?rel=0" title="%s" loading="lazy" style="position:absolute;inset:0;width:100%%;height:100%%;border:0" '
+            'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>'
+            '<p style="color:#e5e7eb;margin:0">Read the notes and takeaways: <a style="color:#febf3b" href="/beline-podcast/%s/">%s</a>.</p></div></div>'
+            % (html.escape(h2), html.escape(intro), vid, html.escape(title), slug, html.escape(title)))
+
+
 BADGE_KEYS = ("hub-pillar", "hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
 
 DRAFT = False
@@ -731,6 +756,8 @@ def build(page, cfg):
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue
+        if where in VIDEOS and re.match(r"^Why .* choose beMarketing", sec["h2"]):
+            parts.append(video_block(where))
         cards = [i for i in items if i[0] == "h3"]
         qas = [i for i in items if i[0] == "q"]
         notes = [i for i in items if i[0] == "note"]
