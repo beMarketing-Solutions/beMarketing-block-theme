@@ -519,6 +519,12 @@ BADGES = [("Nexstar Network Strategic Partner", "nexstar-network-strategic-partn
           ("Google Partner", "google-google-partner-9f77bd3ed9", 160, 60), ("Meta Business Partner", "meta-business-partner-ebf28d7eb5", 124, 70),
           ("CallRail Agency Partner", "callrail-agency-partner-39606f4de4", 160, 60), ("US Search Awards", "us-search-awards-ebf54f1815", 274, 82),
           ("Inc. 5000", "inc-5000-471eab77fb", 154, 102)]
+# Podcast episode linked from the About section of a pillar page: key -> (who, url, link text).
+EPISODES = {
+    "hvac-pillar": ("an HVAC, plumbing and electrical company", "/beline-podcast/mechanical-one-wasted-marketing-budget/", "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One"),
+    "plumbing-pillar": ("a plumbing company", "/beline-podcast/pullman-plumbing-family-owned-business/", "Building a Family Owned Business, with Pullman Plumbing"),
+    "roofing-pillar": ("a roofing and siding company", "/beline-podcast/porter-family-exteriors-customer-lifetime-value/", "The Truth About Customer Lifetime Value, with Porter Family Exteriors"),
+}
 BADGE_KEYS = ("hub-pillar", "hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
 
 DRAFT = False
@@ -705,8 +711,9 @@ def build(page, cfg):
         items = sec["items"]
         if idx == len(sections) - 1 and any(i[0] == "btn" for i in items):
             btn = next(i[1] for i in items if i[0] == "btn")
-            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="%s">%s</a>.</p></div></div>'
-                         % (" bs-alt" if alt else "", inline(kw["about"]), cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[0], cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[1]))
+            parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="%s">%s</a>.</p>%s</div></div>'
+                         % (" bs-alt" if alt else "", inline(kw["about"]), cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[0], cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[1],
+                            '<p>Hear from the owners of {0} on The beLine podcast: <a href="{1}">{2}</a>.</p>'.format(*EPISODES[where]) if where in EPISODES else ""))
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue

@@ -524,7 +524,13 @@ function bemarketing_podcast_redesign() {
     <section class="bl-latest" id="bl-guides" style="padding-top:40px;padding-bottom:50px"><div class="bl-latest-inner">
         <div class="bl-section-label"><span>Episode Guides</span></div>
         <p class="bl-latest-desc" style="margin-bottom:18px">Takeaways, quotes and answers from our guest episodes.</p>
-        <ul style="margin:0 0 0 16px;padding-left:20px;columns:2;column-gap:40px;font-size:16px;line-height:1.9"><li><a href="/beline-podcast/kj-doors-rebranding-scaling-trades-business/">Rebranding and Scaling a 40-Year Trades Business, with KJ Doors</a></li><li><a href="/beline-podcast/hatch-ai-dormant-leads-booked-appointments/">Turn Dormant Leads Into Booked Appointments With AI, with Hatch</a></li><li><a href="/beline-podcast/porter-family-exteriors-customer-lifetime-value/">The Truth About Customer Lifetime Value, with Porter Family Exteriors</a></li><li><a href="/beline-podcast/mechanical-one-wasted-marketing-budget/">Why 50% of Your Marketing Budget Is Wasted, with Mechanical One</a></li><li><a href="/beline-podcast/diana-mitrea-master-your-marketing-agencies/">Master Your Marketing Agencies, with Diana Mitrea</a></li><li><a href="/beline-podcast/kerri-raynor-scaling-trades-business/">The Hard Truth About Scaling a Trades Business, with Kerri Raynor</a></li><li><a href="/beline-podcast/pullman-plumbing-family-owned-business/">Building a Family Owned Business, with Pullman Plumbing</a></li><li><a href="/beline-podcast/dan-namerow-building-selling-a-business/">Building and Selling a Business for a 12X Return, with Dan Namerow</a></li><li><a href="/beline-podcast/hot-honey-video-marketing-shooting-brake-productions/">Video Marketing for Contractors, with Shooting Brake Productions</a></li></ul>
+        <ul style="margin:0 0 0 16px;padding-left:20px;columns:2;column-gap:40px;font-size:16px;line-height:1.9"><?php
+        // Built from the published pages under this one, newest first, so a new episode page appears by itself.
+        foreach ( get_pages( array( 'child_of' => 9821, 'post_status' => 'publish', 'sort_column' => 'post_date', 'sort_order' => 'DESC' ) ) as $bl_ep ) {
+            if ( ! empty( $bl_ep->post_password ) || '1' === get_post_meta( $bl_ep->ID, '_yoast_wpseo_meta-robots-noindex', true ) ) continue;
+            echo '<li><a href="' . esc_url( get_permalink( $bl_ep ) ) . '">' . esc_html( get_the_title( $bl_ep ) ) . '</a></li>';
+        }
+        ?></ul>
     </div></section>
     <script>
     document.addEventListener('DOMContentLoaded', function() {
