@@ -2,9 +2,9 @@
 
 Measured 2026-12-14 from live page source. For each agency: homepage plus up to 13 sampled pages (a trade page, a service page, a blog post, a case study, about, team, a team member, careers, a job, contact, a location page, reviews, podcast, pricing), picked from its sitemap. This shows which schema types are in the code. It does not show which rich results Google awards, which needs Search Console or a rank tracker.
 
-Not measured: Scorpion (blocks the crawler), Plumbing & HVAC SEO (rate-limited). Ad Leverage has no schema beyond the basics on any sampled page.
+Not measured: Scorpion (blocks the crawler). Ad Leverage and Plumbing & HVAC SEO have no schema beyond the basics on any sampled page.
 
-| Schema type | Agencies using it (of 17 measured) | Where they use it | beMarketing |
+| Schema type | Agencies using it (of 18 measured) | Where they use it | beMarketing |
 |---|---|---|---|
 | Service | 9 | Trade and service pages, some on the homepage | Yes, on all new hub, trade and sub-pages |
 | FAQPage | 9 | Service and trade pages | Yes, on all new pages and /faqs/ (fixed today) |
