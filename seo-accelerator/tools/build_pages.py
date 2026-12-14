@@ -519,11 +519,23 @@ BADGES = [("Nexstar Network Strategic Partner", "nexstar-network-strategic-partn
           ("Google Partner", "google-google-partner-9f77bd3ed9", 160, 60), ("Meta Business Partner", "meta-business-partner-ebf28d7eb5", 124, 70),
           ("CallRail Agency Partner", "callrail-agency-partner-39606f4de4", 160, 60), ("US Search Awards", "us-search-awards-ebf54f1815", 274, 82),
           ("Inc. 5000", "inc-5000-471eab77fb", 154, 102)]
-# Podcast episode linked from the About section of a pillar page: key -> (who, url, link text).
+# Podcast episodes linked from the About section of a page: key -> sentence (HTML).
+def _ep(slug, text):
+    return '<a href="/beline-podcast/%s/">%s</a>' % (slug, text)
+
+
+_OWN = "Hear from the owners of %s on The beLine podcast: %s."
+_POD = "From The beLine podcast: %s."
+_BUDGET = _ep("audit-your-marketing-budget-2027", "How to Audit Your Marketing Budget to Scale in 2027")
+_ADS = _POD % _ep("google-ads-update-home-service-businesses", "The Google Ads Update Every Home Service Business Needs to Know")
 EPISODES = {
-    "hvac-pillar": ("an HVAC, plumbing and electrical company", "/beline-podcast/mechanical-one-wasted-marketing-budget/", "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One"),
-    "plumbing-pillar": ("a plumbing company", "/beline-podcast/pullman-plumbing-family-owned-business/", "Building a Family Owned Business, with Pullman Plumbing"),
-    "roofing-pillar": ("a roofing and siding company", "/beline-podcast/porter-family-exteriors-customer-lifetime-value/", "The Truth About Customer Lifetime Value, with Porter Family Exteriors"),
+    "hvac-pillar": _OWN % ("an HVAC, plumbing and electrical company", _ep("mechanical-one-wasted-marketing-budget", "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One")),
+    "plumbing-pillar": _OWN % ("a plumbing company", _ep("pullman-plumbing-family-owned-business", "Building a Family Owned Business, with Pullman Plumbing")),
+    "roofing-pillar": _OWN % ("a roofing and siding company", _ep("porter-family-exteriors-customer-lifetime-value", "The Truth About Customer Lifetime Value, with Porter Family Exteriors")),
+    "hub-pillar": _POD % (_BUDGET + " and " + _ep("marketing-vs-sales", "Marketing vs. Sales: Why You Can't Have One Without the Other")),
+    "services-reporting-analytics": _POD % _BUDGET,
+    "services-video-marketing": _POD % (_ep("video-strategy-to-grow", "The Only Video Strategy You Need to Grow") + " and " + _ep("hot-honey-video-marketing-shooting-brake-productions", "Video Marketing for Contractors, with Shooting Brake Productions")),
+    "hvac-google-ads": _ADS, "plumbing-google-ads": _ADS, "roofing-google-ads": _ADS, "electrical-google-ads": _ADS,
 }
 BADGE_KEYS = ("hub-pillar", "hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
 
@@ -713,7 +725,7 @@ def build(page, cfg):
             btn = next(i[1] for i in items if i[0] == "btn")
             parts.append('<div class="bs-sec%s"><div class="bs-wrap bs-narrow"><h2>About beMarketing</h2><p>%s</p><p>See <a href="/case-studies/">our case studies</a> or <a href="%s">%s</a>.</p>%s</div></div>'
                          % (" bs-alt" if alt else "", inline(kw["about"]), cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[0], cfg.get("more", ("/who-we-help/home-services/", "all home services marketing"))[1],
-                            '<p>Hear from the owners of {0} on The beLine podcast: <a href="{1}">{2}</a>.</p>'.format(*EPISODES[where]) if where in EPISODES else ""))
+                            "<p>" + EPISODES[where] + "</p>" if where in EPISODES else ""))
             parts.append('<div class="bs-cta"><div class="bs-wrap"><h2>%s</h2>%s<p><a class="bs-btn" href="%s">%s</a></p></div></div>' % (
                 inline(sec["h2"]), "".join("<p>%s</p>" % inline(i[1]) for i in items if i[0] == "p" and keep(i[1], where)), CTA_URL, inline(btn)))
             continue
