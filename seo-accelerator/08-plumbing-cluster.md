@@ -86,7 +86,7 @@ The work won the 2026 US Search Award for Best Integrated Campaign.
 Campaigns split by emergency service and by install type, so a clogged drain and a tankless water heater are bid, written and tracked separately.
 
 **H3:** [Plumbing Local Services Ads](/who-we-help/home-services/markets/plumbers/local-services-ads/)
-The Google Guaranteed spot at the top of the page, managed weekly: job types, service area, budget, reviews and lead disputes.
+The Google Guaranteed spot at the top of the page, managed weekly: job types, service area, budget, reviews and lead feedback.
 
 **H3:** [Plumbing SEO and Google Maps](/who-we-help/home-services/markets/plumbers/seo/)
 A page for every service and every town you want, and a Google Business Profile that is worked every week. For TLC Drain, Sewer, Water Cleanup, ongoing SEO and location pages took the site to 500+ new users a month. [confirm period] See [home services SEO](/who-we-help/home-services/services/search-engine-optimization/).
@@ -353,7 +353,7 @@ Plumbing pillar, home services Google Ads page, Plumbing LSA spoke, Connor and R
 | Intent | Commercial. Matches the tracked AI prompt "Who should manage Local Services Ads for a plumbing company?" |
 | Parent | Plumbing pillar. Cross-trade parent: /services/local-services-ads/ |
 | Title | Local Services Ads for Plumbers \| beMarketing |
-| Description | Local Services Ads management for plumbing companies. One client received 176 leads at $37 each in a single quarter. Profile, reviews and disputes handled. |
+| Description | Local Services Ads management for plumbing companies. One client received 176 leads at $37 each in a single quarter. Profile, reviews and lead feedback handled. |
 | H1 | Local Services Ads Management for Plumbing Companies |
 
 ## Copy
@@ -378,7 +378,7 @@ In the first quarter of 2026, Connor Plumbing in Beaumont, Texas received 176 Lo
 
 Someone who does five things every week:
 
-1. **Checks the leads.** Listens to calls, marks which ones booked, and disputes the ones that do not qualify.
+1. **Checks the leads.** Listens to calls, marks which ones booked, and rates the ones that do not qualify so Google can credit them.
 2. **Watches the budget against your board.** More when you are light, less when you are slammed.
 3. **Keeps job types and service area tight.** So you get water heater calls in your towns, not handyman requests two counties away.
 4. **Keeps reviews coming.** Review count and rating are the biggest thing you control in how often Google shows you.
@@ -392,7 +392,7 @@ That can be a person on your team if they have the time. Usually they do not. It
 **H3:** Job types and service area
 **H3:** Weekly budget
 **H3:** Review requests after every job, honest and unfiltered
-**H3:** Lead review and disputes
+**H3:** Lead review and credits
 **H3:** Tracking leads to booked jobs and revenue
 
 **H2:** LSA plus search ads plus the map
@@ -413,7 +413,7 @@ It varies by market and job type. Connor Plumbing's leads were $37 each in Q1 20
 Yes. Job types can be switched on and off.
 
 **What if a lead is junk?**
-We dispute it within Google's rules so you get the credit.
+Google credits many invalid leads automatically. We rate every lead so its system has the right information.
 
 **How many reviews do I need?**
 There is no magic number. More recent reviews and a higher rating mean you show more often.

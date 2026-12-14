@@ -92,7 +92,7 @@ Service pages for every repair, replacement and maintenance offer, pages for the
 Search campaigns split by service line so a no-cool call and a system replacement lead are bid and tracked separately. Advanced Comfort Specialists generated 416 qualified search leads, including 121 system install leads.
 
 **H3:** [HVAC Local Services Ads](/who-we-help/home-services/markets/hvac/local-services-ads/)
-The Google Guaranteed listings at the very top of the page. We manage the profile, the budget, the job types and the lead disputes. Frank's AC recorded $56,292 in attributed revenue from $1,787 in Local Services Ads spend in one quarter.
+The Google Guaranteed listings at the very top of the page. We manage the profile, the budget, the job types and the lead feedback. Frank's AC recorded $56,292 in attributed revenue from $1,787 in Local Services Ads spend in one quarter.
 
 **H3:** [HVAC website design](/who-we-help/home-services/markets/hvac/website-design/)
 Sites that load fast on a phone, make the call button impossible to miss, and give each service its own page.
@@ -489,8 +489,8 @@ Weekly budgets that move with your capacity. More when the board is light, less 
 **H3:** Reviews
 Ranking in Local Services Ads leans heavily on review count and rating. We put a simple, honest review request process in place for every completed job. No incentives and no filtering for happy customers only.
 
-**H3:** Lead review and disputes
-We listen to the calls, mark leads as booked or not, and dispute the ones that do not qualify so you get the credit back.
+**H3:** Lead review and credits
+We listen to the calls, mark leads as booked or not, and rate the ones that do not qualify so Google can credit them automatically.
 
 **H3:** Revenue tracking
 We follow leads to appointments and invoices, so you see revenue, not just lead counts.
@@ -517,8 +517,8 @@ You pay per lead, not per click. The ads show at the very top with a Google badg
 **How much do HVAC Local Services leads cost?**
 It varies by market and job type. We report your actual cost per lead and cost per booked job every month.
 
-**Can we dispute bad leads?**
-Yes, within Google's rules. We handle the review and the disputes.
+**Do we get credit for bad leads?**
+Often, yes. Google now credits invalid leads automatically, and we rate every lead so its system has the right information.
 
 **Do we need a certain number of reviews?**
 More reviews and a higher rating help you show more often. We set up a process to keep them coming in.

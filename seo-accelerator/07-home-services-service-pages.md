@@ -350,7 +350,7 @@ Local Services Ads appear above every other result on Google, with the Google ba
 
 - **Setup and verification**, including the business checks Google requires
 - **Profile optimization** with service categories, service areas, hours, and reviews
-- **Lead management and disputes**, so you get credit back for leads that are spam, out of area, or for services you do not provide
+- **Lead review and feedback**, which helps Google credit back leads that are spam, out of area, or for services you do not provide
 - **Budget and bidding management** to keep lead volume steady without overspending
 
 For the full picture, see [Local Services Ads management for home services](/who-we-help/home-services/services/local-services-ads/).
@@ -366,7 +366,7 @@ Clicks do not pay your technicians. We connect your Google Ads to call tracking 
 **H2:** Real Results for Home Service Companies
 
 **H3:** Frank's AC: $56,292 in HVAC Revenue From Local Services Ads
-Frank's AC, a family-owned HVAC company in Central Florida, needed Local Services Ads that produced real appointments, not just phone calls. Over one quarter, we focused their campaign on core HVAC services, tightened their service area, disputed invalid leads, and tracked every lead through to booked and completed jobs.
+Frank's AC, a family-owned HVAC company in Central Florida, needed Local Services Ads that produced real appointments, not just phone calls. Over one quarter, we focused their campaign on core HVAC services, tightened their service area, flagged invalid leads, and tracked every lead through to booked and completed jobs.
 - **$56,292** in attributed marketing revenue from **$1,787** in ad spend
 - **$31.50** in attributed revenue for every $1 spent
 - **50 HVAC leads**, up 72% from the prior period
@@ -405,8 +405,8 @@ It depends on your trade, service area, and how many jobs you want to book. We r
 **How long does it take to see results?**
 Search Ads can drive calls within days of launch. Most accounts improve over the first few months as we refine keywords, bids, and landing pages based on which calls turn into jobs.
 
-**Can you dispute bad Local Services Ads leads?**
-Yes. We review your leads and dispute the ones Google allows, such as spam, out-of-area calls, and requests for services you do not offer.
+**Do we get credit for bad Local Services Ads leads?**
+Often, yes. Google now credits invalid leads automatically, such as spam, out-of-area calls, and requests for services you do not offer. We rate every lead so its system has the right information.
 
 **Do you work with ServiceTitan and other CRMs?**
 Yes. We connect Google Ads to your CRM and call tracking so reporting reflects booked jobs and revenue, not just clicks and calls.
@@ -572,7 +572,7 @@ Button: Get a Free Social Media Review
 | Intent | Commercial |
 | Parent | Home Services hub. Children: HVAC LSA, Plumbing LSA |
 | Title | Local Services Ads Management for Contractors \| beMarketing |
-| Description | Google Local Services Ads management for home services companies. Profile, budget, reviews and lead disputes handled, with leads tracked to revenue. |
+| Description | Google Local Services Ads management for home services companies. Profile, budget, reviews and lead feedback handled, with leads tracked to revenue. |
 | H1 | Local Services Ads Management for Home Services Companies |
 
 ## Copy
@@ -596,7 +596,7 @@ Proof strip: $56,292 revenue from $1,787 for Frank's AC. Local Services leads at
 - The profile was set up once and never touched.
 - Every job type is switched on, including the ones you do not want.
 - The service area is wider than where you send trucks.
-- Nobody disputes bad leads, so you pay for wrong numbers and out-of-area calls.
+- Nobody rates the leads, so wrong numbers and out-of-area calls are less likely to be credited back.
 - Reviews stalled, so Google shows you less.
 - A license or insurance document expired and the ads quietly stopped.
 
@@ -614,8 +614,8 @@ Weekly budgets that move with your capacity.
 **H3:** Reviews
 An honest request process after every job. No incentives, no cherry-picking.
 
-**H3:** Lead review and disputes
-We listen to calls, mark outcomes, and dispute what does not qualify.
+**H3:** Lead review and credits
+We listen to calls, mark outcomes, and rate what does not qualify so Google can credit it.
 
 **H3:** Revenue tracking
 Leads followed to appointments and invoices.
@@ -645,8 +645,8 @@ Pay per lead instead of per click, a Google badge, and ranking based on reviews,
 **What does a lead cost?**
 It varies by trade and market. We report your actual cost per lead and per booked job monthly.
 
-**Can bad leads be disputed?**
-Yes, within Google's rules. We handle it.
+**Do we get credit for bad leads?**
+Often, yes. Google now credits invalid leads automatically, and we rate every lead so its system has the right information.
 
 **Do you manage LSA by itself?**
 Yes, though it performs best with search ads and SEO.

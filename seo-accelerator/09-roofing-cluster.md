@@ -534,7 +534,7 @@ Roofing pillar, home services web design page, SEO and Google Ads spokes, MUSE p
 | Intent | Commercial |
 | Parent | Roofing pillar. Cross-trade parent: /services/local-services-ads/ |
 | Title | Local Services Ads for Roofers \| beMarketing |
-| Description | Local Services Ads management for roofing companies. Profile setup, job type and area settings, review growth and lead disputes handled. |
+| Description | Local Services Ads management for roofing companies. Profile setup, job type and area settings, review growth and lead feedback handled. |
 | H1 | Local Services Ads Management for Roofing Companies |
 
 ## Copy
@@ -554,7 +554,7 @@ Proof strip: Nexstar Network Strategic Partner. 3x Inc 5000 Honoree. In business
 - **Repair calls and replacement leads cost the same.** If your job types are not set carefully you pay replacement prices for a leak patch.
 - **Storm weeks change everything.** Demand spikes, budgets burn in hours and out-of-area calls pour in.
 - **Ranking is driven by reviews and response.** How fast you answer and how many recent reviews you have decide how often you show.
-- **Bad leads can be disputed.** Wrong service, wrong area, solicitors. Most roofers never file.
+- **Bad leads can be credited.** Wrong service, wrong area, solicitors. Google does it automatically, and rating your leads helps.
 
 **H2:** What we manage
 
@@ -570,8 +570,8 @@ Weekly budgets that move with weather and your backlog, so you are not buying le
 **H3:** Review growth
 A simple process to ask every finished job for a review through the LSA link, which counts toward ranking.
 
-**H3:** Lead review and disputes
-We listen to recorded calls, mark what was booked and dispute what should not have been charged.
+**H3:** Lead review and credits
+We listen to recorded calls, mark what was booked and rate what should not have been charged, so Google can credit it.
 
 **H2:** What we can show you today
 
@@ -594,7 +594,7 @@ It varies by market and job type, and Google sets the price. We will show you th
 **Can I pause it when we are booked out?**
 Yes. We adjust weekly, and daily in storm season.
 
-**Do you handle the disputes?**
+**Do you handle bad leads?**
 Yes.
 
 **H2:** Find out what your LSA profile is missing

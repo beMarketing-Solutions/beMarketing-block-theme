@@ -55,7 +55,7 @@ We also work with [landscapers](/who-we-help/home-services/markets/landscapers/)
 Service and location pages built around how homeowners search, a Google Business Profile that is worked every week, and reviews that keep coming in.
 
 **H3:** [Google Ads](/who-we-help/home-services/services/pay-per-click/) and [Local Services Ads](/who-we-help/home-services/services/local-services-ads/)
-Campaigns organized by service line and margin, budgets that follow your board, and lead disputes handled for you.
+Campaigns organized by service line and margin, budgets that follow your board, and lead feedback handled for you.
 
 **H3:** [AI search optimization](/who-we-help/home-services/services/ai-search/)
 Homeowners now ask ChatGPT and Google's AI Overviews who to call. We make sure your business is one the assistants can find, verify and recommend.

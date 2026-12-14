@@ -415,7 +415,7 @@ Schema: Service + FAQPage.
 | Intent | Commercial |
 | Parent | Electrical pillar. Cross-trade parent: /services/local-services-ads/ |
 | Title | Local Services Ads for Electricians \| beMarketing |
-| Description | Local Services Ads management for electricians. Profile and verification, job type settings, reviews and lead disputes, so you pay for the right calls. |
+| Description | Local Services Ads management for electricians. Profile and verification, job type settings, reviews and lead feedback, so you pay for the right calls. |
 | H1 | Local Services Ads Management for Electricians |
 
 ## Copy
@@ -435,7 +435,7 @@ Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Netwo
 - **Every job type switched on.** You pay the same for a tripped breaker as for a panel upgrade lead.
 - **A service area that is too wide.** Leads from an hour away that you will never run.
 - **Slow answers.** Missed calls push you down the list and you still pay for some of them.
-- **No disputes filed.** Wrong service, wrong area and sales calls can be credited back.
+- **No lead feedback given.** Wrong service, wrong area and sales calls can be credited back.
 
 **H2:** What we manage
 
@@ -451,8 +451,8 @@ Zip codes matched to your real coverage, and ad hours matched to when someone an
 **H3:** Reviews
 A process for asking every customer through the LSA review link, because review count and rating drive how often you show.
 
-**H3:** Call review and disputes
-We listen to the calls, mark what booked and dispute the leads that should not have been charged.
+**H3:** Call review and credits
+We listen to the calls, mark what booked and rate the leads that should not have been charged, so Google can credit them.
 
 **H2:** What we can show you today
 
