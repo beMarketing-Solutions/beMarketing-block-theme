@@ -1,0 +1,60 @@
+{
+ "key": "hatch",
+ "source_file": "V1_BeLineEp7_Hatch_09-14-26.mp4",
+ "guest_names": "Matt",
+ "background": "Matt joined Hatch in March and has been building its agency model, helping agencies and their clients convert leads. Before that he was on the Yelp side, managing some of its top partner agencies. He said Hatch was started by a yellow page salesperson who had a window company, with two people following up on leads and setting appointments. Yelp purchased Hatch at the end of 2025 and finalized the deal in early 2026.",
+ "takeaways": [
+  {
+   "h": "Speed to lead is only one piece",
+   "p": "Matt said that three or four years ago, a business with any kind of autoresponder was well ahead of almost everybody. Now everybody responds quickly, so it comes down to the quality of the response. If you ask a lead for information they already gave you, you are losing out. A better reply uses their name and their job type, then asks an engaging question, like what their availability is and how soon they want it scheduled. He also noted that it sometimes takes six to eight touch points to gain a lead."
+  },
+  {
+   "h": "Meet customers where they are",
+   "p": "Matt keeps coming back to what he calls the meet them where they're at moment. People aren't just picking up the phone and calling anymore, and life gets busy. His example: he could call about a backed-up toilet at 8:00 in the morning and not be available again until 3:00 in the afternoon. He probably won't go back to the first email reply. But he might see the latest text or take a phone call. That is why he says follow-up has to run across text, email and voice, and happen more than once. More follow-ups win. The limit is bandwidth."
+  },
+  {
+   "h": "Let AI handle calls that don't make money",
+   "p": "Matt said a lot of what a CSR handles isn't a bookable job. It is the customer whose technician was due at 8:00 and it is now 8:10, or someone asking where their estimate is. An AI CSR can take those and route them to the right people. It can also carry a simple appointment request all the way to the calendar, either as a direct booking or as a soft booking that your CSRs place. He was clear that it isn't necessarily there to replace the people you have. It lets you do more volume with them."
+  },
+  {
+   "h": "The leads in your CRM are worth more",
+   "p": "Hatch started with rehash, which means going back to leads that never closed. Matt said most businesses respond once, maybe twice, and then the lead sits in the CRM. You already paid for the click and you know the interest was there. Assuming those people chose someone else or were tire kickers isn't necessarily true. They had a need and weren't ready yet. He said a good marketing campaign might return six, eight or 10x, while working the revenue already sitting in your CRM is more like 100x or 120x. Some companies start with Hatch for rehash alone."
+  },
+  {
+   "h": "Staff turnover quietly hurts your booking rate",
+   "p": "Before Hatch, Matt trained a call center with eight reps and an 8% booking rate. He left them templates and a process to follow. In just under 30 days they went to 38%. At the 50-day mark they dropped to 18%. The team blamed shoulder season. Matt looked at the responses and saw half the people were saying something totally different. It turned out four of the eight reps had left and the four new people hadn't been retrained. His point: a follow-up process that depends on retraining people over and over isn't duplicatable."
+  },
+  {
+   "h": "Track booking percentage and average order value",
+   "p": "When Matt managed campaigns, he focused on booking percentage and on average order value. He didn't respond to every lead the same way. For an HVAC company that also did plumbing, he split HVAC leads from plumbing leads, each with its own response and follow-up cadence. Inside HVAC, he built a separate audience for replacements and new installations, with different messaging and workflows. The reason was simple. Landing that appointment was worth 10, 12 or 15x a tune-up job. He paired this with estimate follow-ups and review requests so the whole customer journey was covered."
+  }
+ ],
+ "quotes": [
+  {
+   "q": "I always said like we don't necessarily have a lead problem. It's really a lead management problem.",
+   "who": "Matt Koenig, Hatch"
+  },
+  {
+   "q": "Nowadays, everybody's responding quick and it's about the quality. And so, it's like if you're responding to a lead and you're asking them for all the information they already gave you, you're losing out.",
+   "who": "Matt Koenig, Hatch"
+  },
+  {
+   "q": "And to assume that they chose somebody else or they're just tire kickers isn't necessarily true at all. It's literally they had a need and they just weren't ready yet.",
+   "who": "Matt Koenig, Hatch"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much revenue do contractors lose to poor lead follow-up?",
+   "a": "On The beLine, host Brandon put the revenue leak at 18%. Matt Koenig of Hatch said that figure is being generous, and that most businesses and agencies would say it is probably 20 to 22%. He said having a basic follow-up system and structure that can be repeated makes a significant impact on each percentage point."
+  },
+  {
+   "q": "Do customers mind talking to an AI when they contact a home service company?",
+   "a": "On The beLine, Matt Koenig of Hatch said that with text messages, most have no idea they are dealing with AI. With voice, he thinks people are becoming more and more comfortable. In the service world they want a response, he said, and if the AI can take them all the way through and book their job, they will go ahead and do that."
+  },
+  {
+   "q": "How big should a home service company be before using an AI CSR?",
+   "a": "On The beLine, Matt Koenig of Hatch said a business doing a million dollars or more qualifies for a Hatch-like solution. Smaller businesses often have a team of one or two responding to leads, sometimes the owner. His first step before buying any software is to demo everything, and to choose a certified partner of your CRM that has a track record."
+  }
+ ]
+}

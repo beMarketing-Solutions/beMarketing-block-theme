@@ -101,7 +101,7 @@ def main(src, out):
     dates = json.load(open(dp)) if os.path.exists(dp) else {}
     os.makedirs(out, exist_ok=True)
     for ep in data["episodes"]:
-        tp = os.path.join(out, "..", "tx", ep.get("tx", "") + ".json")
+        tp = os.path.join(src, "episode-notes", ep.get("tx", "") + ".json")
         tx = json.load(open(tp)) if ep.get("tx") and os.path.exists(tp) else None
         h, meta = build(ep, dates, tx)
         meta["words"] = len(re.sub(r"<style.*?</style>|<script.*?</script>|<[^>]+>", " ", h, flags=re.S).split())
