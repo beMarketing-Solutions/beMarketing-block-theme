@@ -276,6 +276,143 @@
     ]
    ],
    "tx": "shooting-brake"
+  },
+  {
+   "id": "-GqswwBS0u8",
+   "slug": "audit-your-marketing-budget-2027",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "budget-audit",
+   "title": "How to Audit Your Marketing Budget for 2027",
+   "h1": "How to Audit Your Marketing Budget to Scale in 2027",
+   "desc": "An 8-step audit of last year's marketing for plumbers, roofers and HVAC contractors, from best zip codes to missed calls. Part 1 of the budget series.",
+   "intro": "Part 1 of the 2027 Marketing Budget Series. beMarketing Senior Account Manager Scott walks through an 8-part audit of your 2026 performance before you set next year's budget.",
+   "summary": [
+    "Before you set a 2027 marketing budget, you need to know what 2026 actually did. In this first part of a three-part series, Scott lays out an 8-part framework built for plumbers, roofers and HVAC contractors.",
+    "It covers finding the zip codes behind your highest-income jobs, fixing leaks in after-hours call handling, and reactivating the customers you already have, so each marketing dollar goes where it returns the most."
+   ],
+   "learn": [
+    "Step 1: Mapping where your most profitable customers live",
+    "Step 2: Defining your ideal customer profile",
+    "Step 3: Auditing your service agreement and membership growth",
+    "Step 4: Reactivating your existing customer database",
+    "Step 5: Finding which ad channels actually drove ROI",
+    "Step 6: Plugging leaks and fixing lost opportunities",
+    "Step 7: Budgeting for weather and external factors",
+    "Step 8: What to fix, start and sideline in 2027"
+   ],
+   "guest": "Scott, Senior Account Manager, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "Hpwdf7rZLf8",
+   "slug": "google-ads-update-home-service-businesses",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "google-ads-update",
+   "title": "Google Ads Update for Home Service Businesses",
+   "h1": "The Google Ads Update Every Home Service Business Needs to Know",
+   "desc": "Jordyn and Jason from beMarketing on AI-driven search, conversational ad copy and why expired landing page offers now hurt your Google Ads.",
+   "intro": "A beLine Update. Jordyn and Jason from beMarketing unpack the latest Google Ads changes and how home service businesses need to adjust ad copy and landing pages.",
+   "summary": [
+    "Google search results are shifting toward AI-driven answers. Jordyn and Jason explain why ad copy now needs to be more conversational and answer specific customer questions, like whether you fix leaky pipes, instead of only bidding on broad keywords.",
+    "They also cover a landing page fix: Google is now scanning and showing your active promotions in search. Expired offers and outdated seasonal coupons hurt campaign performance and waste budget."
+   ],
+   "learn": [
+    "How AI is changing Google ad copy",
+    "Why expired landing page offers hurt your ads",
+    "The weekly checklist for PPC success"
+   ],
+   "guest": "Jordyn and Jason, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/markets/hvac/google-ads/",
+     "Google Ads for HVAC companies"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "NQT4Z56noB8",
+   "slug": "marketing-vs-sales",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "marketing-vs-sales",
+   "title": "Marketing vs. Sales: Why You Need Both",
+   "h1": "Marketing vs. Sales: Why You Can't Have One Without the Other",
+   "desc": "beMarketing's Haize Camacho on ethical selling, why marketing is the first step of the sales process, and sales as a transfer of belief.",
+   "intro": "beMarketing's Haize Camacho on why ethical selling is an advantage, and why marketing is the first step of the sales process.",
+   "summary": [
+    "If you push a product on anyone who will listen, you give up long-term trust. Haize Camacho explains why you should never sell to a prospect who does not need what you offer, and how forcing bad deals hurts your reputation.",
+    "He also covers how marketing sets up the sale, and why he sees salesmanship as a transfer of belief: your confidence in the product, passed on to the buyer."
+   ],
+   "learn": [],
+   "guest": "Haize Camacho, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "mXd6NW1DCl0",
+   "slug": "video-strategy-to-grow",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "video-strategy",
+   "title": "The Only Video Strategy You Need to Grow",
+   "h1": "The Only Video Strategy You Need to Grow",
+   "desc": "beMarketing Brand Manager Nathan Weikel on why video builds trust faster than other formats and how to plan and distribute it across your marketing.",
+   "intro": "beMarketing Brand Manager Nathan Weikel on why video is such a strong advantage right now and how to use it across your marketing channels.",
+   "summary": [
+    "Video builds trust quickly and tends to outperform other formats. Nathan Weikel explains why, and what it means for a business that has not invested in it yet.",
+    "He walks through how to market with video, from planning content to distributing it, with tips for stopping the scroll, connecting with your audience and turning viewers into customers."
+   ],
+   "learn": [],
+   "guest": "Nathan Weikel, Brand Manager, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/beline-podcast/hot-honey-video-marketing-shooting-brake-productions/",
+     "Video Marketing for Contractors, with Shooting Brake Productions"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
   }
  ]
 }

@@ -41,7 +41,7 @@ def build(ep, dates, tx=None):
     p = ['<div id="bem-spoke"><style>' + re.sub(r"\s*\n\s*", "", CSS) + "</style>"]
     p.append('<div class="bs-hero ep"><div class="bs-wrap"><div class="bs-crumb"><a href="/beline-podcast/">beLine Podcast</a> &rsaquo; Episode</div>'
              '<div class="bs-eyebrow">' + e(ep["show"]) + "</div><h1>" + e(ep["h1"]) + "</h1><p>" + e(ep["intro"]) + "</p>"
-             '<div class="ep-meta">Guest: ' + e(ep["guest"]) + "</div></div></div>")
+             '<div class="ep-meta">' + ("With: " if ep.get("team") else "Guest: ") + e(ep["guest"]) + "</div></div></div>")
     p.append('<div class="ep-player"><div class="ep-video"><iframe src="https://www.youtube.com/embed/' + vid + '?rel=0" title="' + e(ep["h1"])
              + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>')
     p.append('<div class="bs-sec"><div class="bs-wrap bs-narrow"><h2>About this episode</h2>' + "".join("<p>" + e(s) + "</p>" for s in ep["summary"]) + "</div></div>")
@@ -60,7 +60,7 @@ def build(ep, dates, tx=None):
     guest = "<p>" + e(tx["background"]) + "</p>" if tx.get("background") else "<p>" + e(ep["guest"]) + ".</p>"
     if ep["site"]:
         guest += '<p><a href="' + e(ep["site"]) + '" target="_blank" rel="noopener">Visit ' + e(ep["company"]) + "</a></p>"
-    p.append('<div class="bs-sec' + (" bs-alt" if alt else "") + '"><div class="bs-wrap bs-narrow"><h2>About the guest</h2>' + guest + "</div></div>")
+    p.append('<div class="bs-sec' + (" bs-alt" if alt else "") + '"><div class="bs-wrap bs-narrow"><h2>' + ("Who you are hearing from" if ep.get("team") else "About the guest") + "</h2>" + guest + "</div></div>")
     alt = not alt
     if tx.get("faq"):
         p.append('<div class="bs-sec' + (" bs-alt" if alt else "") + '"><div class="bs-wrap bs-narrow"><h2>Questions this episode answers</h2><div class="bs-faq">'
