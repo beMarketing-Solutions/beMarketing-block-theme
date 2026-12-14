@@ -1,0 +1,56 @@
+{
+ "key": "google-ads-update",
+ "source_file": "V1_BeLineEp9_Jason&JordynGoogle_11-02-26.mp4",
+ "guest_names": "Jason and Jordyn",
+ "background": "Jason and Jordyn are from beMarketing. On this update they talk through recent Google Ads changes, and one of them leads the team that reviews the agency's PPC accounts every week.",
+ "takeaways": [
+  {
+   "h": "Ads now show up in AI mode",
+   "p": "The first update is about AI in Google search. With Gemini now part of search results and AI mode getting more popular, ads are showing up in AI mode. The beMarketing team described this as Google giving advertisers the next step in the user journey. Their job now includes keeping ads out of certain AI searches and making sure they show up in the proper ones."
+  },
+  {
+   "h": "Matching is moving from keywords to context",
+   "p": "What used to be hard keyword matching is now based on contextual data on your site, meaning the words and images on the page. The team said this puts them back in a more technical position. They are not only bidding on keywords. They are looking at the user experience on the site and digging deeper into what the page tells Google about the business."
+  },
+  {
+   "h": "Write ad copy the way people talk",
+   "p": "Searches are no longer one, two or three words. They are long, conversational and humanized. Ad copy still has character limits for headlines and descriptions, so the team has started using questions to engage the searcher. Their example for someone looking for a plumber was, do you have a leaky pipe? They are also rewording headings so they sound more human."
+  },
+  {
+   "h": "Not every update fits every business",
+   "p": "Every business is different, so some of the AI updates will not apply to every company. The team said they read each update, see how it applies to each business, and pinpoint which clients it affects. Then they create a rollout plan for each client, tailored to that business. An HVAC company and another home service business may not need the same changes."
+  },
+  {
+   "h": "Google reads the offers on landing pages",
+   "p": "The second update is about promotions. Google is reading the landing pages behind your ads, seeing the offers there and displaying them. The team said it reads verbatim what you have on your website, and the majority of people have an expired offer on their site. So they are auditing pages and scrubbing old promotions, so no coupon is out of date or out of season."
+  }
+ ],
+ "quotes": [
+  {
+   "q": "What used to be hard matching, hard keyword matching is now based on contextual data on the site, words or images on the site.",
+   "who": "the beMarketing team"
+  },
+  {
+   "q": "It's really going to read verbatim what you have on your website. And as we know, the more control that you give Google, it can be good and it also can be bad.",
+   "who": "the beMarketing team"
+  },
+  {
+   "q": "Every time Google has an update, we update our systems and processes internally to reflect that.",
+   "who": "the beMarketing team"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do Google Ads show up in AI mode?",
+   "a": "On The beLine, Jason and Jordyn of beMarketing said ads are now showing up in AI mode as Gemini becomes a bigger part of Google search results. They said matching is now based on contextual data on your site, like words and images, so the user experience on the site matters more than keyword bidding alone."
+  },
+  {
+   "q": "How should home service companies write Google Ads copy now?",
+   "a": "On The beLine, Jason and Jordyn of beMarketing said searches have become long and conversational, so ad copy needs to sound more human within the same character limits. One thing their team has started doing is asking questions to engage the searcher. Their example for a plumber was, do you have a leaky pipe?"
+  },
+  {
+   "q": "Can an expired coupon on my website hurt my Google Ads?",
+   "a": "On The beLine, Jason and Jordyn of beMarketing said Google is reading the offers on the landing pages behind your ads and displaying them, word for word. They said the majority of people have an expired offer on their website, so keeping offers current is the most important thing. Their team is scrubbing client landing pages to remove old promotions."
+  }
+ ]
+}
