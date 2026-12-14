@@ -1,5 +1,5 @@
 <?php
-// Adds structured data (schema) to team, case study, service-area, contact and podcast pages.
+// Adds structured data (schema) to team, case study, service-area, contact and podcast pages, and video schema to the home and podcast pages.
 // Added Dec 14, 2026 by claude-seo at Brandon's request. Deactivate to remove it.
 add_action( 'wp_head', function () {
 	if ( ! is_singular() ) {
@@ -86,6 +86,32 @@ add_action( 'wp_head', function () {
 		foreach ( (array) $eps as $ep ) {
 			$extra[] = array( '@context' => 'https://schema.org', '@type' => 'PodcastEpisode', 'name' => $ep['name'], 'url' => 'https://www.youtube.com/watch?v=' . $ep['id'], 'datePublished' => $ep['date'], 'partOfSeries' => array( '@id' => $url . '#podcast' ) );
 		}
+		// The two players the page embeds (newest beLine episode, newest full Hot Honey episode), from the page's own episode list.
+		if ( function_exists( 'bemarketing_podcast_feed_v2' ) ) {
+			foreach ( array( 'beline' => 'The beLine Podcast', 'hot_honey' => 'Hot Honey' ) as $series => $label ) {
+				$res  = bemarketing_podcast_feed_v2( $series );
+				$list = ( $res instanceof WP_REST_Response ) ? $res->get_data() : array();
+				foreach ( (array) $list as $v ) {
+					if ( ! empty( $v['clip'] ) ) {
+						continue;
+					}
+					if ( ! empty( $v['id'] ) && ! empty( $v['title'] ) && ! empty( $v['published'] ) ) {
+						$extra[] = array(
+							'@context'     => 'https://schema.org',
+							'@type'        => 'VideoObject',
+							'name'         => html_entity_decode( $v['title'], ENT_QUOTES, 'UTF-8' ),
+							'description'  => $label . ' from beMarketing: ' . html_entity_decode( $v['title'], ENT_QUOTES, 'UTF-8' ),
+							'thumbnailUrl' => 'https://img.youtube.com/vi/' . $v['id'] . '/hqdefault.jpg',
+							'uploadDate'   => $v['published'],
+							'embedUrl'     => 'https://www.youtube.com/embed/' . $v['id'],
+							'contentUrl'   => 'https://www.youtube.com/watch?v=' . $v['id'],
+							'publisher'    => $org,
+						);
+					}
+					break; // only the first full episode is embedded as a player
+				}
+			}
+		}
 	} elseif ( is_page( 'contact' ) ) {
 		$node = array(
 			'@type'     => array( 'Organization', 'ProfessionalService' ),
@@ -97,6 +123,22 @@ add_action( 'wp_head', function () {
 			'address'   => array( '@type' => 'PostalAddress', 'streetAddress' => '1000 Germantown Pike, Suite G-2', 'addressLocality' => 'Plymouth Meeting', 'addressRegion' => 'PA', 'postalCode' => '19462', 'addressCountry' => 'US' ),
 			'areaServed' => 'United States',
 		);
+	} elseif ( is_front_page() ) {
+		// Hero film. Only output while that file is still the one on the page.
+		$film = 'https://bemarketing.com/wp-content/uploads/2026/12/bem-v15-asset-68509830.mp4';
+		if ( false !== strpos( str_replace( '\\/', '/', (string) get_post_meta( $id, '_elementor_data', true ) ), $film ) ) {
+			$node = array(
+				'@type'        => 'VideoObject',
+				'@id'          => $url . '#hero-film',
+				'name'         => 'beMarketing anniversary film montage',
+				'description'  => 'Moving montage from the official beMarketing anniversary film.',
+				'thumbnailUrl' => 'https://bemarketing.com/wp-content/uploads/2026/12/bem-v15-asset-dc42cb52.jpg',
+				'uploadDate'   => '2026-12-08T12:14:14+00:00',
+				'duration'     => 'PT10S',
+				'contentUrl'   => $film,
+				'publisher'    => $org,
+			);
+		}
 	}
 
 	if ( $node ) {
