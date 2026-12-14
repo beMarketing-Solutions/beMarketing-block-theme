@@ -394,13 +394,15 @@ We shift spend toward replacement and maintenance when demand is soft, and tight
 Zip code and radius targeting that matches where you will actually send a truck, with exclusions for everywhere else.
 
 **H3:** Landing pages built for the call
-Each campaign points to a page about that service, with the phone number, financing and reviews up top. See [HVAC website design](/who-we-help/home-services/markets/hvac/website-design/). Google now reads the offers on the page behind your ad and can show them with it, so an expired coupon works against you. Our team covers that in [The Google Ads Update Every Home Service Business Needs to Know](/beline-podcast/google-ads-update-home-service-businesses/) on The beLine podcast.
+Each campaign points to a page about that service, with the phone number, financing and reviews up top. See [HVAC website design](/who-we-help/home-services/markets/hvac/website-design/).
 
 **H3:** Conversion tracking you can trust
 Tracked calls with recordings, form fills and booking requests, tied back to the keyword. Qualified leads are counted separately from raw calls.
 
 **H3:** Coordination with Local Services Ads
 Search ads and [Local Services Ads](/who-we-help/home-services/markets/hvac/local-services-ads/) show on the same results page. We manage them together so you are not bidding against yourself.
+
+After cards: Google now reads the offers on the page behind your ad and can show them with it, so an expired coupon works against you. Our team covers that in [The Google Ads Update Every Home Service Business Needs to Know](/beline-podcast/google-ads-update-home-service-businesses/) on The beLine podcast.
 
 **H2:** HVAC Google Ads results
 

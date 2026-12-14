@@ -284,7 +284,7 @@ For Raynor we targeted every zip code they serve, added radius targeting around 
 Thirty-plus electrical keywords on phrase match: tighter than broad match, which wastes impressions, and looser than exact match, which starves a new campaign.
 
 **H3:** Ads that take up the page
-Responsive search ads with a full set of headlines and descriptions, plus call, sitelink, callout, lead form, structured snippet and image extensions. More of the results page, more reasons to click. Searches are getting longer and more conversational, so we write headlines that sound like a person and ask a question. Hear why in [The beLine podcast's Google Ads update for home service businesses](/beline-podcast/google-ads-update-home-service-businesses/).
+Responsive search ads with a full set of headlines and descriptions, plus call, sitelink, callout, lead form, structured snippet and image extensions. More of the results page, more reasons to click.
 
 **H3:** Tracking from day one
 Calls from ads and on-site conversions both tracked, so the campaign optimizes toward leads, not clicks.
@@ -294,6 +294,8 @@ When the campaign was not getting enough volume to compete early on, we widened 
 
 **H3:** Campaigns by job type
 Service calls, panel upgrades, EV chargers, generators, lighting, commercial. Separate budgets so the high-value work is not competing with the small calls for the same dollars.
+
+After cards: Ads now show up in Google's AI Mode. Part of our job is keeping your ads out of the wrong AI searches and in the right ones. Hear more in [The beLine podcast's Google Ads update for home service businesses](/beline-podcast/google-ads-update-home-service-businesses/).
 
 **H2:** Pair it with Local Services Ads
 

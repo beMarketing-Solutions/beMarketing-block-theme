@@ -638,6 +638,9 @@ def parse(body):
         if line.startswith("Proof strip:"):
             strip = [s.strip().rstrip(".") for s in re.split(r"\.\s+", line[12:].strip()) if s.strip()]
             continue
+        if line.startswith("After cards:") and cur is not None:
+            cur["items"].append(("after", line[12:].strip()))
+            continue
         if line.startswith("Button:"):
             dest.append(("btn", re.sub(r"\s*\(`[^)]*\)", "", re.split(r"\s+·\s+|\.\s+Secondary", line[7:].strip())[0]).strip()))
             continue
@@ -742,6 +745,9 @@ def build(page, cfg):
                 DROPPED.append("%s: card with nothing left: %s" % (where, c[1]))
         if card_html:
             inner += '<div class="bs-grid">%s</div>' % "".join(card_html)
+        for n in items:
+            if n[0] == "after":
+                inner += '<p class="bs-after" style="margin:28px 0 0;max-width:820px">%s</p>' % inline(n[1])
         wide = bool(card_html)
         for n in notes:
             low = n[1].lower()
