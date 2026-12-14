@@ -284,7 +284,7 @@ For Raynor we targeted every zip code they serve, added radius targeting around 
 Thirty-plus electrical keywords on phrase match: tighter than broad match, which wastes impressions, and looser than exact match, which starves a new campaign.
 
 **H3:** Ads that take up the page
-Responsive search ads with a full set of headlines and descriptions, plus call, sitelink, callout, lead form, structured snippet and image extensions. More of the results page, more reasons to click.
+Responsive search ads with a full set of headlines and descriptions, plus call, sitelink, callout, lead form, structured snippet and image extensions. More of the results page, more reasons to click. Searches are getting longer and more conversational, so we write headlines that sound like a person and ask a question. Hear why in [The beLine podcast's Google Ads update for home service businesses](/beline-podcast/google-ads-update-home-service-businesses/).
 
 **H3:** Tracking from day one
 Calls from ads and on-site conversions both tracked, so the campaign optimizes toward leads, not clicks.

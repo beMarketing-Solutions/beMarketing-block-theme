@@ -379,7 +379,7 @@ Conversions went up 2% while spend went down 24%. [Read the case study](/case-st
 Replacement, repair, storm damage, metal, siding, windows, gutters. Each has its own budget and its own cost per lead, so you can see which lines make money.
 
 **H3:** Local and high-intent keywords
-For Glick's Exteriors we added town-level searches and exact-match terms from people comparing companies, like "best metal roofing company". Those searchers are close to hiring.
+For Glick's Exteriors we added town-level searches and exact-match terms from people comparing companies, like "best metal roofing company". Those searchers are close to hiring. Google's matching is also moving from strict keywords toward the words and images on your pages. Our team explains what that changes in [the Google Ads update every home service business needs to know](/beline-podcast/google-ads-update-home-service-businesses/), an episode of The beLine podcast.
 
 **H3:** Negative keywords
 Roofing attracts searches for jobs, DIY repairs, materials suppliers and free estimates from people who will never buy. We block them before they cost you.

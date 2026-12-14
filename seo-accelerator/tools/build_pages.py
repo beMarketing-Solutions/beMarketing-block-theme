@@ -527,7 +527,7 @@ def _ep(slug, text):
 _OWN = "Hear from the owners of %s on The beLine podcast: %s."
 _POD = "From The beLine podcast: %s."
 _BUDGET = _ep("audit-your-marketing-budget-2027", "How to Audit Your Marketing Budget to Scale in 2027")
-_ADS = _POD % _ep("google-ads-update-home-service-businesses", "The Google Ads Update Every Home Service Business Needs to Know")
+# The four trade Google Ads pages link the Google Ads update episode from their body copy (cluster files 05, 08, 09, 10).
 EPISODES = {
     "hvac-pillar": _OWN % ("an HVAC, plumbing and electrical company", _ep("mechanical-one-wasted-marketing-budget", "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One")),
     "plumbing-pillar": _OWN % ("a plumbing company", _ep("pullman-plumbing-family-owned-business", "Building a Family Owned Business, with Pullman Plumbing")),
@@ -535,7 +535,6 @@ EPISODES = {
     "hub-pillar": _POD % (_BUDGET + " and " + _ep("marketing-vs-sales", "Marketing vs. Sales: Why You Can't Have One Without the Other")),
     "services-reporting-analytics": _POD % _BUDGET,
     "services-video-marketing": _POD % (_ep("video-strategy-to-grow", "The Only Video Strategy You Need to Grow") + " and " + _ep("hot-honey-video-marketing-shooting-brake-productions", "Video Marketing for Contractors, with Shooting Brake Productions")),
-    "hvac-google-ads": _ADS, "plumbing-google-ads": _ADS, "roofing-google-ads": _ADS, "electrical-google-ads": _ADS,
 }
 BADGE_KEYS = ("hub-pillar", "hvac-pillar", "plumbing-pillar", "roofing-pillar", "electrical-pillar", "hsmkt-")
 

@@ -300,7 +300,7 @@ Call tracking on every campaign first. On Connor Plumbing there was no historica
 Emergency service, drains, water heaters, sewer and repipe, each with its own keywords, ads, budget and landing page.
 
 **H3:** Offers in the ad
-Connor's ads led with a waived diagnostic fee and same-day service. Strong, specific offers are why the search conversion rate reached 21.71%.
+Connor's ads led with a waived diagnostic fee and same-day service. Strong, specific offers are why the search conversion rate reached 21.71%. Google also reads the offers on your landing pages and can display them, so old coupons have to come off the site. We talk through that in [our Google Ads update episode of The beLine podcast](/beline-podcast/google-ads-update-home-service-businesses/).
 
 **H3:** Service-area targeting
 Zip codes and radius that match your dispatch map.
