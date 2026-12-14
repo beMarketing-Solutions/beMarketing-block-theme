@@ -4,6 +4,10 @@ function bemarketing_podcast_redesign() {
     ?>
     <style>
     #hot-honey { scroll-margin-top: 110px; }
+    #bl-guides li, #bl-guides li a { color: #1a1a1a !important; }
+    #bl-guides li a { text-decoration: underline; text-decoration-color: #F7941D; text-underline-offset: 3px; }
+    #bl-guides li a:hover { color: #F7941D !important; }
+    @media (max-width: 640px) { #bl-guides ul { columns: 1 !important; } #bl-guides { padding-left: 20px !important; padding-right: 20px !important; } }
     /* === beLine Podcast Page Redesign - Trademarke-Inspired === */
 
     /* --- HIDE ORIGINAL ELEMENTOR CONTENT --- */
@@ -517,6 +521,11 @@ function bemarketing_podcast_redesign() {
     }
     </style>
 
+    <section class="bl-latest" id="bl-guides" style="padding-top:40px;padding-bottom:50px"><div class="bl-latest-inner">
+        <div class="bl-section-label"><span>Episode Guides</span></div>
+        <p class="bl-latest-desc" style="margin-bottom:18px">Takeaways, quotes and answers from our guest episodes.</p>
+        <ul style="margin:0 0 0 16px;padding-left:20px;columns:2;column-gap:40px;font-size:16px;line-height:1.9"><li><a href="/beline-podcast/kj-doors-rebranding-scaling-trades-business/">Rebranding and Scaling a 40-Year Trades Business, with KJ Doors</a></li><li><a href="/beline-podcast/hatch-ai-dormant-leads-booked-appointments/">Turn Dormant Leads Into Booked Appointments With AI, with Hatch</a></li><li><a href="/beline-podcast/porter-family-exteriors-customer-lifetime-value/">The Truth About Customer Lifetime Value, with Porter Family Exteriors</a></li><li><a href="/beline-podcast/mechanical-one-wasted-marketing-budget/">Why 50% of Your Marketing Budget Is Wasted, with Mechanical One</a></li><li><a href="/beline-podcast/diana-mitrea-master-your-marketing-agencies/">Master Your Marketing Agencies, with Diana Mitrea</a></li><li><a href="/beline-podcast/kerri-raynor-scaling-trades-business/">The Hard Truth About Scaling a Trades Business, with Kerri Raynor</a></li><li><a href="/beline-podcast/pullman-plumbing-family-owned-business/">Building a Family Owned Business, with Pullman Plumbing</a></li><li><a href="/beline-podcast/dan-namerow-building-selling-a-business/">Building and Selling a Business for a 12X Return, with Dan Namerow</a></li><li><a href="/beline-podcast/hot-honey-video-marketing-shooting-brake-productions/">Video Marketing for Contractors, with Shooting Brake Productions</a></li></ul>
+    </div></section>
     <script>
     document.addEventListener('DOMContentLoaded', function() {
         // Only run on podcast page
@@ -712,6 +721,9 @@ function bemarketing_podcast_redesign() {
 
         // Insert the new design before the original content
         pageEl.insertAdjacentHTML('afterbegin', html);
+        // Move the plain episode guides list (already in the page HTML) above the guest form
+        var blGuides = document.getElementById('bl-guides'), blGuest = document.getElementById('bl-guest-section');
+        if (blGuides && blGuest) blGuest.parentNode.insertBefore(blGuides, blGuest);
 
         // Move the original form into our new form container
         if (existingForm) {
