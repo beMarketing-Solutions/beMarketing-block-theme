@@ -387,6 +387,12 @@ For SEO, the closest published work is in HVAC: a 12-month local SEO program for
 
 **H2:** Electrician SEO FAQs
 
+**What is local SEO for electricians?**
+Local SEO is the work that gets an electrical contractor shown in Google Maps and the local results when someone nearby searches for an electrician or a specific job like a panel upgrade. It covers your Google Business Profile, your reviews, the job type and town pages on your website, and business listings that match everywhere.
+
+**How is local SEO for electricians different from regular SEO?**
+Regular SEO goes after searches from anywhere. Local SEO goes after your service area, where the map results, your reviews and how close you are to the searcher carry more weight. Nearly all electrical work is booked locally, so local comes first.
+
 **How long does it take?**
 Three to four months for early movement, six to twelve for steady leads, depending on your market and your starting point.
 
