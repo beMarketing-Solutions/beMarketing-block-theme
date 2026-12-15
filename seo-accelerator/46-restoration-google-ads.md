@@ -1,15 +1,14 @@
-# 46. Restoration Google Ads (new, draft)
+# 46. Restoration Google Ads (new)
 
 | Field | Value |
 |---|---|
-| WordPress | Page 12009, draft, parent 2755 |
-| URL when published | /who-we-help/home-services/markets/restoration-businesses/google-ads/ |
+| WordPress | Page 12009, published 2026-12-15, parent 2755 |
+| URL | /who-we-help/home-services/markets/restoration-businesses/google-ads/ |
 | Primary keyword | restoration google ads |
 | Secondary | water damage ppc, water damage google ads, ppc for restoration companies, restoration ppc |
 | Title | Restoration Google Ads Agency \| Water Damage PPC \| beMarketing |
 | Description | Google Ads management for water, fire and mold restoration companies: campaigns by loss type, call-first ads and schedules that match your phones. |
 | Proof | No restoration case study published, page says so. Raynor Services 318 conversions at $51.14 (published electrical case study) |
-| At publish | Point the Google Ads tab on the restoration SEO page (12004) and the Google Ads card on the restoration page (2755) at this page |
 
 ## Copy
 

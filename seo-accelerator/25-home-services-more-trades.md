@@ -35,7 +35,7 @@ Proof strip: US Search Awards winner. 3x Inc 5000 Honoree. In business since 201
 **H2:** What we manage for restoration companies
 
 **H3:** Google Ads built for emergencies
-Call-focused campaigns split by water, fire, mold and storm, tight service areas, and negative keywords that block DIY and job seekers. See [Google Ads for home services](/who-we-help/home-services/services/pay-per-click/).
+Call-focused campaigns split by water, fire, mold and storm, tight service areas, and negative keywords that block DIY and job seekers. See [Google Ads for restoration companies](/who-we-help/home-services/markets/restoration-businesses/google-ads/).
 
 **H3:** Local Services Ads
 Pay per lead at the very top of the page, with job types and hours set to what you can answer. See [Local Services Ads management](/who-we-help/home-services/services/local-services-ads/).

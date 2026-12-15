@@ -30,7 +30,7 @@ Get a Free Restoration SEO Audit
 Takes under a minute. No obligation.
 [gravityform id="44" title="false" description="false" ajax="true" field_values="svc=Restoration: SEO"]
 
-[Restoration Marketing](/who-we-help/home-services/markets/restoration-businesses/)SEO[Google Ads](/who-we-help/home-services/services/pay-per-click/)[Local Services Ads](/who-we-help/home-services/services/local-services-ads/)
+[Restoration Marketing](/who-we-help/home-services/markets/restoration-businesses/)SEO[Google Ads](/who-we-help/home-services/markets/restoration-businesses/google-ads/)[Local Services Ads](/who-we-help/home-services/services/local-services-ads/)
 
 **H2:** Why SEO for restoration companies is different
 
@@ -74,7 +74,7 @@ We have not published a restoration case study yet, so we will not quote one. Th
 
 **H2:** Pair SEO with paid while it builds
 
-SEO takes months and a burst pipe does not wait. [Google Ads](/who-we-help/home-services/services/pay-per-click/) and [Local Services Ads](/who-we-help/home-services/services/local-services-ads/) bring emergency calls in the first weeks, and SEO lowers how much of your work depends on them. See the full picture on our [restoration company marketing](/who-we-help/home-services/markets/restoration-businesses/) page.
+SEO takes months and a burst pipe does not wait. [Google Ads](/who-we-help/home-services/markets/restoration-businesses/google-ads/) and [Local Services Ads](/who-we-help/home-services/services/local-services-ads/) bring emergency calls in the first weeks, and SEO lowers how much of your work depends on them. See the full picture on our [restoration company marketing](/who-we-help/home-services/markets/restoration-businesses/) page.
 
 Paying for leads you share with three other companies?
 
