@@ -402,9 +402,6 @@ That is the point of building a page per job type. We put the most work behind t
 **Do you write the content?**
 Yes, and you review it for accuracy before it goes live.
 
-**How is it reported?**
-Calls, forms and booked jobs from organic search and Maps, split by job type where tracking allows.
-
 **H2:** See which electrical searches you are missing
 
 Button: Get a Free Electrician SEO Audit
