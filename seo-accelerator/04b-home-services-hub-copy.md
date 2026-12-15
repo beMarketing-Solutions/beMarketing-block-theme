@@ -124,7 +124,7 @@ The channels are the same. What you lead with is not.
 | [Landscaping](/who-we-help/home-services/markets/landscapers/) | Maintenance on price and route, hardscape on photos and trust | Separate plans for each, with winter marketing for spring projects |
 | [Painting](/who-we-help/home-services/markets/painters/) | Planned, seasonal and sold on visible work | Photo-led pages, early exterior campaigns, mail around finished jobs |
 | [Pest control](/who-we-help/home-services/markets/pest-control/) | One-time treatment first, recurring plan second | Campaigns by pest and season, follow-up that converts to plans |
-| [Restoration](/who-we-help/home-services/markets/restoration-businesses/) | One search and one call, at any hour | Call-first paid search, Local Services Ads, referral partner marketing |
+| [Restoration](/who-we-help/home-services/markets/restoration-businesses/) | One search and one call, at any hour | Call-first paid search, Local Services Ads, [restoration SEO](/who-we-help/home-services/markets/restoration-businesses/seo/), referral partner marketing |
 | [Moving](/who-we-help/home-services/markets/movers/) | Three quotes and a hard look at trust | Reviews, licensing in plain view, your own leads in place of shared ones |
 | [Tree service](/who-we-help/home-services/markets/tree-service/) | Quotes for removals, instant calls after storms | Removal campaigns, storm campaigns built ahead of time |
 

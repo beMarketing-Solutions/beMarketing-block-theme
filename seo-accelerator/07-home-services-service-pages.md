@@ -101,7 +101,7 @@ Rankings are a leading indicator. We report organic calls, forms and booking req
 
 **H2:** SEO by trade
 
-[HVAC SEO](/who-we-help/home-services/markets/hvac/seo/) · [Plumbing marketing](/who-we-help/home-services/markets/plumbers/) · [Roofing marketing](/who-we-help/home-services/markets/roofers/) · [Electrical marketing](/who-we-help/home-services/markets/electricians/)
+[HVAC SEO](/who-we-help/home-services/markets/hvac/seo/) · [Plumber SEO](/who-we-help/home-services/markets/plumbers/seo/) · [Roofing SEO](/who-we-help/home-services/markets/roofers/seo/) · [Electrician SEO](/who-we-help/home-services/markets/electricians/seo/) · [Restoration SEO](/who-we-help/home-services/markets/restoration-businesses/seo/)
 
 **H2:** Home services SEO FAQs
 
