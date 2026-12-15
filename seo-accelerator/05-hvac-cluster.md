@@ -364,7 +364,7 @@ HVAC pillar, home services SEO page, AI Search spoke, LSA spoke, Website Design 
 
 **H1:** HVAC Google Ads Managed Around Your Schedule and Your Margins
 
-Google Ads can fill an HVAC board faster than any other channel. It can also burn a month of budget on tire-kickers and parts shoppers. The difference is structure.
+Google Ads can fill an HVAC board faster than any other channel. It can also burn a month of budget on tire-kickers and parts shoppers. The difference is structure. This is pay-per-click (PPC) management built for HVAC companies, by service line and season.
 
 Button: Get a Free Google Ads Account Review
 
@@ -382,7 +382,7 @@ We see the same problems in most accounts we take over:
 - Conversions that count page views or every call over ten seconds.
 - The same daily budget in a heat wave and in a mild April.
 
-**H2:** How we build HVAC Google Ads accounts
+**H2:** How we build HVAC PPC campaigns in Google Ads
 
 **H3:** Campaigns by service line
 Emergency repair, replacement and installation, maintenance, and specialty services each get their own campaigns, budgets and landing pages. That is how Advanced Comfort Specialists could see 121 system install leads (74 AC and 47 heating) as their own number instead of a blended total.

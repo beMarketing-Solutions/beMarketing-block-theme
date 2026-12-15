@@ -275,7 +275,7 @@ Hub, both spokes, 5 cross-trade service pages, Connor and TLC case studies, HVAC
 
 **H1:** Google Ads for Plumbers, Built Around the Jobs You Want
 
-When a pipe bursts, nobody scrolls. They search and they call. Google Ads puts you at the top of that search. Whether it makes you money depends on how the account is built.
+When a pipe bursts, nobody scrolls. They search and they call. Google Ads puts you at the top of that search. Whether it makes you money depends on how the account is built. This is pay-per-click (PPC) management built for plumbing companies.
 
 Button: Get a Free Google Ads Account Review
 
@@ -291,7 +291,7 @@ Proof strip: 280 search leads in Q1 2026 for Connor Plumbing. Google Ads leads a
 - "Conversions" that count every call, including wrong numbers and vendors.
 - No call tracking, so nobody knows which keyword made the phone ring.
 
-**H2:** How we build plumbing accounts
+**H2:** How we build plumbing PPC campaigns
 
 **H3:** Tracking before spend
 Call tracking on every campaign first. On Connor Plumbing there was no historical cost per lead to benchmark against. We built the tracking layer before anything else so every later decision was made on real data.

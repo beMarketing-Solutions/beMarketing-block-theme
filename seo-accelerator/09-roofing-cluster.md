@@ -348,7 +348,7 @@ Roofing pillar, home services SEO page, Google Ads and Website Design spokes, Ba
 
 **H1:** Roofing Google Ads That Stop Paying for the Wrong Clicks
 
-Roofing clicks are some of the most expensive in home services. An account that is a little sloppy does not waste a little money. It wastes thousands a month.
+Roofing clicks are some of the most expensive in home services. An account that is a little sloppy does not waste a little money. It wastes thousands a month. This is pay-per-click (PPC) management built for roofing companies.
 
 Button: Get a Free Google Ads Account Review
 
@@ -373,7 +373,7 @@ We paused both and replaced them with rebuilt, tightly targeted versions. We cut
 
 Conversions went up 2% while spend went down 24%. [Read the case study](/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/)
 
-**H2:** How we build roofing accounts
+**H2:** How we build roofing PPC campaigns
 
 **H3:** Campaigns by service and material
 Replacement, repair, storm damage, metal, siding, windows, gutters. Each has its own budget and its own cost per lead, so you can see which lines make money.

@@ -259,7 +259,7 @@ Schema: Service + FAQPage.
 
 **H1:** Google Ads for Electricians, Built by Job Type
 
-If your electrical leads used to come from referrals and now they do not, you are not alone. Google Ads is the fastest way to get back in front of homeowners. Done by job type, it also lets you choose which work you get.
+If your electrical leads used to come from referrals and now they do not, you are not alone. Google Ads is the fastest way to get back in front of homeowners. Done by job type, it also lets you choose which work you get. This is pay-per-click (PPC) management built for electrical contractors.
 
 Button: Get a Free Google Ads Account Review
 
@@ -275,7 +275,7 @@ Over the four months: 318 conversions, $51.14 each, a 6.83% click-through rate a
 
 Here is what we did to get there. [Read the full case study](/case-studies/raynor-services/)
 
-**H2:** How we build electrical campaigns
+**H2:** How we build electrical PPC campaigns
 
 **H3:** Targeting that matches your service area exactly
 For Raynor we targeted every zip code they serve, added radius targeting around the cities where they wanted more presence, and excluded neighboring states so no budget leaked out of the service area.
