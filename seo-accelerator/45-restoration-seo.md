@@ -1,15 +1,15 @@
-# 45. Restoration SEO (new, draft)
+# 45. Restoration SEO (new)
 
 | Field | Value |
 |---|---|
-| WordPress | Page 12004, draft, parent 2755 |
-| URL when published | /who-we-help/home-services/markets/restoration-businesses/seo/ |
+| WordPress | Page 12004, published 2026-12-15, parent 2755 |
+| URL | /who-we-help/home-services/markets/restoration-businesses/seo/ |
 | Primary keyword | restoration seo |
 | Secondary | water damage seo, seo for restoration companies, water damage restoration seo, restoration seo agency |
 | Title | Restoration SEO Agency \| Water Damage SEO \| beMarketing |
 | Description | SEO for water, fire and mold restoration companies: a page for every loss type and town, Google Maps and reviews, so fewer jobs depend on paid clicks. |
 | Proof | No restoration case study published, page says so. PCG Mechanical 182 organic lead actions (published HVAC case study) |
-| Before publishing | Confirm the US Search Awards and Inc 5000 strip wording, add a link from the restoration pillar page |
+| Before publishing | Confirm the US Search Awards and Inc 5000 strip wording |
 
 ## Copy
 

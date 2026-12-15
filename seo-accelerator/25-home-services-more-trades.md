@@ -41,7 +41,7 @@ Call-focused campaigns split by water, fire, mold and storm, tight service areas
 Pay per lead at the very top of the page, with job types and hours set to what you can answer. See [Local Services Ads management](/who-we-help/home-services/services/local-services-ads/).
 
 **H3:** SEO and Google Maps
-A page for every service and every town, and a Google Business Profile with steady reviews. See [home services SEO](/who-we-help/home-services/services/search-engine-optimization/).
+A page for every service and every town, and a Google Business Profile with steady reviews. See [restoration SEO](/who-we-help/home-services/markets/restoration-businesses/seo/).
 
 **H3:** Referral partner marketing
 Email, leave-behinds and landing pages for the agents, adjusters and plumbers who refer you, so you stay their first call.
