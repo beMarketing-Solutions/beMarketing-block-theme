@@ -501,9 +501,6 @@ For every town you want work in, yes, as long as each page says something specif
 **Can you work with my current website?**
 Usually. We audit it first. If the platform cannot be fixed we will tell you, and we also do [plumbing website design](/who-we-help/home-services/markets/plumbers/website-design/).
 
-**How do you report on it?**
-Calls, forms and booked jobs from organic search and Google Maps. Rankings are a supporting number.
-
 **H2:** Find out where your plumbing company is missing in search
 
 Button: Get a Free Plumbing SEO Audit

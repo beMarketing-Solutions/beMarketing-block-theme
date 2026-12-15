@@ -149,9 +149,6 @@ Enough to stay visible in your service area through a full month, because emerge
 **Can you track which calls turned into jobs?**
 Yes. Call tracking records every call, and we match booked jobs back to the campaign.
 
-**Do you help with insurance and commercial work?**
-Yes. Referral partner marketing and commercial property outreach run as their own programs.
-
 **Should we stop buying leads?**
 Not on day one. Build your own lead flow first, then cut what stops paying.
 
