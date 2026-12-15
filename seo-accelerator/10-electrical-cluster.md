@@ -336,7 +336,7 @@ Electrical pillar, home services Google Ads page, LSA service page, Raynor case 
 | Secondary | seo for electricians, electrical contractor seo, local seo for electricians, electrician seo company |
 | Intent | Commercial |
 | Parent | Electrical pillar. Cross-trade parent: /services/search-engine-optimization/ |
-| Title | Electrician SEO Agency for Contractors \| beMarketing |
+| Title | Electrician SEO Agency \| Local SEO for Electricians \| beMarketing |
 | Description | SEO for electricians: a page for every job type and town, Google Maps and reviews, built to bring in panel upgrades, EV chargers and generators. |
 | H1 | Electrician SEO for the Jobs Worth Rolling a Truck For |
 
@@ -358,7 +358,7 @@ Proof strip: 318 conversions for Raynor Services, Feb to May 2023. Nexstar Netwo
 - **Residential and commercial are two audiences.** One page trying to serve both ranks for neither.
 - **Safety and licensing matter to the reader.** Homeowners want proof before they let anyone near the panel, and so does Google.
 
-**H2:** What we do for electrical contractors
+**H2:** Local SEO for electricians: what we do
 
 **H3:** A page per job type
 Panel upgrades, EV chargers, whole-home generators, rewiring, lighting, surge protection. Each page covers cost factors, permits, timelines and signs you need it.
