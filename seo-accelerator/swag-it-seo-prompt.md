@@ -61,6 +61,31 @@ What this says:
 - So the real reach today is about 3 miles. Six counties and 329 area pages are far ahead of where the profile can rank.
 - No single competitor dominates at 9 miles either. Each leader is strong near its own shop. This is a market won town by town.
 
+**Search demand, US monthly searches (national, not local)**
+
+No town-level volume was available. Use these to compare phrases against each other, not to forecast leads.
+
+| Phrase | Monthly searches | "near me" version |
+|---|---|---|
+| embroidery | 165,000 | 110,000 |
+| custom t shirts | 110,000 | 14,800 (t shirt printing near me: 40,500; custom shirts near me: 18,100) |
+| screen printing | 60,500 | 22,200 |
+| custom apparel | 27,100 | 1,600 |
+| promotional products | 22,200 | 1,900 |
+| sign shop | not checked | 18,100 |
+| custom polo shirts | 6,600 | not checked |
+| corporate gifts | 5,400 | 590 |
+| custom hats | not checked | 5,400 |
+| spirit wear | 4,400 | not checked |
+| company uniforms | 3,600 | work uniforms near me: 880 |
+| custom team apparel | 2,900 | not checked |
+| company swag | 2,400 | not checked |
+| team uniforms | 1,300 | custom jerseys near me: 1,300 |
+
+- The searches Swag It ranks best for (promotional products, corporate gifts) are the small ones. The big local ones are embroidery, t-shirt printing and screen printing, where it sits at position 8 to 10 within 3 miles.
+- "Team uniforms" is the weakest phrase tracked. "Custom apparel" has 20 times the volume.
+- A click on "promotional products" costs advertisers about $16 and "company swag" about $20, against $3 to $5 for the apparel searches. Those buyers are worth more per order even though there are fewer of them.
+
 **Profile audit, Dec 17, 2026**
 - Overall 66 out of 100, fourth of six local businesses compared.
 - Zero posts on the profile. The competitor average is 20.
