@@ -28,7 +28,9 @@ Treat these as true, but recheck anything you are about to act on.
 
 **Map rankings, scanned Dec 17, 2026**
 
-Six grids of 39 points each, covering about 3 miles around the shop. They refresh on the 18th of each month. Lower is better.
+Six grids of 39 points each. First scanned at 3 miles around the shop, then widened to 9 miles the same day. The 9-mile grids are the ones that live in Search Atlas and refresh on the 18th of each month. The 3-mile scan below is not kept there; this table is the only record of it. Lower is better.
+
+**Within 3 miles**
 
 | Search | Swag It average position | Points in the top 3 | Who leads |
 |---|---|---|---|
@@ -39,12 +41,25 @@ Six grids of 39 points each, covering about 3 miles around the shop. They refres
 | custom t shirts | 10.4 | 13 of 39 | KopTee (5.6, 1,680 reviews), North Penn Custom Tees (8.5, 322 reviews) |
 | team uniforms | not found at any point | 0 of 39 | Wave One Sports (1.6), Frank Jones Sporting Goods (2.2) |
 
+**Within 9 miles** (reaches King of Prussia, Lansdale, Ambler, Conshohocken and the edge of Philadelphia)
+
+| Search | Points where Swag It shows at all | Points in the top 3 | Who leads at this range |
+|---|---|---|---|
+| promotional products | 16 of 39 | 5 | AGM Promotional Products (shows at 34, top 3 at 11) |
+| corporate gifts | 12 of 39 | 1 | Main Line Gifts (shows at all 39, top 3 at 15) |
+| embroidery | 7 of 39 | 1 | SetArt Embroidery (shows at all 39, top 3 at 17) |
+| screen printing | 6 of 39 | 1 | Soaked In Ink (shows at 29, top 3 at 10) |
+| custom t shirts | 7 of 39 | 1 | KopTee (shows at 25, top 3 at 11) |
+| team uniforms | 0 of 39 | 0 | not Swag It |
+
 What this says:
 - Swag It already wins "promotional products" near the shop. Protect it.
 - It is first at the points next to the shop for t-shirts, screen printing and embroidery, then drops to positions 11 to 20 within two to three miles. That is the pattern of a profile with few reviews and no services listed.
 - The leaders for screen printing and embroidery have 14 to 39 reviews. That gap can be closed. The t-shirt leaders have hundreds to 1,680 and cannot be caught on reviews alone.
 - "Team uniforms" is owned by sporting goods stores. Swag It does not appear at all.
-- The grids reach about 3 miles. They do not cover King of Prussia, Lansdale or anything outside Montgomery County.
+- At 9 miles Swag It is on the map at the shop and almost nowhere else. For screen printing, embroidery and t-shirts it shows at 6 or 7 of 39 points, and is top 3 only at the shop itself.
+- So the real reach today is about 3 miles. Six counties and 329 area pages are far ahead of where the profile can rank.
+- No single competitor dominates at 9 miles either. Each leader is strong near its own shop. This is a market won town by town.
 
 **Profile audit, Dec 17, 2026**
 - Overall 66 out of 100, fourth of six local businesses compared.
@@ -76,7 +91,7 @@ What this says:
 
 **What I do not know**
 - Search Console data. No property for goswagit.com is connected where I looked.
-- Map rankings beyond 3 miles of the shop, and by town.
+- Map rankings beyond 9 miles, including the other five counties.
 - Which product lines carry the best margin, and what a typical order is worth.
 - How far customers really come from, and whether six counties is a real service area or an aspiration.
 - Who built the 329 area pages and why.
@@ -86,7 +101,7 @@ Ask me the last three once, in your first decision list.
 ## Phase 1: Audit (read only, change nothing)
 
 1. Get Search Console access set up properly, then pull 28 days against the prior 28: totals, top pages, top searches, index coverage. Save it as the baseline.
-2. The profile audit and six map grids already exist in Search Atlas (see above). Read them, do not rebuild them. Add wider grids only if I confirm customers come from further than 3 miles, and tell me the monthly check count before creating any.
+2. The profile audit and six 9-mile map grids already exist in Search Atlas (see above). Read them, do not rebuild or resize them, or the trend is lost. Tell me the monthly check count before creating any new grid.
 3. For the named leaders in each search, record their categories, services listed, post frequency and how recently they were reviewed.
 4. Settle the true phone number, hours and address. Then check the main directories and data aggregators for the old name and old numbers.
 5. Crawl every URL in all eleven sitemaps in a real browser. Record title, description, H1 count, canonical, index setting, word count and schema.
