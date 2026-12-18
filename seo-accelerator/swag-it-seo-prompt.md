@@ -50,7 +50,8 @@ Six grids of 39 points each. First scanned at 3 miles around the shop, then wide
 | embroidery | 7 of 39 | 1 | SetArt Embroidery (shows at all 39, top 3 at 17) |
 | screen printing | 6 of 39 | 1 | Soaked In Ink (shows at 29, top 3 at 10) |
 | custom t shirts | 7 of 39 | 1 | KopTee (shows at 25, top 3 at 11) |
-| team uniforms | 0 of 39 | 0 | not Swag It |
+| team uniforms (grid removed Dec 18, replaced by custom apparel) | 0 of 39 | 0 | not Swag It |
+| custom apparel (added Dec 18) | 7 of 39 | 1 | KopTee (6.4 avg, 1,680 reviews), Custom Creations (10.1, 175 reviews), North Penn Custom Tees (11.8, 322 reviews) |
 
 What this says:
 - Swag It already wins "promotional products" near the shop. Protect it.
