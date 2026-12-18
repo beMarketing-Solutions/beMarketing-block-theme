@@ -1,6 +1,6 @@
 # Swag It Local Search Plan 2027
 
-Paste everything below the line into a new session. The facts come from a read of the live site and from Search Atlas on Dec 18, 2026. No Search Console data was available.
+Paste everything below the line into a new session. The facts come from a read of the live site and from Search Atlas on Dec 17 and 18, 2026. No Search Console data was available.
 
 ---
 
@@ -25,7 +25,33 @@ Treat these as true, but recheck anything you are about to act on.
 - Last 90 days: 323 profile views, 77 direction requests, 13 website clicks, 0 calls recorded. Most views come from search on phones.
 - No services are listed on the profile. Completeness reads 67%. 12 photos.
 - Service area on the profile is Montgomery County towns and school districts only.
-- One map grid is tracked, for "high-quality promotional products", averaging position 3.4. Nobody searches that phrase, so it says little.
+
+**Map rankings, scanned Dec 17, 2026**
+
+Six grids of 39 points each, covering about 3 miles around the shop. They refresh on the 18th of each month. Lower is better.
+
+| Search | Swag It average position | Points in the top 3 | Who leads |
+|---|---|---|---|
+| promotional products | 2.7 | 29 of 39 | AGM Promotional Products (2.5, 2 reviews) |
+| corporate gifts | 5.4 | 12 of 39 | Main Line Gifts (3.2, 12 reviews) |
+| embroidery | 8.3 | 11 of 39 | SetArt Embroidery (1.3, 33 reviews) |
+| screen printing | 9.8 | 8 of 39 | Soaked In Ink (1.9, 39 reviews), Bridgeport Screen Printing (3.1, 14 reviews) |
+| custom t shirts | 10.4 | 13 of 39 | KopTee (5.6, 1,680 reviews), North Penn Custom Tees (8.5, 322 reviews) |
+| team uniforms | not found at any point | 0 of 39 | Wave One Sports (1.6), Frank Jones Sporting Goods (2.2) |
+
+What this says:
+- Swag It already wins "promotional products" near the shop. Protect it.
+- It is first at the points next to the shop for t-shirts, screen printing and embroidery, then drops to positions 11 to 20 within two to three miles. That is the pattern of a profile with few reviews and no services listed.
+- The leaders for screen printing and embroidery have 14 to 39 reviews. That gap can be closed. The t-shirt leaders have hundreds to 1,680 and cannot be caught on reviews alone.
+- "Team uniforms" is owned by sporting goods stores. Swag It does not appear at all.
+- The grids reach about 3 miles. They do not cover King of Prussia, Lansdale or anything outside Montgomery County.
+
+**Profile audit, Dec 17, 2026**
+- Overall 66 out of 100, fourth of six local businesses compared.
+- Zero posts on the profile. The competitor average is 20.
+- Services section scored 0. No logo or cover photo set.
+- The audit's top flag is that the address on the profile and the address on the website do not match.
+- Google now shows 13 reviews at 4.7.
 
 **Name, address and phone do not match**
 - Profile phone: (484) 614-4066. Website: (484) 681-9016. Contractors page: 484-246-8504. CallRail is on the site, so one of these may be a tracking number. Find out which is the real line.
@@ -50,7 +76,7 @@ Treat these as true, but recheck anything you are about to act on.
 
 **What I do not know**
 - Search Console data. No property for goswagit.com is connected where I looked.
-- Who outranks Swag It on the map for each service and town.
+- Map rankings beyond 3 miles of the shop, and by town.
 - Which product lines carry the best margin, and what a typical order is worth.
 - How far customers really come from, and whether six counties is a real service area or an aspiration.
 - Who built the 329 area pages and why.
@@ -60,8 +86,8 @@ Ask me the last three once, in your first decision list.
 ## Phase 1: Audit (read only, change nothing)
 
 1. Get Search Console access set up properly, then pull 28 days against the prior 28: totals, top pages, top searches, index coverage. Save it as the baseline.
-2. Run a Google Business Profile audit and name the top five map competitors for each of these, searched from Plymouth Meeting, Norristown, King of Prussia, Conshohocken, Blue Bell and Lansdale: custom t-shirts, screen printing, embroidery, promotional products, team uniforms, corporate gifts. Record each competitor's review count, rating, categories and how recently they were reviewed.
-3. Set up map grids for those real searches, centered on the shop, and record the starting positions.
+2. The profile audit and six map grids already exist in Search Atlas (see above). Read them, do not rebuild them. Add wider grids only if I confirm customers come from further than 3 miles, and tell me the monthly check count before creating any.
+3. For the named leaders in each search, record their categories, services listed, post frequency and how recently they were reviewed.
 4. Settle the true phone number, hours and address. Then check the main directories and data aggregators for the old name and old numbers.
 5. Crawl every URL in all eleven sitemaps in a real browser. Record title, description, H1 count, canonical, index setting, word count and schema.
 6. Score the 329 area pages for duplication. Compare each town against how far it is from the shop and whether Swag It has a real customer there.
@@ -119,7 +145,7 @@ One recommended plan, not options. I expect this order unless the audit says oth
 ## Records
 
 - Keep a Change Log: date, what changed, before, after, how it was checked, how to roll it back.
-- Keep the baseline, the map grid starting positions and every page's source copy in the repo. Commit and push after each batch.
+- Keep the baseline, the Dec 17 map grid positions above and every page's source copy in the repo. Commit and push after each batch.
 - Recheck the map grids and Search Console four weeks after the first batch goes live.
 
 Start with Phase 1. Before you touch anything, tell me what access you have and what you still need.
