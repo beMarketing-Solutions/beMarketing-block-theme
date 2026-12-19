@@ -221,3 +221,24 @@ The day 30 and day 90 numbers are my estimates. Every one depends on someone els
 - Podcast mentions were checked with each site's own search and one web search. A mention inside a video or social feed would be missed.
 - I have no backlink data. I cannot say how many sites link to beMarketing in total or how that compares to Hook, Blue Corona or WebFX. A Search Atlas referring-domains export for bemarketing.com and three competitors would set the real baseline and takes someone with the login ten minutes.
 - This plan closes the gap between links earned and links collected. It does not close the gap to WebFX. That takes original research worth citing (the benchmarks report in file 12) and time.
+
+## Competitor link and review check, Dec 19, 2026
+
+Source: Search Atlas Site Explorer. Competitor data refreshed Dec 15, 2026. bemarketing.com data last refreshed May 12, 2026, so its row is seven months old.
+
+| Site | Referring domains | Domain power | Keywords ranked | Est. monthly organic visits |
+|---|---|---|---|---|
+| bemarketing.com | 928 | 27 | 1,739 | 648 |
+| needmomentum.com | 896 | 33 | 4,905 | 18,777 |
+| plumberseo.net (Plumbing & HVAC SEO) | 651 | 39 | 1,376 | 12,457 |
+| rivaldigital.com | 601 | 32 | 680 | 1,768 |
+| campdigital.com | 569 | 24 | 240 | 1,093 |
+| adleverage.com | 4,488 | 26 | 89 | 533 |
+| seolocale.com | 2,590 | 40 | 6,851 | 12,400 |
+
+- Link count is not the gap. bemarketing.com has more referring domains than Momentum, Plumbing & HVAC SEO, Rival Digital and Camp Digital.
+- What the links say is the gap. bemarketing.com's top anchors are the brand name and footer credits ("website developed by bemarketing", "powered by bemarketing", "site design by bemarketing"). None of its top 25 anchors names a trade or a service. Rival Digital's top 25 include "hvac seo" (87 links), "hvac marketing agency" (86) and "smart hvac marketing" (45).
+- Both bemarketing.com and rivaldigital.com carry thousands of links with spam anchors ("premium seo authority links for...", "buy backlinks online cheap"), including for the old domains bemarketingsolutions.com, bemarketing.info, besocialmediamarketing.com, marketingagencyphiladelphia.com and philadelphia-social-media-company.com. The same pattern on a competitor points to a spam network that lists many domains, not to links anyone here bought. Not verified. No action taken.
+- bemarketing.com HVAC rankings in this data: "hvac marketing" position 40, "hvac marketing services" 39, "marketing for hvac" 29, "hvac search engine optimization" 25. This predates the December rebuild.
+- Google reviews: bemarketing about 51 at 4.6, Momentum 161 at 5.0 (from file 11). The other five were not re-pulled.
+- Roundup lists: the five worth pitching were already found on Dec 14 and are in the workbook Authority Matrix (Ritner Digital, Helium SEO, Percepture, PosiRank, the Philadelphia LSA comparison). None is marked done.
