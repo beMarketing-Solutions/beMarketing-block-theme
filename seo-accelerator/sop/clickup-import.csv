@@ -1,0 +1,53 @@
+Task Name,Description,List,Status,Priority,Framework Step,Role
+"Confirm access: Search Console, GA4, GBP, CMS, rank tracker",Done when: All five confirmed or escalated,Client Rollout Template,To Do,High,Research,Account Manager
+Crawl the site and export the URL inventory,Done when: Every URL has a row,Client Rollout Template,To Do,High,Research,SEO Strategist
+Pull 16 months of Search Console by page and query,Done when: Export saved to client folder,Client Rollout Template,To Do,High,Research,SEO Strategist
+Flag pages with high impressions and low clicks,Done when: Top 10 listed,Client Rollout Template,To Do,High,Research,SEO Strategist
+Service and revenue interview with the client,Done when: Notes saved. Jobs they want more of are listed,Client Rollout Template,To Do,High,Research,Account Manager
+"Collect approved proof: results, reviews, credentials",Done when: Each item marked Approved or Needs approval,Client Rollout Template,To Do,High,Research,Account Manager
+Competitor structure review (top 3),Done when: Hub and spoke counts and gaps noted,Client Rollout Template,To Do,High,Research,SEO Strategist
+"AI visibility baseline: lock prompts, run on 4 platforms",Done when: Baseline saved with date,Client Rollout Template,To Do,High,Research,SEO Strategist
+Draft the architecture map from the trade template,"Done when: Every page marked Exists, Refresh, New or Hold",Client Rollout Template,To Do,High,Architect,SEO Strategist
+Build the keyword-to-page map,Done when: One primary keyword per URL,Client Rollout Template,To Do,High,Architect,SEO Strategist
+Run the five gate questions on every New page,Done when: Each New page passes or moves to Hold,Client Rollout Template,To Do,High,Architect,SEO Strategist
+Prioritize the build list,Done when: Ranked by opportunity and proof,Client Rollout Template,To Do,High,Architect,SEO Strategist
+Internal review of architecture map,Done when: Approved,Client Rollout Template,To Do,High,Architect,Digital Team Lead
+Client review of the map,Done when: Approved in writing,Client Rollout Template,To Do,High,Architect,Account Manager
+Monthly: review request process running,Recurring monthly. Done when: Requests sent for last month completed jobs,Client Rollout Template,To Do,Normal,Amplify,Account Manager
+"Monthly: GBP posts, photos, services, Q&A",Recurring monthly. Done when: Updated,Client Rollout Template,To Do,Normal,Amplify,SEO Strategist
+Monthly: one third-party placement requested or completed,Recurring monthly. Done when: Logged in the authority log,Client Rollout Template,To Do,Normal,Amplify,SEO Strategist
+Monthly: repurpose new case study or page,Recurring monthly. Done when: GBP post and social post live,Client Rollout Template,To Do,Normal,Amplify,Content Writer
+Weekly: rankings and AI checks,Recurring,Client Rollout Template,To Do,Normal,Measure,SEO Strategist
+Weekly: scorecard updated,Recurring,Client Rollout Template,To Do,Normal,Measure,SEO Strategist
+Monthly: organic conversions by landing page,Recurring,Client Rollout Template,To Do,Normal,Measure,SEO Strategist
+Monthly: client report,Recurring,Client Rollout Template,To Do,Normal,Measure,Account Manager
+Quarterly: rewrite titles and descriptions on pages with impressions and no clicks,Recurring quarterly,Client Rollout Template,To Do,Normal,Improve,SEO Strategist
+"Quarterly: add depth, proof and links to pages ranking 5 to 20",Recurring quarterly,Client Rollout Template,To Do,Normal,Improve,SEO Strategist
+Quarterly: check for two pages competing on one keyword,Recurring quarterly,Client Rollout Template,To Do,Normal,Improve,SEO Strategist
+Quarterly: update architecture and keyword maps,Recurring quarterly,Client Rollout Template,To Do,Normal,Improve,SEO Strategist
+Quarterly: next quarter roadmap approved,Recurring quarterly,Client Rollout Template,To Do,Normal,Improve,Digital Team Lead
+01. Write the brief,Done when: All sections complete. Gate questions answered,Page Build Template,To Do,Normal,Build,SEO Strategist
+02. Confirm proof is approved,Done when: Proof Status = Approved,Page Build Template,To Do,Normal,Build,Account Manager
+03. Client interview or notes pulled,Done when: Notes attached,Page Build Template,To Do,Normal,Build,Content Writer
+04. Draft from the brief (AI playbook),Done when: Draft attached. Blocked by: proof approved,Page Build Template,To Do,Normal,Build,Content Writer
+05. Human edit and fact check,Done when: No invented facts. Open [confirm] items listed,Page Build Template,To Do,Normal,Build,Content Writer
+06. Resolve [confirm] items,Done when: None remain,Page Build Template,To Do,Normal,Build,Account Manager
+"07. Client review, if required",Done when: Approved,Page Build Template,To Do,Normal,Build,Account Manager
+"08. Build in CMS as draft, add metadata and schema",Done when: Draft URL attached. Blocked by: [confirm] items resolved,Page Build Template,To Do,Normal,Build,Web Developer
+09. Add internal links to and from the page,Done when: Three or more links in,Page Build Template,To Do,Normal,Connect,Web Developer
+10. QA checklist (not the writer),Done when: All boxes checked,Page Build Template,To Do,Normal,Build,QA Reviewer
+11. Publish,Done when: Live URL attached. Blocked by: QA passed,Page Build Template,To Do,Normal,Build,Web Developer
+"12. Request indexing, update link matrix and change log",Done when: Done,Page Build Template,To Do,Normal,Connect,SEO Strategist
+"13. 30-day check: indexed, impressions",Done when: Noted on task,Page Build Template,To Do,Normal,Measure,SEO Strategist
+14. 90-day review against target,Done when: Outcome noted. Next action set,Page Build Template,To Do,Normal,Improve,SEO Strategist
+"Rankings pulled, same tool, location and device as last week",Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+AI prompt checks run on the locked list. Rolling four-week average updated,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Competitor movement noted,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Pages published or refreshed listed,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Technical fixes listed,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Internal links added counted,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Reviews gained counted,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Third-party mentions and links logged,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Qualified inquiries pulled,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Blockers and owners listed,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist
+Report posted using the weekly template,Recurring every Monday,Weekly Visibility Report Template,To Do,Normal,Measure,SEO Strategist

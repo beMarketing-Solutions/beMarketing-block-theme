@@ -1,0 +1,447 @@
+{
+ "_note": "Episode pages under /beline-podcast/. Every summary is written from the episode's own YouTube description, read Dec 14, 2026. Nothing about a guest is added from elsewhere. Four older guest episodes (Rutter Roofing, TalentFuze, Addilan Group, Sobriety Solutions) are not here because their descriptions could not be read. Takeaways, quotes and FAQs in episode-notes/ were taken from the edited episode files in Drive on Dec 14, 2026 and reviewed; private financial details and quotes with uncertain speakers were removed.",
+ "episodes": [
+  {
+   "id": "hfii-yfjV6s",
+   "slug": "kj-doors-rebranding-scaling-trades-business",
+   "show": "The beLine Podcast",
+   "title": "KJ Doors on Rebranding a 40-Year Trades Business",
+   "h1": "Rebranding and Scaling a 40-Year Trades Business, with KJ Doors",
+   "desc": "Troy and Jarrett of KJ Doors on taking over a 43-year-old family garage door company, competing on quality and rebranding the fleet. Watch the episode.",
+   "intro": "Troy and Jarrett, the leadership team behind KJ Doors, talk through what it took to take over, rebrand and scale a 43-year-old family garage door business.",
+   "summary": [
+    "KJ Doors has been a family garage door company for 43 years. In this episode Troy and Jarrett explain how they took it over and what they changed first.",
+    "They cover why they split residential and commercial into separate divisions, how that made operations and technician training simpler, and why they stopped competing on price. They also get into premium warranties as a way to attract better customers and better technicians, and why a bold fleet rebrand turned their trucks into the most visible advertising they have."
+   ],
+   "learn": [
+    "Taking over a 43-year family business",
+    "Separating commercial and residential divisions",
+    "Competing on quality instead of price",
+    "Adapting to smart home technology and customer support",
+    "Rebranding a fleet for local visibility",
+    "Managing family business dynamics and ownership"
+   ],
+   "guest": "Troy and Jarrett, KJ Doors",
+   "company": "KJ Doors",
+   "site": "https://kjdoors.com/",
+   "related": [
+    [
+     "/case-studies/kj-doors/",
+     "Read the KJ Doors case study"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ]
+   ],
+   "tx": "kj-doors"
+  },
+  {
+   "id": "131xGpaIVYA",
+   "slug": "hatch-ai-dormant-leads-booked-appointments",
+   "show": "The beLine Podcast",
+   "title": "Hatch on Turning Dormant Leads Into Booked Jobs With AI",
+   "h1": "Turn Dormant Leads Into Booked Appointments With AI, with Hatch",
+   "desc": "Matt Koenig of Hatch on speed-to-lead, AI customer service reps and reviving old leads for home service companies. Watch the full beLine episode.",
+   "intro": "Matt Koenig from Hatch explains how home service businesses can stop losing money on leads nobody works and turn more inquiries into booked jobs.",
+   "summary": [
+    "Most home service companies pay for leads and then lose a share of them because nobody follows up fast enough or often enough. Matt Koenig from Hatch walks through how speed-to-lead has changed and why a basic text auto-responder no longer wins the job.",
+    "He explains how AI customer service reps handle the six to eight touch points it takes to book a job: holding a real conversation, checking the job type and putting the appointment into the CRM. The episode also covers building an automated rehash system for dormant leads, which Matt says can produce up to 20% more revenue from marketing dollars already spent, without adding office staff or cold calls."
+   ],
+   "learn": [
+    "The real problem with speed-to-lead",
+    "Replacing auto-responders with AI customer service reps",
+    "Freeing up office staff",
+    "The rehash strategy for dormant leads",
+    "CRM integrations and the Yelp acquisition"
+   ],
+   "guest": "Matt Koenig, Hatch",
+   "company": "Hatch",
+   "site": "https://www.usehatchapp.com/",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "hatch"
+  },
+  {
+   "id": "MmDUCgiADqo",
+   "slug": "porter-family-exteriors-customer-lifetime-value",
+   "show": "The beLine Podcast",
+   "title": "Porter Family Exteriors on Customer Lifetime Value",
+   "h1": "The Truth About Customer Lifetime Value, with Porter Family Exteriors",
+   "desc": "Porter Family Exteriors on trust, crew retention and competing with storm chasers and private equity in siding and roofing. Watch the beLine episode.",
+   "intro": "Porter Family Exteriors on protecting a high-ticket exteriors business when out-of-state storm chasers flood the market, and how they lead siding, roofing and stucco remediation in Greater Philadelphia.",
+   "summary": [
+    "Homeowners buy siding or a roof once every 20 or 30 years. That changes the math on customer lifetime value compared to a plumbing or HVAC service contract, and it makes trust the thing an exterior contractor is really selling.",
+    "The Porter team talks about running a multi-generational business and living up to the family name on the trucks. They also get practical: turning a finished James Hardie siding job into local marketing, and building a sales process that educates the customer before the price does."
+   ],
+   "learn": [
+    "Moving from working job sites to handing off daily operations as the owner",
+    "How a 401(k) match and profit sharing produced an average crew tenure of over four years",
+    "How a local company competes with private equity budgets entering exteriors",
+    "How homeowner research, trusted sources and financing demands will shift over the next three to five years"
+   ],
+   "guest": "Justin Porter, Porter Family Exteriors",
+   "company": "Porter Family Exteriors",
+   "site": "https://porterexteriors.com/",
+   "related": [
+    [
+     "/case-studies/porter-family-exteriors-cutting-cost-per-conversion-by-40/",
+     "Read the Porter Family Exteriors case study"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ]
+   ],
+   "tx": "porter"
+  },
+  {
+   "id": "yZUr-sD-7P0",
+   "slug": "mechanical-one-wasted-marketing-budget",
+   "show": "The beLine Podcast",
+   "title": "Mechanical One on Wasted Marketing Budget",
+   "h1": "Why 50% of Your Marketing Budget Is Wasted, with Mechanical One",
+   "desc": "Brittney Baker of Mechanical One on the marketing and operations behind 500% first-year growth across B2B and B2C. Watch the beLine episode.",
+   "intro": "Brittney Baker from Mechanical One on the marketing strategies and operational changes behind the company's 500% first-year growth.",
+   "summary": [
+    "Mechanical One grew 500% in its first year. Brittney Baker explains the marketing and operational decisions behind that number.",
+    "The conversation covers what it takes to scale a home services brand in both B2B and B2C markets at once without losing the trust of local customers."
+   ],
+   "learn": [],
+   "guest": "Brittney Baker, Mechanical One",
+   "company": "Mechanical One",
+   "site": "https://mechanicalone.com/",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "mechanical-one"
+  },
+  {
+   "id": "469PMiJ7Yz0",
+   "slug": "diana-mitrea-master-your-marketing-agencies",
+   "show": "The beLine Podcast",
+   "title": "Diana Mitrea on Managing Your Marketing Agencies",
+   "h1": "Master Your Marketing Agencies, with Diana Mitrea",
+   "desc": "Diana Mitrea of Precision Alliance on clear communication, accountability and trust between a business and its marketing agencies. Watch the episode.",
+   "intro": "Diana Mitrea of Precision Alliance on how to take back control when your marketing agencies are falling short.",
+   "summary": [
+    "Managing more than one marketing agency gets complicated quickly. Diana Mitrea of Precision Alliance shares how she sets up clear communication, holds partners accountable and builds the trust that turns a failing agency relationship into a productive one.",
+    "She is direct about what it takes to repair broken systems, set real expectations and get clarity across marketing channels."
+   ],
+   "learn": [],
+   "guest": "Diana Mitrea, Precision Alliance",
+   "company": "Precision Alliance",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "mitrea"
+  },
+  {
+   "id": "E6GTeUx4_8U",
+   "slug": "kerri-raynor-scaling-trades-business",
+   "show": "The beLine Podcast",
+   "title": "Kerri Raynor on Scaling a Trades Business",
+   "h1": "The Hard Truth About Scaling a Trades Business, with Kerri Raynor",
+   "desc": "Kerri Raynor, co-founder of Raynor Services, on employee motivation, capping growth and building a brand buyers keep calling about. Watch the episode.",
+   "intro": "Kerri Raynor, co-founder of Raynor Services, an electrical, heating and AC company, on what it takes to scale a trades business without giving up your personal life.",
+   "summary": [
+    "What happens when a local trades business does well enough that buyers will not stop calling? Kerri Raynor, co-founder of Raynor Services, talks about how she and her team got there.",
+    "She covers what really motivates employees (it is not always the bonus), knowing when to cap growth to keep balance, and how they deliberately built a brand investors wanted."
+   ],
+   "learn": [],
+   "guest": "Kerri Raynor, Raynor Services",
+   "company": "Raynor Services",
+   "site": "https://raynorservices.com/",
+   "related": [
+    [
+     "/case-studies/raynor-services/",
+     "Read the Raynor Services case study"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ]
+   ],
+   "tx": "raynor"
+  },
+  {
+   "id": "mvebMZooYik",
+   "slug": "pullman-plumbing-family-owned-business",
+   "show": "The beLine Podcast",
+   "title": "Pullman Plumbing on Building a Family Owned Business",
+   "h1": "Building a Family Owned Business, with Pullman Plumbing",
+   "desc": "The team behind Pullman Plumbing on standing out in a crowded home services market by treating customers like family. Watch the beLine episode.",
+   "intro": "The team behind Pullman Plumbing on what it takes to succeed in the trades as a family-owned business.",
+   "summary": [
+    "Pullman Plumbing is family owned, and the team says that is how they stand out in a crowded home services market.",
+    "They talk through how the business got to where it is, the wild situations they run into in the field, and how treating customers like family built their reputation."
+   ],
+   "learn": [],
+   "guest": "Steve Sr. and Steve Jr., Pullman Plumbing",
+   "company": "Pullman Plumbing",
+   "site": "https://pullmanplumbing.com/",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "pullman"
+  },
+  {
+   "id": "wZ1OsMCfQHM",
+   "slug": "dan-namerow-building-selling-a-business",
+   "show": "The beLine Podcast",
+   "title": "Dan Namerow on Building and Selling a Business",
+   "h1": "Building and Selling a Business for a 12X Return, with Dan Namerow",
+   "desc": "Dan Namerow on scaling Farryn Electric, selling it and starting PuraCars. An honest look at an exit and what comes after. Watch the beLine episode.",
+   "intro": "Dan Namerow on building a company, selling it and relocating to start a new venture.",
+   "summary": [
+    "Dan Namerow scaled his contracting business, Farryn Electric, to a successful exit. Then he moved and launched a new company, PuraCars.",
+    "In this episode he talks about what it takes to scale and sell a business, and what it is like to walk away from a thriving company to start over on your own terms."
+   ],
+   "learn": [],
+   "guest": "Dan Namerow, PuraCars",
+   "company": "PuraCars",
+   "site": "https://www.puracars.com/",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "namerow"
+  },
+  {
+   "id": "siwm-Ew2vIw",
+   "slug": "hot-honey-video-marketing-shooting-brake-productions",
+   "show": "Hot Honey",
+   "title": "Shooting Brake Productions on Video Marketing | Hot Honey",
+   "h1": "Video Marketing for Contractors, with Shooting Brake Productions",
+   "desc": "Nate from Shooting Brake Productions on why emotional connection beats big-budget video, and how contractors can start with a phone. Hot Honey Ep. 6.",
+   "intro": "Hot Honey Episode 6. Nate from Shooting Brake Productions on why emotional connection beats high-budget perfection, over the spiciest sauce the show has tried.",
+   "summary": [
+    "You do not need a perfect production setup to build trust with local customers. Nate from Shooting Brake Productions makes the case that the phone in your pocket is enough to start.",
+    "The episode covers video marketing for home service contractors: skipping the expensive gear, cleaning the camera lens and publishing real content that leads to booked jobs."
+   ],
+   "learn": [
+    "Why the best marketing sells a feeling",
+    "The problem with AI-generated video",
+    "Getting started with just your smartphone",
+    "The biggest mistake in video marketing",
+    "Empathy and understanding your customer"
+   ],
+   "guest": "Nate, Shooting Brake Productions",
+   "company": "Shooting Brake Productions",
+   "site": "https://shootingbrakeproductions.com/",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ],
+   "tx": "shooting-brake"
+  },
+  {
+   "id": "-GqswwBS0u8",
+   "slug": "audit-your-marketing-budget-2027",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "budget-audit",
+   "title": "How to Audit Your Marketing Budget for 2027",
+   "h1": "How to Audit Your Marketing Budget to Scale in 2027",
+   "desc": "An 8-step audit of last year's marketing for plumbers, roofers and HVAC contractors, from best zip codes to missed calls. Part 1 of the budget series.",
+   "intro": "Part 1 of the 2027 Marketing Budget Series. beMarketing Senior Account Manager Scott walks through an 8-part audit of your 2026 performance before you set next year's budget.",
+   "summary": [
+    "Before you set a 2027 marketing budget, you need to know what 2026 actually did. In this first part of a three-part series, Scott lays out an 8-part framework built for plumbers, roofers and HVAC contractors.",
+    "It covers finding the zip codes behind your highest-income jobs, fixing leaks in after-hours call handling, and reactivating the customers you already have, so each marketing dollar goes where it returns the most."
+   ],
+   "learn": [
+    "Step 1: Mapping where your most profitable customers live",
+    "Step 2: Defining your ideal customer profile",
+    "Step 3: Auditing your service agreement and membership growth",
+    "Step 4: Reactivating your existing customer database",
+    "Step 5: Finding which ad channels actually drove ROI",
+    "Step 6: Plugging leaks and fixing lost opportunities",
+    "Step 7: Budgeting for weather and external factors",
+    "Step 8: What to fix, start and sideline in 2027"
+   ],
+   "guest": "Scott, Senior Account Manager, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "Hpwdf7rZLf8",
+   "slug": "google-ads-update-home-service-businesses",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "google-ads-update",
+   "title": "Google Ads Update for Home Service Businesses",
+   "h1": "The Google Ads Update Every Home Service Business Needs to Know",
+   "desc": "Jordyn and Jason from beMarketing on AI-driven search, conversational ad copy and why expired landing page offers now hurt your Google Ads.",
+   "intro": "A beLine Update. Jordyn and Jason from beMarketing unpack the latest Google Ads changes and how home service businesses need to adjust ad copy and landing pages.",
+   "summary": [
+    "Google search results are shifting toward AI-driven answers. Jordyn and Jason explain why ad copy now needs to be more conversational and answer specific customer questions, like whether you fix leaky pipes, instead of only bidding on broad keywords.",
+    "They also cover a landing page fix: Google is now scanning and showing your active promotions in search. Expired offers and outdated seasonal coupons hurt campaign performance and waste budget."
+   ],
+   "learn": [
+    "How AI is changing Google ad copy",
+    "Why expired landing page offers hurt your ads",
+    "The weekly checklist for PPC success"
+   ],
+   "guest": "Jordyn and Jason, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/markets/hvac/google-ads/",
+     "Google Ads for HVAC companies"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "NQT4Z56noB8",
+   "slug": "marketing-vs-sales",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "marketing-vs-sales",
+   "title": "Marketing vs. Sales: Why You Need Both",
+   "h1": "Marketing vs. Sales: Why You Can't Have One Without the Other",
+   "desc": "beMarketing's Haize Camacho on ethical selling, why marketing is the first step of the sales process, and sales as a transfer of belief.",
+   "intro": "beMarketing's Haize Camacho on why ethical selling is an advantage, and why marketing is the first step of the sales process.",
+   "summary": [
+    "If you push a product on anyone who will listen, you give up long-term trust. Haize Camacho explains why you should never sell to a prospect who does not need what you offer, and how forcing bad deals hurts your reputation.",
+    "He also covers how marketing sets up the sale, and why he sees salesmanship as a transfer of belief: your confidence in the product, passed on to the buyer."
+   ],
+   "learn": [],
+   "guest": "Haize Camacho, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "mXd6NW1DCl0",
+   "slug": "video-strategy-to-grow",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "video-strategy",
+   "title": "The Only Video Strategy You Need to Grow",
+   "h1": "The Only Video Strategy You Need to Grow",
+   "desc": "beMarketing Brand Manager Nathan Weikel on why video builds trust faster than other formats and how to plan and distribute it across your marketing.",
+   "intro": "beMarketing Brand Manager Nathan Weikel on why video is such a strong advantage right now and how to use it across your marketing channels.",
+   "summary": [
+    "Video builds trust quickly and tends to outperform other formats. Nathan Weikel explains why, and what it means for a business that has not invested in it yet.",
+    "He walks through how to market with video, from planning content to distributing it, with tips for stopping the scroll, connecting with your audience and turning viewers into customers."
+   ],
+   "learn": [],
+   "guest": "Nathan Weikel, Brand Manager, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/beline-podcast/hot-honey-video-marketing-shooting-brake-productions/",
+     "Video Marketing for Contractors, with Shooting Brake Productions"
+    ],
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  },
+  {
+   "id": "Dj7jjIU5sjw",
+   "slug": "google-review-policy-technician-names",
+   "show": "The beLine Podcast",
+   "team": true,
+   "tx": "google-profile",
+   "title": "Google Reviews Update: Technician Names",
+   "h1": "Your Google Profile Is at Risk: The Review Policy Update",
+   "desc": "Jordyn, head of digital at beMarketing, on Google's review policy change for technician names, what to ask customers to write, and AI overviews.",
+   "intro": "Google changed its review policy and no longer allows technician names in reviews, so Brandon and Jordyn explain what contractors should ask customers to write instead, plus what AI overviews are doing to clicks.",
+   "summary": [
+    "Google updated its review policy and no longer allows technician names in reviews. Jordyn says a review that includes a technician's name will be taken down automatically. Many contractors reward techs based on name mentions, so this changes how teams ask for reviews. She has not seen older reviews removed and thinks the change applies from now moving forward.",
+    "Jordyn's advice is to keep asking for reviews, but have customers mention the services you did, the location and photos if they have them. That also helps your Google Business Profile show up. She closes with a report that AI overviews saw a 60% decrease in click-through rate, which is why her team measures leads and not only traffic."
+   ],
+   "learn": [],
+   "guest": "Jordyn, Head of Digital, beMarketing",
+   "company": "beMarketing",
+   "site": "",
+   "related": [
+    [
+     "/who-we-help/home-services/",
+     "Home services marketing"
+    ],
+    [
+     "/case-studies/",
+     "Client case studies"
+    ]
+   ]
+  }
+ ]
+}
