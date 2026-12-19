@@ -12,7 +12,12 @@ Drafted Dec 19, 2026. Nothing here has been sent.
 
 1. Open the article and confirm it is still live and still does not name beMarketing.
 2. Confirm each beMarketing page linked in the pitch loads.
-3. The award line is set. Brandon confirmed four US Search Awards wins on Dec 19, 2026. The site names two of them with a year: 2024 Best Use of Search, Gaming, and 2026 Best Integrated Campaign (Connor Plumbing). The pitches name only the 2026 win. Do not add years or categories for the other two until they are on the awards page.
+3. The award line is set from the official US Search Awards winners pages, read Dec 19, 2026:
+   - 2023 Winner, Best Low Budget Campaign (PPC), with AREI
+   - 2024 Winner, Best Use of Search - Gaming, with ArcadeLive!
+   - 2026 Silver, Best Use of Search - Health, with A Guide to Wellness
+   - 2026 Silver, Best Local Campaign (PPC), with Z Urology
+4. Do not say beMarketing won Best Integrated Campaign in 2026. The official page lists the Connor Plumbing entry as shortlisted. The 2026 winner in that category is another agency. The site still makes this claim on several pages as of Dec 19, 2026.
 
 ## 1. Ritner Digital: "12 Top AI Search Agencies in Philadelphia"
 
@@ -25,7 +30,7 @@ I'm the SEO lead at beMarketing, a full-service agency in Greater Philadelphia. 
 We have been doing this work for home services and healthcare clients and published how we approach it here:
 https://bemarketing.com/who-we-help/home-services/services/ai-search/
 
-A few facts if they help: founded 2010, Inc. 5000 three times, on the Philadelphia 100 ten years running, four-time US Search Awards winner, including Best Integrated Campaign in 2026.
+A few facts if they help: founded 2010, Inc. 5000 three times, on the Philadelphia 100 ten years running, four US Search Awards: category winner in 2023 and 2024, and two silver awards in 2026.
 
 Happy to send anything else you need to evaluate us. Thanks for considering it.
 
@@ -43,7 +48,7 @@ I'm the SEO lead at beMarketing in Greater Philadelphia. I saw your list of Phil
 We are a full-service agency, founded in 2010, and most of our SEO work is for home services companies: HVAC, plumbing and roofing. This page covers what we do and how:
 https://bemarketing.com/who-we-help/home-services/services/search-engine-optimization/
 
-Inc. 5000 three times, Philadelphia 100 ten years running, four-time US Search Awards winner, including Best Integrated Campaign in 2026.
+Inc. 5000 three times, Philadelphia 100 ten years running, four US Search Awards: category winner in 2023 and 2024, and two silver awards in 2026.
 
 If there is a submission process I missed, point me to it and I'll follow it. Thank you.
 
@@ -64,7 +69,7 @@ https://bemarketing.com/who-we-help/home-services/markets/plumbers/seo/
 
 [Only if approved by the client in writing: one sentence with one client result and a link to the case study. Otherwise delete this line.]
 
-Founded 2010, Inc. 5000 three times, four-time US Search Awards winner, including Best Integrated Campaign in 2026.
+Founded 2010, Inc. 5000 three times, four US Search Awards: category winner in 2023 and 2024, and two silver awards in 2026.
 
 Glad to send more detail. Thanks for taking a look.
 
@@ -82,7 +87,7 @@ I'm the SEO lead at beMarketing. I read your list of AEO and GEO agencies for HV
 We work with HVAC companies specifically on showing up in AI answers, and wrote up what that involves here:
 https://bemarketing.com/who-we-help/home-services/markets/hvac/ai-search/
 
-We are a full-service agency in Greater Philadelphia, founded 2010, with home services as our main focus. Inc. 5000 three times, four-time US Search Awards winner, including Best Integrated Campaign in 2026.
+We are a full-service agency in Greater Philadelphia, founded 2010, with home services as our main focus. Inc. 5000 three times, four US Search Awards: category winner in 2023 and 2024, and two silver awards in 2026.
 
 If you need anything else to evaluate us, I'll send it. Thank you.
 
@@ -104,7 +109,7 @@ I'm the SEO lead at beMarketing in Greater Philadelphia. I came across your comp
 We manage Local Services Ads for home services companies alongside Google Ads and SEO. This page covers how we run it:
 https://bemarketing.com/who-we-help/home-services/services/local-services-ads/
 
-Founded 2010, Inc. 5000 three times, four-time US Search Awards winner, including Best Integrated Campaign in 2026.
+Founded 2010, Inc. 5000 three times, four US Search Awards: category winner in 2023 and 2024, and two silver awards in 2026.
 
 Thanks for considering it.
 
