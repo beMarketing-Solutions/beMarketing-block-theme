@@ -17,7 +17,7 @@ Drafted Dec 19, 2026. Nothing here has been sent.
    - 2024 Winner, Best Use of Search - Gaming, with ArcadeLive!
    - 2026 Silver, Best Use of Search - Health, with A Guide to Wellness
    - 2026 Silver, Best Local Campaign (PPC), with Z Urology
-4. Do not say beMarketing won Best Integrated Campaign in 2026. The official page lists the Connor Plumbing entry as shortlisted. The 2026 winner in that category is another agency. The site still makes this claim on several pages as of Dec 19, 2026.
+4. Do not say beMarketing won Best Integrated Campaign in 2026. The official page lists the Connor Plumbing entry as shortlisted. The 2026 winner in that category is another agency. Corrected to "shortlisted" on nine live pages on Dec 20, 2026. The Connor Plumbing case study page still says it won and needs a manual edit in Elementor before the Percepture and PosiRank pitches go out.
 
 ## 1. Ritner Digital: "12 Top AI Search Agencies in Philadelphia"
 
